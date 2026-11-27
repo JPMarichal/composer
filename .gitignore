@@ -22,3 +22,20 @@ canciones/Newone/
 canciones/También estuve a punto/
 canciones/audio/
 canciones/canvas/
+
+# Imagenes, volcados y registros de video: se respaldan en pCloud (carpeta Canciones/video), no en git
+youtube/**/*.png
+youtube/**/*.jpg
+youtube/**/*.jpeg
+youtube/**/*.log
+canvas/**/*.png
+canvas/**/*.jpg
+canvas/**/*.jpeg
+canvas/**/*.bin
+canvas/**/*.log
+canvas/**/*.err
+canciones/thumbs/
+_trabajo/
+_segmentos/
+__pycache__/
+*.whl

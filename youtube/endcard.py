@@ -1,9 +1,9 @@
 """Tarjeta final de YouTube: imagen + titulo + autoria + boton blanco «Suscribete al canal».
 
-  python endcard.py imagen.png "Titulo" salida.png [--author "por Juan Pablo Marichal"] [--boton "Suscríbete al canal"]
+  python endcard.py imagen.png "Titulo" salida.png [--author "Canción por Juan Pablo Marichal"] [--boton "Suscríbete al canal"]
 
-Layout sobre 1080 de alto (zonas libres: 12 % superior y 22 % inferior): titulo en 38 %, autoria en 52 %,
-boton en 66 %. Reutiliza compose() de cover.py para el titulo (misma tipografia y degradado oscuro).
+Layout sobre 1080 de alto (zonas libres: 12 % superior y 22 % inferior): titulo en 36 %, autoria debajo,
+boton en 70 %. Reutiliza title_block() de cover.py (misma tipografia que la portada).
 """
 import argparse, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -28,20 +28,10 @@ def card(src, title, author, button, W=1920, H=1080, ytitle=.36, ybtn=.70):
         a = (y - top) / (mid - top) if y < mid else (bot - y) / (bot - mid)
         band.putpixel((0, y), int(170 * max(0, min(1, a))))
     base = Image.composite(Image.new("RGB", (W, H), (14, 10, 10)), base, band.resize((W, H)))
+    # mismo titulo y autoria que la portada
+    base, _ = cover.title_block(base.convert("RGBA"), title, author, .5, ytitle, .84, .14)
+    base = base.convert("RGB")
     d = ImageDraw.Draw(base)
-    lines, f = cover.fit_lines(d, title, W, W * .80, 120)
-    lh = f.size * 1.12
-    cy = H * ytitle - (len(lines) - 1) * lh / 2
-    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(glow)
-    for i, l in enumerate(lines):
-        gd.text((W / 2, cy + i * lh), l, font=f, fill=(0, 0, 0, 180), anchor="mm")
-    base = Image.alpha_composite(base.convert("RGBA"), glow.filter(ImageFilter.GaussianBlur(H * .008))).convert("RGB")
-    d = ImageDraw.Draw(base)
-    for i, l in enumerate(lines):
-        d.text((W / 2, cy + i * lh), l, font=f, fill=cover.CREAM, anchor="mm")
-    fa = ImageFont.truetype(cover.FONT_AUTHOR, int(H * .048))
-    ya = cy + (len(lines) - 1) * lh / 2 + f.size * .85
-    cover.spaced(d, (W / 2, ya), author, fa, cover.CREAM, fa.size * .30)
     # boton blanco con texto oscuro y un pequeno triangulo rojo (play)
     fb = ImageFont.truetype(cover.FONT_AUTHOR, int(H * .045))
     tw = d.textlength(button, font=fb)
@@ -62,7 +52,7 @@ def card(src, title, author, button, W=1920, H=1080, ytitle=.36, ybtn=.70):
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("image"); p.add_argument("title"); p.add_argument("out")
-    p.add_argument("--author", default="por Juan Pablo Marichal")
+    p.add_argument("--author", default=cover.AUTHOR)
     p.add_argument("--boton", default="Suscríbete al canal")
     p.add_argument("--ytitle", type=float, default=.36, help="altura del título (fracción del alto)")
     p.add_argument("--ybtn", type=float, default=.70, help="altura del botón (fracción del alto)")

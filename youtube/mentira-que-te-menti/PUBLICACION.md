@@ -170,3 +170,7 @@ mentira que te mentí, JPMarichal, canción en español, canción de amor, coque
 2. Texto de la descripción y de los capítulos.
 3. Hora de publicación.
 4. ~~Créditos~~ (confirmados).
+
+## Miniatura (2026-11-27)
+Se cambió en YouTube por `v_narrativa/cover_estilo_canal/miniatura_1280x720.png` (título en mayúsculas y «Canción por Juan
+Pablo Marichal»). El primer cuadro del video conserva la portada anterior.
