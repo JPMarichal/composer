@@ -11,6 +11,8 @@ destacó el ritmo y el ensamble. Carpeta: `youtube/canto-de-sirena/`.
 Además de este documento rigen el estándar de producción de `AGENTS.md` y las secciones 0 y 4b de
 `skills/youtube-imagenes/SKILL.md` (ubicación de letra y audio, portada y tarjeta final).
 
+Lecciones de los tres primeros videos: `references/lecciones.md`.
+
 ## Reglas fijas
 - **Montaje directo** con `scripts/montar.py`. DaVinci Resolve solo si el autor quiere retocar a mano.
 - **La letra va integrada en el video.** El `.srt` es un subproducto, no la sustituye.
@@ -49,22 +51,24 @@ youtube/<cancion>/
 
 ## Procedimiento (✋ = esperar aprobación)
 
-1. ✋ **Origen y sentido** contados por el autor: preguntar antes de imaginar nada. Sirve también para la descripción.
-2. **Tiempos de la letra**, comprobados por dos vías desde el principio:
-   `D:\myapps\audio-venv\Scripts\python.exe scripts/align-lyrics.py "<letra.md>" "<audio>" youtube/<c>/letra/letra.srt`
-   y `... skills/youtube-animado/scripts/transcribir.py "<audio>" youtube/<c>/letra/transcripcion.json`.
-   Donde difieran, manda lo que se oye. La transcripción también detecta repeticiones que la letra escrita no trae.
-   Preferir el WAV maestro; comprobar que sea la misma toma que el mp3.
-3. ✋ **Guion por tomas**: fases narrativas, fichas de personajes (una sola ficha por personaje), reglas visuales de
-   la canción (qué es decoroso aquí, qué no debe aparecer), luz y hora de cada fase con su continuidad día/noche,
-   y material anterior reutilizable.
-4. ✋ **Prueba de estilo**: 3 imágenes + 2 clips.
-5. ✋ **Imágenes por sección** en una hoja de revisión (una página con todas las tomas de la sección).
-6. **Animar los momentos clave** (entre un tercio y la mitad de las tomas), un clip a la vez.
-7. ✋ **Borradores**: por sección y luego completo. El autor revisa con sonido.
-8. **Final**: portada (`youtube/cover.py`), tarjeta (`youtube/endcard.py`), `montar.py`, miniatura y `PUBLICACION.md`.
-   Pasar la lista de verificación antes de entregar.
-9. ✋ **Respaldo y publicación**: `respaldar.py`; Estreno solo tras un sí.
+Un video se conduce con `just video-*`. Cada etapa termina con su checklist (`checklists.json`): **no se pasa a la
+siguiente sin completarlo**. Lo automático se comprueba solo; lo revisado se marca con `video-ok` **solo después de
+mirarlo**; lo que decide el autor se registra con `video-autor` citando sus palabras. Para retomar un video:
+`just video-estado <c>`.
+
+| Etapa | Hacer | Comandos (`just video-…`) | Checklist |
+|---|---|---|---|
+| 1 | ✋ Preguntar sentido y origen; tiempos de la letra antes de abrir el navegador | `nuevo`, `transcribir`, `alinear` | `inicio` |
+| 2 | ✋ Reglas visuales y guion por tomas; tomas y tiempos en `guion/montaje.json` | — | `guion` |
+| 3 | ✋ Prueba de estilo: 3 imágenes y 1 o 2 clips en `pruebas/` | — | `estilo` |
+| 4 | Imágenes por sección; elegir versiones; tapar firmas | `descargar`, `elegir`, `firmas` | `imagenes` |
+| 5 | Animar los momentos clave (de un tercio a casi todas, según el tono) | `clips`, `revisar` | `clips` |
+| 6 | Portada, tarjeta y planos | `portada`, `planos` | `montaje` |
+| 7 | ✋ Montar y entregar | `montar` | `entrega` |
+| 8 | ✋ Respaldar y publicar (skill `youtube-publicar`) | `respaldar` | `publicacion` |
+
+Si la alineación y la transcripción difieren, manda lo que se oye. Preferir el WAV maestro y comprobar que sea la
+misma toma que el mp3. Datos de cada video: `references/proyecto.md`.
 
 ## Imágenes (Artistly)
 - `https://app.artistly.ai/ai/image-designer-v6` → «Create From Prompt», 16:9 (1344×768), **Private**.
@@ -89,38 +93,26 @@ youtube/<cancion>/
 
 ## Montaje
 ```powershell
-python skills/youtube-animado/scripts/montar.py youtube/<cancion>/proyecto.json
+just video-montar <cancion>
 ```
+- No renderiza si falla una comprobación automática de `montaje`. Es reanudable.
 - Cortes en el inicio de cada frase (tiempos corregidos), no repartidos en partes iguales.
-- Alternar acercar y alejar en los cuadros fijos. Disolvencia solo donde la narración lo pida (el cierre).
+- Alternar acercar y alejar en los cuadros fijos. Disolvencia entre todas las tomas con `"transiciones": "pares"`.
 - Un momento decisivo (la mirada final) se deja completo y se sostiene su último cuadro.
-- Es reanudable: se puede interrumpir y volver a lanzar.
 
 ## Al publicar
-Cada video lleva **pantalla final**: botón de suscripción y un video «La mejor opción para el usuario», sin tapar
-título ni autoría, para que los videos del canal se recomienden entre sí. El 2026-11-27 se pusieron también en los
-videos musicales anteriores.
-
-## Lista de verificación antes de entregar
-- [ ] Portada al inicio con título y «por Juan Pablo Marichal».
-- [ ] Letra visible, completa y a tiempo.
-- [ ] Tarjeta final con título, autoría y botón; deja sitio para la pantalla final de YouTube (5 a 20 s).
-- [ ] Miniatura igual al primer cuadro, con la autoría legible (mirarla antes de subirla).
-- [ ] `PUBLICACION.md` con origen, créditos y aviso de contenido alterado o sintético confirmados.
-- [ ] Revisión del decoro en cada imagen y clip; sin texto ni artefactos visibles.
-- [ ] Duración y decodificación comprobadas con `ffprobe` / `ffmpeg -f null`.
-- [ ] Respaldo verificado.
+Seguir `skills/youtube-publicar/SKILL.md`.
 
 ## Respaldo y limpieza
 ```powershell
-python skills/youtube-animado/scripts/respaldar.py youtube/<cancion>/proyecto.json
+just video-respaldar <cancion>
 ```
 Copia fuentes y video final a `P:\Canciones\video\<cancion>\` y verifica cada
 archivo por SHA-256 (anota todo en `respaldo.json`). No borra nada. La comprobación es contra la unidad local de
 pCloud: la subida a la nube la termina pCloud en segundo plano.
 
 ```powershell
-python skills/youtube-animado/scripts/auditar.py youtube canvas
+just video-auditar youtube
 ```
 Informe de solo lectura de duplicados y sobrantes. **Borrar o mover siempre requiere permiso**, con la lista y los
 tamaños a la vista; nunca tocar carpetas de un video en el que trabaja otra sesión.

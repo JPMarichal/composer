@@ -298,6 +298,78 @@ voice-analysis prefix range artist:
     $filename=$(printf "%s_%s_%s.md" "$prefix" "$range" "$artist" | tr ' ' '_' | tr '[:lower:]' '[:upper:]')
     {{node}} src/voice-analysis.js "{{prefix}}" "{{range}}" "{{artist}}" > voces/$filename
 
+# ─── Video animado (skills/youtube-animado) ────────────────
+
+video := "python skills/youtube-animado/scripts/video.py"
+
+# Crea la carpeta de un video: just video-nuevo mi-cancion "Mi canción" "P:\ruta\audio.wav"
+video-nuevo slug titulo audio:
+    {{video}} nuevo "{{slug}}" "{{titulo}}" "{{audio}}"
+
+# Etapas pendientes de todos los videos, o de uno: just video-estado [cancion]
+video-estado slug="":
+    {{video}} estado "{{slug}}"
+
+# Checklist de una etapa: inicio guion estilo imagenes clips montaje entrega publicacion
+video-check slug etapa:
+    {{video}} check "{{slug}}" "{{etapa}}"
+
+# Marca puntos ya revisados: just video-ok mi-cancion imagenes metafora,rostros
+video-ok slug etapa ids:
+    {{video}} ok "{{slug}}" "{{etapa}}" "{{ids}}"
+
+# Registra una aprobación con las palabras del autor
+video-autor slug etapa id palabras:
+    {{video}} ok "{{slug}}" "{{etapa}}" "{{id}}" --autor "{{palabras}}"
+
+# Transcribe el audio (terminarlo antes de usar el navegador)
+video-transcribir slug:
+    {{video}} transcribir "{{slug}}"
+
+# Alinea letra/letra.txt con el audio
+video-alinear slug:
+    {{video}} alinear "{{slug}}"
+
+# Baja las imágenes anotadas en guion/imagenes.json y arma hojas de contacto
+video-descargar slug:
+    {{video}} descargar "{{slug}}"
+
+# Copia las versiones elegidas a media/ (flag: --forzar para reemplazar)
+video-elegir slug flag="":
+    {{video}} elegir "{{slug}}" {{flag}}
+
+# Tapa las firmas falsas anotadas en guion/firmas.json
+video-firmas slug:
+    {{video}} firmas "{{slug}}"
+
+# Extrae el zip de clips, los renombra por toma y arma las hojas de revisión
+video-clips slug zip:
+    {{video}} clips "{{slug}}" "{{zip}}"
+
+# Rehace las hojas de revisión de clips
+video-revisar slug:
+    {{video}} revisar "{{slug}}"
+
+# Genera proyecto.json desde guion/montaje.json
+video-planos slug:
+    {{video}} planos "{{slug}}"
+
+# Portada, miniatura y tarjeta final desde portada/base.jpg (flag: --forzar para rehacer)
+video-portada slug base="" flag="":
+    {{video}} portada "{{slug}}" "{{base}}" {{flag}}
+
+# Monta el video, crea la vista previa y pasa el checklist de entrega (reanudable)
+video-montar slug:
+    {{video}} montar "{{slug}}"
+
+# Respalda en P: con verificación y muestra el checklist de publicación
+video-respaldar slug:
+    {{video}} respaldar "{{slug}}"
+
+# Informe de duplicados y sobrantes (solo lectura)
+video-auditar dir="youtube":
+    python skills/youtube-animado/scripts/auditar.py "{{dir}}"
+
 # ─── Ayuda ─────────────────────────────────────────────────
 
 default:

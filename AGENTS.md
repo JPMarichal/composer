@@ -68,6 +68,8 @@ Reglas no negociables. Incumplir cualquiera = canción rechazada.
 - `skills/spotify-canvas/SKILL.md` — crear el Canvas de Spotify (video vertical en loop, mono o multiescena) desde la letra: ilustraciones con ComfyUI + animación en código + ffmpeg.
 - `skills/youtube-imagenes/SKILL.md` — imágenes (no video) para el video musical de YouTube: concepto, ilustraciones 16:9 con ComfyUI, revisión, portada/miniatura y entrega para montar en DaVinci Resolver.
 - `skills/youtube-montaje-resolver/SKILL.md` — montaje del video en DaVinci Resolver (versión gratuita) vía FCPXML: cortes, audio, movimientos y títulos de la letra. Camtasia solo de respaldo.
+- `skills/youtube-animado/SKILL.md` — video animado (clips + cuadros fijos), por etapas con checklists y `just video-*`.
+- `skills/youtube-publicar/SKILL.md` — publicación en YouTube: ficha, Studio, Estreno, pantalla final y difusión.
 - `.claude/skills/playlist-promotion/SKILL.md` — crear playlists promocionales Spotify.
 - `.claude/skills/playlist-outreach/SKILL.md` — generar DMs de outreach.
 - `.claude/skills/songcase-analysis/SKILL.md` — analizar canciones externas.
@@ -76,11 +78,11 @@ Reglas no negociables. Incumplir cualquiera = canción rechazada.
 
 ## Estándar de producción de video (YouTube)
 
-Aplica a todo video nuevo del canal:
+Aplica a todo video nuevo del canal. **Checklists** por etapa en `skills/youtube-animado/checklists.json`: pasar la que corresponda (`just video-check <cancion> <etapa>`) antes de avanzar, también en videos hechos con los otros skills.
 1. **Primer cuadro:** la portada con título y «por Juan Pablo Marichal» (≈ 3,5 s). `youtube/cover.py`.
 2. **Último plano:** tarjeta final con título, «por Juan Pablo Marichal» y botón blanco «Suscríbete al canal». `youtube/endcard.py`.
 3. Una imagen por frase de la letra; estilo elegido por canción con el usuario; versiones previas se conservan aparte.
-4. Montaje en DaVinci Resolve (gratuito) vía FCPXML: `skills/youtube-montaje-resolver/SKILL.md`.
+4. Montaje, con la letra integrada: video animado directo con ffmpeg (`just video-montar`); video de imágenes en DaVinci Resolve (gratuito) vía FCPXML (`skills/youtube-montaje-resolver/SKILL.md`).
 5. Descripción de YouTube: tesis y **origen que cuenta el autor** (se le pregunta antes de escribirla), formato de 5 partes, letra completa, capítulos y créditos («Letra, tonada y voz inicial: JPMarichal…»); se guarda en `youtube/<cancion>/PUBLICACION.md`. Marcar «contenido alterado o sintético» si las imágenes son realistas.
 6. Publicar como **Estreno** (reloj regresivo), a la hora aprobada por el autor, y solo tras un sí explícito antes de pulsar «Programar».
 7. Una imagen **por frase**, con estilo propuesto y probado en 3 escenas antes de generar: `skills/youtube-imagenes/SKILL.md`.
@@ -107,6 +109,11 @@ just deezer "c" "a"          # Metadata vía Deezer
 just audio-analyze "archivo" # Analizar audio local con librosa
 just kw-spotify "t" "ES"     # Verificar demanda de keyword en Spotify
 just kw-trends "t" "ES"      # Verificar tendencia en Google Trends
+just video-estado            # Etapas pendientes de cada video
+just video-nuevo c "T" audio # Carpeta de un video animado nuevo
+just video-check c etapa     # Checklist de una etapa
+just video-montar c          # Montar, vista previa y checklist de entrega
+just video-respaldar c       # Respaldo verificado en P:
 ```
 
 ## Flujo de publicación de canción

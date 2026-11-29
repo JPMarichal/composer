@@ -1,0 +1,294 @@
+{
+ "nombre": "nada_se_pierde_hoy",
+ "titulo": "Nada se pierde hoy",
+ "audio": "P:\\Canciones\\audio\\wav\\Nada se pierde hoy.wav",
+ "fps": 24,
+ "fin": 234.1,
+ "transiciones": "pares",
+ "fundido_salida": 1.5,
+ "letra": "letra/nada_se_pierde_hoy.es.srt",
+ "salida": "entrega",
+ "trabajo": "_trabajo",
+ "planos": [
+  {
+   "t": 0,
+   "fuente": "portada/portada_1920x1080.png",
+   "fijo": true
+  },
+  {
+   "t": 3.4,
+   "fuente": "media/t02.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 9.5,
+   "fuente": "media/t03.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 15.3,
+   "fuente": "media/t04.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 20.7,
+   "fuente": "media/t05.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 25.9,
+   "fuente": "media/t06.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 29.9,
+   "fuente": "media/t07.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 33.3,
+   "fuente": "media/t08.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 36.5,
+   "fuente": "media/t09.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 41.7,
+   "fuente": "media/t10.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 46.1,
+   "fuente": "media/t11.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 50.9,
+   "fuente": "media/t12.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 55.7,
+   "fuente": "media/t13.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 58.8,
+   "fuente": "media/t14.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 61.8,
+   "fuente": "media/t15.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 65.9,
+   "fuente": "media/t16.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 72.0,
+   "fuente": "media/t17.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 79.6,
+   "fuente": "media/t18.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 85.9,
+   "fuente": "media/t19.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 89.2,
+   "fuente": "media/t20.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 94.9,
+   "fuente": "media/t21.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 101.1,
+   "fuente": "media/t22.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 105.8,
+   "fuente": "media/t23.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 108.5,
+   "fuente": "media/t24.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 111.7,
+   "fuente": "media/t25.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 115.5,
+   "fuente": "media/t26.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 121.1,
+   "fuente": "media/t27.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 128.3,
+   "fuente": "media/t28.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 133.7,
+   "fuente": "media/t29.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 139.1,
+   "fuente": "media/t30.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 144.5,
+   "fuente": "media/t31.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 150.1,
+   "fuente": "media/t32.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 157.6,
+   "fuente": "media/t33.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 162.9,
+   "fuente": "media/t34.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 167.4,
+   "fuente": "media/t35.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 172.5,
+   "fuente": "media/t36.mp4",
+   "fundido": 1.1,
+   "estirar": 4.1,
+   "suave": true
+  },
+  {
+   "t": 176.7,
+   "fuente": "media/t37.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 179.9,
+   "fuente": "media/t38.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 186.1,
+   "fuente": "media/t39.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 189.0,
+   "fuente": "media/t40.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 192.1,
+   "fuente": "media/t41.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 198.4,
+   "fuente": "media/t42.mp4",
+   "fundido": 1.1
+  },
+  {
+   "t": 201.9,
+   "fuente": "media/t43.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 209.5,
+   "fuente": "media/t44.mp4",
+   "fundido": 1.1,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 219.0,
+   "fuente": "portada/tarjeta_final.png",
+   "fijo": true,
+   "fundido": 1.5
+  }
+ ]
+}

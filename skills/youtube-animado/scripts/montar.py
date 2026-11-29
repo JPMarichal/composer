@@ -41,8 +41,13 @@ def filtro(plano, n, fps):
     if "estirar" in plano:  # usa solo los primeros segundos del clip, estirados a lo que dura el plano
         usa = plano["estirar"]
         factor = (n / fps) / usa
+        if plano.get("suave"):  # camara lenta con cuadros intermedios calculados, sin tirones
+            ritmo = (f"minterpolate=fps={fps}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,"
+                     f"tpad=stop_mode=clone:stop={fps}")
+        else:
+            ritmo = f"fps={fps},tpad=stop_mode=clone:stop=3"
         return (f"{BASE},trim=duration={usa},setpts={factor:.5f}*(PTS-STARTPTS),"
-                f"fps={fps},tpad=stop_mode=clone:stop=3,trim=end_frame={n}")
+                f"{ritmo},trim=end_frame={n}")
     desde = plano.get("desde", 0)
     return (f"trim=start={desde},setpts=PTS-STARTPTS,fps={fps},{BASE},"
             f"tpad=stop_mode=clone:stop={n},trim=end_frame={n}")
@@ -134,6 +139,71 @@ def segmentos_de(proyecto, raiz, trabajo):
     return resultado
 
 
+def segmentos_por_pares(proyecto, raiz, trabajo):
+    """Disolvencia entre TODAS las tomas con poca memoria: cada plano se codifica solo y cada fundido, de dos en dos.
+
+    Se activa con "transiciones": "pares". La disolvencia empieza en el segundo `t` del plano que entra.
+    """
+    fps = proyecto.get("fps", 24)
+    planos = proyecto["planos"]
+    fin = proyecto["fin"]
+    tiempos = [p["t"] for p in planos] + [fin]
+    assert tiempos[0] == 0, "el primer plano debe empezar en 0"
+    assert all(b > a for a, b in zip(tiempos, tiempos[1:])), "tiempos fuera de orden"
+    faltan = [p["fuente"] for p in planos if not (raiz / p["fuente"]).is_file()]
+    assert not faltan, f"faltan fuentes: {faltan}"
+    cuadros = [round(t * fps) for t in tiempos]
+    entrada = [round(p.get("fundido", 0) * fps) if i else 0 for i, p in enumerate(planos)]
+
+    def clave(texto, *archivos):
+        h = hashlib.sha1(texto.encode())
+        for a in archivos:
+            h.update(a.read_bytes())
+        return h.hexdigest()[:10]
+
+    bases = []
+    for i, p in enumerate(planos):
+        n = cuadros[i + 1] - cuadros[i]
+        assert entrada[i] < n, f"fundido mas largo que el plano: {p['fuente']}"
+        largo = n + (entrada[i + 1] if i + 1 < len(planos) else 0)
+        fuente = raiz / p["fuente"]
+        cadena = f"[0:v]{filtro(p, largo, fps)},format=yuv420p[v]"
+        destino = trabajo / f"base{i:03d}_{clave(f'{fps}|{cadena}', fuente)}.mp4"
+        if not destino.exists():
+            temporal = destino.with_suffix(".tmp.mp4")
+            ffmpeg("-i", fuente, "-filter_complex", cadena, "-map", "[v]", "-an", "-c:v", "libx264",
+                   "-preset", "fast", "-crf", "12", "-r", fps, temporal)
+            temporal.replace(destino)
+            print("toma", i, p["fuente"], flush=True)
+        bases.append(destino)
+
+    resultado = []
+    for i, p in enumerate(planos):
+        n = cuadros[i + 1] - cuadros[i]
+        if entrada[i]:
+            previo = cuadros[i] - cuadros[i - 1]
+            f = entrada[i]
+            grafo = (f"[0:v]trim=start_frame={previo}:end_frame={previo + f},setpts=PTS-STARTPTS,settb=AVTB[a];"
+                     f"[1:v]trim=end_frame={f},setpts=PTS-STARTPTS,settb=AVTB[b];"
+                     f"[a][b]xfade=transition=fade:duration={f / fps}:offset=0,trim=end_frame={f},format=yuv420p[v]")
+            # el ultimo cuadro de xfade puede faltar: se completa con el plano que entra
+            grafo = grafo.replace(f",trim=end_frame={f},format", f",tpad=stop_mode=clone:stop=2,trim=end_frame={f},format")
+            destino = trabajo / f"trans{i:03d}_{clave(grafo, bases[i - 1], bases[i])}.mp4"
+            if not destino.exists():
+                codificar(destino, [bases[i - 1], bases[i]], grafo, fps)
+            resultado.append(destino)
+        efectos = [f"trim=start_frame={entrada[i]}:end_frame={n}", "setpts=PTS-STARTPTS"]
+        if i == len(planos) - 1 and proyecto.get("fundido_salida", 1.0):
+            salida = proyecto.get("fundido_salida", 1.0)
+            efectos.append(f"fade=t=out:st={(n - entrada[i]) / fps - salida}:d={salida}")
+        grafo = f"[0:v]{','.join(efectos)},format=yuv420p[v]"
+        destino = trabajo / f"cuerpo{i:03d}_{clave(grafo, bases[i])}.mp4"
+        if not destino.exists():
+            codificar(destino, [bases[i]], grafo, fps)
+        resultado.append(destino)
+    return resultado
+
+
 def leer_srt(ruta):
     def segundos(marca):
         h, m, s = marca.replace(",", ".").split(":")
@@ -220,7 +290,8 @@ def main():
         else:
             ffmpeg("-sseof", "-0.2", "-i", origen, "-update", "1", destino)
 
-    segmentos = segmentos_de(proyecto, raiz, trabajo)
+    armar = segmentos_por_pares if proyecto.get("transiciones") == "pares" else segmentos_de
+    segmentos = armar(proyecto, raiz, trabajo)
     indice = trabajo / "lista.txt"
     indice.write_text("".join(f"file '{s.name}'\n" for s in segmentos), encoding="utf-8")
     sin_letra = salida / f"{nombre}_sin_letra.mp4"

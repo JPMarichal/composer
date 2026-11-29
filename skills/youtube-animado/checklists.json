@@ -1,0 +1,88 @@
+{
+ "inicio": {
+  "titulo": "1. Antes de imaginar nada",
+  "items": [
+   {"id": "audio", "texto": "El audio maestro existe y está anotado en guion/montaje.json", "auto": "audio"},
+   {"id": "letra", "texto": "letra/letra.txt con la letra del autor", "auto": "letra_txt"},
+   {"id": "sentido", "texto": "Sentido y origen contados por el autor, escritos en PUBLICACION.md", "auto": "sentido"},
+   {"id": "tiempos", "texto": "Transcripción terminada antes de usar el navegador (la grabación manda: repeticiones)", "auto": "transcripcion"},
+   {"id": "servicios", "texto": "Unidad P: montada y sesión abierta en cada servicio"},
+   {"id": "terminos", "texto": "Términos dudosos del autor confirmados (por ejemplo, «cameos»)"}
+  ]
+ },
+ "guion": {
+  "titulo": "2. Guion por tomas",
+  "items": [
+   {"id": "reglas", "texto": "guion/reglas.md: metáfora que no puede romperse, decoro, lo que no debe aparecer, luz por fase", "auto": "reglas"},
+   {"id": "personajes", "texto": "Una ficha por personaje; en grupos, cada rostro con edad, complexión, vello y ropa distintos"},
+   {"id": "adiciones", "texto": "Marcado lo que agrega el guion y no está en la letra; nada induce una inferencia falsa"},
+   {"id": "historia", "texto": "Época: historia y geografía revisadas toma por toma (o no aplica)"},
+   {"id": "calma", "texto": "Fluidez según el tono; sin ropa que se infle o parezca deformarse"},
+   {"id": "aprobado", "texto": "El autor aprobó el guion", "autor": true}
+  ]
+ },
+ "estilo": {
+  "titulo": "3. Prueba de estilo",
+  "items": [
+   {"id": "muestras", "texto": "Al menos 3 imágenes de prueba en pruebas/", "auto": "pruebas"},
+   {"id": "clips", "texto": "1 o 2 clips de prueba vistos"},
+   {"id": "aprobado", "texto": "El autor aprobó estilo y personajes (opciones A/B si hubo duda)", "autor": true}
+  ]
+ },
+ "imagenes": {
+  "titulo": "4. Imágenes (mirar _trabajo/seleccion.jpg y esquinas.jpg)",
+  "items": [
+   {"id": "completas", "texto": "Cada toma tiene su imagen en media/", "auto": "imagenes"},
+   {"id": "repetidas", "texto": "Ninguna imagen repetida byte por byte", "auto": "sin_repetidas"},
+   {"id": "metafora", "texto": "La metáfora y las reglas de guion/reglas.md se cumplen en CADA toma"},
+   {"id": "rostros", "texto": "Sin rostros clonados ni personas de más"},
+   {"id": "defectos", "texto": "Sin firmas, texto, manos deformes, armas apuntando a quien no toca ni objetos equívocos"},
+   {"id": "decoro", "texto": "Decoro en cada imagen; sin café"},
+   {"id": "vigentes", "texto": "Al autor se le muestran solo las versiones elegidas"}
+  ]
+ },
+ "clips": {
+  "titulo": "5. Clips (mirar _trabajo/revision_*.jpg)",
+  "items": [
+   {"id": "completos", "texto": "Cada toma animada tiene su clip en media/", "auto": "clips"},
+   {"id": "enteros", "texto": "Cada clip revisado hasta el final: nada sale de cuadro, se rompe ni se degrada"},
+   {"id": "recortes", "texto": "Recortes anotados como \"util\" o \"desde\" en guion/montaje.json"},
+   {"id": "privados", "texto": "Imágenes y clips privados (sin galería pública), 16:9; archivos ya descargados"}
+  ]
+ },
+ "montaje": {
+  "titulo": "6. Montaje (antes de renderizar)",
+  "items": [
+   {"id": "proyecto", "texto": "proyecto.json corresponde a guion/montaje.json", "auto": "proyecto"},
+   {"id": "fuentes", "texto": "Todas las fuentes del montaje existen", "auto": "fuentes"},
+   {"id": "srt", "texto": "Letra .srt válida, sin traslapes y dentro del video", "auto": "srt"},
+   {"id": "portada", "texto": "Portada como primer cuadro durante al menos 3 s", "auto": "plano_portada"},
+   {"id": "tarjeta", "texto": "Tarjeta final de 5 a 20 s para la pantalla final", "auto": "plano_tarjeta"},
+   {"id": "momentos", "texto": "Los cortes caen al inicio de cada frase; el momento clave no se trunca"}
+  ]
+ },
+ "entrega": {
+  "titulo": "7. Antes de entregar al autor",
+  "items": [
+   {"id": "video", "texto": "Video final 1920×1080 con la duración prevista", "auto": "video"},
+   {"id": "decodifica", "texto": "Decodifica completo sin errores", "auto": "decodifica"},
+   {"id": "miniatura", "texto": "Miniatura 1280×720 igual al primer cuadro", "auto": "miniatura"},
+   {"id": "autoria", "texto": "Portada luminosa; título y «Canción por Juan Pablo Marichal» legibles en pequeño"},
+   {"id": "cuadros", "texto": "Revisados cuadros a lo largo de todo el video, con la letra visible"},
+   {"id": "informe", "texto": "Dichas al autor las imperfecciones conocidas y lo que no se revisó (p. ej. verlo con sonido)"},
+   {"id": "aprobado", "texto": "El autor vio el video y lo aprobó", "autor": true}
+  ]
+ },
+ "publicacion": {
+  "titulo": "8. Antes de «Programar»",
+  "items": [
+   {"id": "ficha", "texto": "PUBLICACION.md sin datos por confirmar (origen, créditos)", "auto": "ficha"},
+   {"id": "respaldo", "texto": "Respaldo en P: verificado y al día", "auto": "respaldo"},
+   {"id": "textos", "texto": "Textos públicos sin nombres de herramientas, en español de México"},
+   {"id": "sintetico", "texto": "«Contenido alterado o sintético» marcado si las imágenes son realistas"},
+   {"id": "pantalla", "texto": "Pantalla final: suscripción y video recomendado sin tapar título ni autoría"},
+   {"id": "estreno", "texto": "Configurado como Estreno, con miniatura, categoría Música y no dirigido a niños"},
+   {"id": "si", "texto": "Sí explícito del autor, con fecha y hora, antes de pulsar «Programar»", "autor": true}
+  ]
+ }
+}

@@ -1,0 +1,341 @@
+{
+ "titulo": "El último eslabón",
+ "tomas": [
+  {
+   "id": "i1",
+   "letra": "(introducción)",
+   "prompt_imagen": "No people. A long muddy dirt road crossing bare Missouri countryside at dawn, leafless trees, low mist, a distant wooden fence. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "Slow forward camera glide along the muddy road. Mist drifts softly. Bare branches barely move.",
+   "usa": null
+  },
+  {
+   "id": "i2",
+   "letra": "(introducción)",
+   "prompt_imagen": "Very wide shot, far away: a short line of exactly five chained prisoners walking in single file along a muddy road under a heavy grey sky, two guards beside them, tiny figures seen from behind. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The line of chained prisoners walks slowly away along the road. The foreground chain sways gently and stays continuous. Slow forward camera glide.",
+   "usa": null
+  },
+  {
+   "id": "i3",
+   "letra": "(introducción)",
+   "prompt_imagen": "No people. Close view at ground level of a heavy rusted iron chain lying across wet brown mud, shallow puddle reflecting a grey sky. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "Slow camera slide along the chain at ground level. The water in the puddle trembles gently.",
+   "usa": null
+  },
+  {
+   "id": "01",
+   "letra": "El que cierra la cadena de eslabones",
+   "prompt_imagen": "Extreme close-up of one huge rusted iron chain link in the foreground; far behind, softly blurred, a line of chained men walking away on a muddy road, seen from behind. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The chained men walk slowly away. The foreground chain sways gently and stays unbroken. The camera pulls back a little.",
+   "usa": null
+  },
+  {
+   "id": "02",
+   "letra": "Al que llevan a pagar por sus errores",
+   "prompt_imagen": "Exactly two people: seen from behind, a youthful Black man about 28 years old, lean and strong, short hair, very short thin beard, wearing a collarless homespun cotton shirt under an oversized torn faded dark blue wool coat of an ordinary private soldier with plain bare shoulders and brass buttons, walks with hands chained in front, while one of the guards in worn grey and brown mismatched 1860s clothes, faces shadowed walks ahead holding the chain taut. Muddy road. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The chained prisoners walk slowly forward, the chain between them swaying gently and staying unbroken. The camera follows.",
+   "usa": null
+  },
+  {
+   "id": "03",
+   "letra": "El que deja huellas de sangre al marchar",
+   "prompt_imagen": "Ground level close-up of the bare feet and rolled blue trouser legs of a Black man walking on dry cracked earth, leaving faint dark footprints behind, a trailing iron chain. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The bare feet take slow steps forward, the camera tracks sideways at ground level.",
+   "usa": null
+  },
+  {
+   "id": "04",
+   "letra": "El que lleva una vida encadenado",
+   "prompt_imagen": null,
+   "prompt_video": "Very slow camera push in toward the shackled wrists. The hands stay still, only one finger moves slightly. The chain barely sways.",
+   "usa": "pruebas/p04_munecas_v3.jpg"
+  },
+  {
+   "id": "05",
+   "letra": "Condenado hoy a verse fusilado",
+   "prompt_imagen": "No faces. Long dark shadows of a few men holding muskets with bayonets pointed down at rest, cast on a weathered whitewashed wooden wall, dry ground below. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The shadows lengthen and creep slowly across the wall. Nobody appears.",
+   "usa": null
+  },
+  {
+   "id": "06",
+   "letra": "Sin un juicio que vista la doble moral",
+   "prompt_imagen": "Exactly one man: a stern white officer in a worn grey 1860s frock coat, seen from chest down, folding a sheet of paper without reading it, beside a rough wooden camp table. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "His hands slowly fold the paper once while the camera glides past him.",
+   "usa": null
+  },
+  {
+   "id": "07",
+   "letra": "Oh, Isabel de Misurí",
+   "prompt_imagen": null,
+   "prompt_video": "He slowly turns his face a little toward the viewer and blinks, mouth closed. Gentle camera push in. Clouds drift.",
+   "usa": "pruebas/p07_rostro_v2a.jpg"
+  },
+  {
+   "id": "08",
+   "letra": "Sólo quería vivir por ti",
+   "prompt_imagen": null,
+   "prompt_video": "A soft breeze moves the warm light and the grass. She breathes calmly and keeps gazing at the horizon, mouth closed.",
+   "usa": "pruebas/p08_isabel_v2.jpg"
+  },
+  {
+   "id": "09",
+   "letra": "Y hoy quiero ser el último eslabón",
+   "prompt_imagen": "Over the shoulder view from behind a youthful Black man about 28 years old, lean and strong, short hair, very short thin beard, wearing a collarless homespun cotton shirt under an oversized torn faded dark blue wool coat of an ordinary private soldier with plain bare shoulders and brass buttons, standing at the very end of a line of chained men on a muddy road, the line stretching away in front of him, empty road behind. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The chained men walk very slowly forward. The chain between them stays continuous. Slow camera push past his shoulder.",
+   "usa": null
+  },
+  {
+   "id": "10",
+   "letra": "Antes del triunfo de la Unión",
+   "prompt_imagen": "No people. Wide landscape of rolling hills at dawn with a far column of dust rising on the horizon under a break of pale light in the clouds. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The camera rises slowly. The distant dust rolls gently and light spreads across the hills.",
+   "usa": null
+  },
+  {
+   "id": "11",
+   "letra": "Enrolado sin vocación de soldado",
+   "prompt_imagen": "Exactly two people: a white sergeant in a dark blue 1860s uniform hands a folded blue wool coat to a young bewildered Black man in a ragged cotton work shirt, outside a canvas tent. Hazy faded sepia and slate blue light of a memory. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The sergeant slowly extends the folded coat and the young man receives it with both hands.",
+   "usa": null
+  },
+  {
+   "id": "12",
+   "letra": "Capturado antes del triunfo de su lado",
+   "prompt_imagen": "Thick drifting gunsmoke in a field; close view of two dark hands in blue torn sleeves letting go of a long musket that falls toward the grass. No faces. Hazy faded sepia and slate blue light of a memory. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "Smoke drifts across the frame. The hands open slowly and the musket sinks toward the grass.",
+   "usa": null
+  },
+  {
+   "id": "13",
+   "letra": "Ah, qué engaños reviste la libertad",
+   "prompt_imagen": "High angle view of a muddy rain puddle reflecting the face and shoulders of a youthful Black man about 28 years old, lean and strong, short hair, very short thin beard, wearing a collarless homespun cotton shirt under an oversized torn faded dark blue wool coat of an ordinary private soldier with plain bare shoulders and brass buttons, rippled reflection, bare trees reflected. Hazy faded sepia and slate blue light of a memory. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "A drop falls and slow ripples gently distort the reflection.",
+   "usa": null
+  },
+  {
+   "id": "14",
+   "letra": "Y ahora que vuelve a estar encadenado",
+   "prompt_imagen": "Extreme close-up of a rough hand in a grey sleeve closing a heavy iron shackle around the wrist of a Black man whose torn blue sleeve is visible. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The rough hand slowly presses the iron shackle closed. Very little movement.",
+   "usa": null
+  },
+  {
+   "id": "15",
+   "letra": "Que no marcha sino que se ve empujado",
+   "prompt_imagen": "Exactly two people: a youthful Black man about 28 years old, lean and strong, short hair, very short thin beard, wearing a collarless homespun cotton shirt under an oversized torn faded dark blue wool coat of an ordinary private soldier with plain bare shoulders and brass buttons, stumbles forward on the muddy road with chained hands while one of the guards in worn grey and brown mismatched 1860s clothes, faces shadowed pushes his back with an open hand. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The chained prisoners trudge slowly forward, the nearest stumbles slightly and straightens. The chain stays unbroken.",
+   "usa": null
+  },
+  {
+   "id": "16",
+   "letra": "Hoy comprende que es parte del costo a pagar",
+   "prompt_imagen": "Extreme close-up of the eyes and upper face of a youthful Black man about 28 years old, lean and strong, short hair, very short thin beard, wearing a collarless homespun cotton shirt under an oversized torn faded dark blue wool coat of an ordinary private soldier with plain bare shoulders and brass buttons, eyes calm and firm, a reflection of pale sky in them. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "Very slow push in toward his eyes. He blinks once and his gaze becomes steady and firm.",
+   "usa": null
+  },
+  {
+   "id": "17",
+   "letra": "Oh, Isabel de Misurí",
+   "prompt_imagen": "Exactly one woman: a young Black woman wearing a cream cotton headscarf and a simple modest cream cotton dress with long sleeves and a high round neckline, pauses her washing at a wooden tub in the yard of a small cabin and lifts her eyes toward the far southern horizon. Warm amber evening light, golden glow, tender mood. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "She slowly straightens and lifts her eyes to the horizon, mouth closed. Hanging linen moves in the breeze.",
+   "usa": null
+  },
+  {
+   "id": "18",
+   "letra": "Sólo quería vivir por ti",
+   "prompt_imagen": "Exactly one woman, close portrait in profile: a young Black woman wearing a cream cotton headscarf and a simple modest cream cotton dress with long sleeves and a high round neckline, eyes full of hope, one hand over her heart, golden sky behind. Warm amber evening light, golden glow, tender mood. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "Slow camera push in. She closes her eyes for a moment and opens them, mouth closed.",
+   "usa": null
+  },
+  {
+   "id": "19",
+   "letra": "Y hoy quiero ser el último eslabón",
+   "prompt_imagen": "Exactly one man, close portrait in profile facing the opposite side: a youthful Black man about 28 years old, lean and strong, short hair, very short thin beard, wearing a collarless homespun cotton shirt under an oversized torn faded dark blue wool coat of an ordinary private soldier with plain bare shoulders and brass buttons, gazing far away at the horizon with longing, bare trees behind. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "Slow camera push in. He keeps gazing far away and breathes deeply, mouth closed.",
+   "usa": null
+  },
+  {
+   "id": "20",
+   "letra": "Antes del triunfo de la Unión",
+   "prompt_imagen": "Very wide view from behind: a young Black woman wearing a cream cotton headscarf and a simple modest cream cotton dress with long sleeves and a high round neckline, small figure standing alone on a grassy hill looking south over a vast valley under a great sky of gold turning to cold blue. Warm amber evening light, golden glow, tender mood. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "Clouds drift across the great sky, the grass ripples, she stands still. The camera rises slowly.",
+   "usa": null
+  },
+  {
+   "id": "21",
+   "letra": "Ya resuena el redoble del tambor",
+   "prompt_imagen": "Close-up of a weathered military field drum and two wooden drumsticks held by a young soldier's hands in blue sleeves, dust in the air. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The drumsticks beat the drum steadily, dust jumps on the drumhead.",
+   "usa": null
+  },
+  {
+   "id": "22",
+   "letra": "Al traspasar la frontera",
+   "prompt_imagen": "Wide shot of a long distant column of soldiers in dark blue 1860s uniforms wading across a broad river at morning, splashes catching the light. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The distant column wades steadily across the river, water glitters. The camera glides slowly over the water.",
+   "usa": null
+  },
+  {
+   "id": "23",
+   "letra": "Ya resuena el sonido de la Unión",
+   "prompt_imagen": "A distant 1860s United States flag catching bright sunlight between dark bare trees on a ridge, soldiers barely visible below. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The distant flag waves in the wind, the light grows. Slow zoom toward the flag.",
+   "usa": null
+  },
+  {
+   "id": "24",
+   "letra": "Poniendo fin a la guerra",
+   "prompt_imagen": "Close group of exactly three chained Black soldiers in torn blue coats lifting their faces toward a distant light with dawning hope. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The three chained men slowly lift their eyes higher toward the light. Mouths closed. Slow lateral camera movement.",
+   "usa": null
+  },
+  {
+   "id": "25",
+   "letra": "Ya se quiebra hasta el último eslabón",
+   "prompt_imagen": "Macro close-up of one rusted iron chain link with a thin fine bright crack across it, the link still whole and joined, dark blurred background. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "A tiny glint of light travels slowly along the fine crack. The link stays whole. Macro camera push in.",
+   "usa": null
+  },
+  {
+   "id": "26",
+   "letra": "Al momento de estallar mi corazón",
+   "prompt_imagen": "In the soft foreground the calm face of a youthful Black man about 28 years old, lean and strong, short hair, very short thin beard, wearing a collarless homespun cotton shirt under an oversized torn faded dark blue wool coat of an ordinary private soldier with plain bare shoulders and brass buttons; far behind, completely out of focus, a few musket barrels slowly being raised by dim figures. Dust motes suspended in light. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "Almost frozen time: dust motes float very slowly, the distant men raise their long muskets only slightly. His face stays calm, he blinks once.",
+   "usa": null
+  },
+  {
+   "id": "27",
+   "letra": "Lo que es tarde para mí",
+   "prompt_imagen": "Exactly one man seen from behind and slightly to the side: a youthful Black man about 28 years old, lean and strong, short hair, very short thin beard, wearing a collarless homespun cotton shirt under an oversized torn faded dark blue wool coat of an ordinary private soldier with plain bare shoulders and brass buttons, looking at a tiny distant flag on a far ridge at the end of the day. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The prisoners stand still, breathing. Clouds drift, the distant flag waves. Slow camera push toward the horizon. The chain stays unbroken.",
+   "usa": null
+  },
+  {
+   "id": "28",
+   "letra": "Es lo mejor para ti",
+   "prompt_imagen": "Exactly one woman: a young Black woman wearing a cream cotton headscarf and a simple modest cream cotton dress with long sleeves and a high round neckline, smiling gently, surrounded by soft glowing light as if imagined, flowers around her. Dreamlike luminous golden light of a vision. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "Soft light blooms around her. She smiles gently, mouth closed. Petals drift.",
+   "usa": null
+  },
+  {
+   "id": "29",
+   "letra": "Que mi sangre fértil riegue el suelo",
+   "prompt_imagen": "No people. Fresh green sprouts and small wildflowers pushing out of dark fertile earth after rain, dew drops shining. Dreamlike luminous golden light of a vision. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The green sprouts grow upward and unfold their leaves in the light. Slow camera rise.",
+   "usa": null
+  },
+  {
+   "id": "30",
+   "letra": "Y las aves se remonten hacia el cielo",
+   "prompt_imagen": "No people. A flock of birds rising from a golden field into an immense luminous sky. Dreamlike luminous golden light of a vision. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The flock of birds soars upward, the camera tilts up following them into the sky.",
+   "usa": null
+  },
+  {
+   "id": "31",
+   "letra": "Oh, Isabel de Misurí",
+   "prompt_imagen": "Exactly one woman, close frontal portrait: a young Black woman wearing a cream cotton headscarf and a simple modest cream cotton dress with long sleeves and a high round neckline, eyes shining, looking straight at the viewer. Warm amber evening light, golden glow, tender mood. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "Slow camera push in. She looks softly at the viewer and blinks, mouth closed.",
+   "usa": null
+  },
+  {
+   "id": "31b",
+   "letra": "(Isabel…)",
+   "prompt_imagen": null,
+   "prompt_video": "Very slow camera push in on his face. His mouth stays closed. He blinks once.",
+   "usa": "pruebas/p07_rostro_v2b.jpg"
+  },
+  {
+   "id": "32",
+   "letra": "Sólo quería ser para ti",
+   "prompt_imagen": "Close-up of exactly two hands almost touching: a woman's hand from the left bathed in warm amber light and a man's hand from the right, with a torn blue sleeve and iron shackle, in cold blue light. A narrow gap between fingertips. Split lighting, warm amber on the left and cold blue on the right. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The two hands drift very slowly toward each other without touching. The warm and cold light meet.",
+   "usa": null
+  },
+  {
+   "id": "33",
+   "letra": "Y hoy quiero ser el último eslabón",
+   "prompt_imagen": "Low angle full figure of a youthful Black man about 28 years old, lean and strong, short hair, very short thin beard, wearing a collarless homespun cotton shirt under an oversized torn faded dark blue wool coat of an ordinary private soldier with plain bare shoulders and brass buttons, bare feet, standing upright and dignified with chained hands, great sky behind him. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The camera rises slowly from below. The standing man breathes and keeps his head high, the old man stays seated. The chain stays unbroken.",
+   "usa": null
+  },
+  {
+   "id": "34",
+   "letra": "Antes del triunfo de la Unión",
+   "prompt_imagen": "A single bird taking off from a bare branch toward a bright break in the clouds, a tiny flag far away on the horizon. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The bird beats its wings and flies up into the bright sky. The camera rises.",
+   "usa": null
+  },
+  {
+   "id": "35",
+   "letra": "(final instrumental)",
+   "prompt_imagen": null,
+   "prompt_video": "Very slow camera push in on his calm face, eyes open, mouth closed. Almost still.",
+   "usa": "pruebas/p07_rostro_v2a.jpg"
+  },
+  {
+   "id": "36",
+   "letra": "(final instrumental)",
+   "prompt_imagen": "No people. Immense sky at first light with a small flock of birds very high, thin horizon of dark hills at the bottom edge. Dreamlike luminous golden light of a vision. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The camera tilts slowly up into the open sky while the small birds glide far away.",
+   "usa": null
+  },
+  {
+   "id": "i4",
+   "letra": "(interludio)",
+   "prompt_imagen": "No faces. A small military camp at dusk seen from afar, canvas tents, a campfire, stacked wagons, and in the foreground a chain fastened to a wooden post. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "Campfire smoke drifts and the fire flickers. Slow lateral camera movement.",
+   "usa": null
+  },
+  {
+   "id": "i5",
+   "letra": "(interludio)",
+   "prompt_imagen": "Exactly one man seen from far away and behind: a Black field worker in a ragged cotton shirt walking alone across a wide Missouri hemp field toward a split rail fence at morning. Hazy faded sepia and slate blue light of a memory. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The man walks slowly away across the field while the tall plants sway.",
+   "usa": null
+  },
+  {
+   "id": "i6",
+   "letra": "(interludio)",
+   "prompt_imagen": "No people. A narrow country road winding south through autumn Missouri fields toward blue hills, a lone leafless tree beside it. Hazy faded sepia and slate blue light of a memory. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "Slow forward camera glide along the country road. Grass sways.",
+   "usa": null
+  },
+  {
+   "id": "r1",
+   "letra": "Oh, Isabel de Misurí",
+   "prompt_imagen": "Exactly one woman: a young Black woman wearing a cream cotton headscarf and a simple modest cream cotton dress with long sleeves and a high round neckline, standing on a wooden porch at nightfall holding a lit lantern, looking toward the dark southern horizon. Warm amber evening light, golden glow, tender mood. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The lantern flame flickers and sways gently. She keeps looking to the horizon, mouth closed.",
+   "usa": null
+  },
+  {
+   "id": "r2",
+   "letra": "Sólo quería ser para ti",
+   "prompt_imagen": "Exactly one woman, medium shot: a young Black woman wearing a cream cotton headscarf and a simple modest cream cotton dress with long sleeves and a high round neckline, reaching one open hand gently forward toward the viewer, warm light behind her. Warm amber evening light, golden glow, tender mood. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "She slowly extends her open hand a little further, mouth closed. Soft camera push in.",
+   "usa": null
+  },
+  {
+   "id": "r3",
+   "letra": "Y quiero ser el último eslabón",
+   "prompt_imagen": "Exactly one man, medium shot from the waist up: a youthful Black man about 28 years old, lean and strong, short hair, very short thin beard, wearing a collarless homespun cotton shirt under an oversized torn faded dark blue wool coat of an ordinary private soldier with plain bare shoulders and brass buttons, standing tall with chin raised and calm resolve, a break of pale golden light in the grey sky behind him. Cold bluish overcast light, muted earth tones, quiet dignity. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "Clouds part slowly and the light grows on him. He stands still, mouth closed. Slow camera rise.",
+   "usa": null
+  },
+  {
+   "id": "r4",
+   "letra": "Antes del triunfo de la Unión",
+   "prompt_imagen": "No people. A wide valley at sunrise, a distant 1860s United States flag on a ridge catching the first golden light, birds crossing the sky. Dreamlike luminous golden light of a vision. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": "The distant flag waves, birds cross the sky, the sunlight spreads over the valley.",
+   "usa": null
+  },
+  {
+   "id": "00",
+   "letra": "(portada)",
+   "prompt_imagen": "Bright vivid composition for a cover: on the right half, close portrait of a youthful Black man about 28 years old, lean and strong, short hair, very short thin beard, wearing a collarless homespun cotton shirt under an oversized torn faded dark blue wool coat of an ordinary private soldier with plain bare shoulders and brass buttons, calm hopeful gaze, warm golden sunrise light on his face; on the left half open luminous golden sky with a few birds over distant hills, empty space for a title. Luminous golden sunrise, vivid gold and deep blue. Cinematic realistic oil painting, 1864 American Civil War era, rich visible brushwork, 16:9, no text.",
+   "prompt_video": null,
+   "usa": null
+  }
+ ]
+}
