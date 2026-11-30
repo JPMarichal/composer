@@ -78,7 +78,7 @@ Reglas no negociables. Incumplir cualquiera = canción rechazada.
 
 ## Estándar de producción de video (YouTube)
 
-Aplica a todo video nuevo del canal. **Checklists** por etapa en `skills/youtube-animado/checklists.json`: pasar la que corresponda (`just video-check <cancion> <etapa>`) antes de avanzar, también en videos hechos con los otros skills.
+Aplica a todo video nuevo del canal. **Repositorio único:** los archivos pesados de video viven en `P:\Canciones\video\` (en `youtube/` quedan enlaces de carpeta; `just video-repositorio estado`). **Checklists** por etapa en `skills/youtube-animado/checklists.json`: pasar la que corresponda (`just video-check <cancion> <etapa>`) antes de avanzar, también en videos hechos con los otros skills.
 1. **Primer cuadro:** la portada con título y «por Juan Pablo Marichal» (≈ 3,5 s). `youtube/cover.py`.
 2. **Último plano:** tarjeta final con título, «por Juan Pablo Marichal» y botón blanco «Suscríbete al canal». `youtube/endcard.py`.
 3. Una imagen por frase de la letra; estilo elegido por canción con el usuario; versiones previas se conservan aparte.
@@ -114,6 +114,7 @@ just video-nuevo c "T" audio # Carpeta de un video animado nuevo
 just video-check c etapa     # Checklist de una etapa
 just video-montar c          # Montar, vista previa y checklist de entrega
 just video-respaldar c       # Respaldo verificado en P:
+just video-repositorio estado # Pesados locales y enlaces a P:
 ```
 
 ## Flujo de publicación de canción

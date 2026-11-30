@@ -51,8 +51,8 @@ Fuentes: support.spotify.com (Canvas guidelines, content policy, fix-spotify-can
 Las letras están en el vault de Obsidian; **no hacer búsquedas recursivas en el disco**. Ruta directa:
 `C:\Users\jpmar\OneDrive\Documents\Obsidian Vault\Canciones\<Título>.md` (el nombre del archivo es el título exacto; si no coincide, listar solo ese directorio y filtrar por parte del título).
 Salidas fijas:
-- Video final: `P:\Canciones\audio\wav\love\assets\canvas\<Título>.mp4` (consecutivo " 2", " 3" si el usuario conserva una versión previa).
-- Fotogramas para aprobación: `P:\Canciones\audio\wav\love\assets\fotogramas\<slug>\` (puerta 2, ver 3b.5b).
+- Video final: `P:\Canciones\video\_canvas\publicados\<Título>.mp4` (consecutivo " 2", " 3" si el usuario conserva una versión previa).
+- Fotogramas para aprobación: `P:\Canciones\video\<slug>\fotogramas\` (puerta 2, ver 3b.5b).
 Carpeta de trabajo: `canvas/work_<slug>/`.
 
 ### Paso 1 — Leer la letra y extraer fielmente la imagen
@@ -83,7 +83,7 @@ D:\ComfyUI\.venv\Scripts\python.exe skills\spotify-canvas\scripts\animate_light.
 - `ffprobe`: 1080×1920, `h264`, `yuv420p`, 191 frames, 7,958 s, sin stream de audio, tamaño ≤ 15 MB.
 
 ### Paso 6 — Entregar
-Enviar el MP4 al usuario para que lo vea. **Pedir confirmación antes de sobrescribir** un archivo existente en `P:\Canciones\audio\wav\love\assets\canvas\<Título>.mp4` (nombre = título de la canción).
+Enviar el MP4 al usuario para que lo vea. **Pedir confirmación antes de sobrescribir** un archivo existente en `P:\Canciones\video\_canvas\publicados\<Título>.mp4` (nombre = título de la canción).
 
 ## 3b. Variante multiescena (onírica, para más engagement)
 
@@ -105,7 +105,7 @@ Cuando se pida "multiescena" o se quiera más ritmo que un solo plano. Caso: "Lo
 5b. **Puerta de revisión antes de renderizar (obligatoria).** Dos pasos, en este orden, y no se renderiza hasta completarlos:
    - **a) Autorrevisión de la IA:** abrir cada PNG y contrastarlo con una lista por escena: (1) cada elemento clave de la letra aparece y está bien interpretado; (2) el vestuario/atributos fijos del personaje (corbata, sin sombrero, edad, barba) están visibles; (3) **no hay objetos de otra escena** (p. ej. un farol que solo corresponde al plano del barco, colado en el plano de la sirena; el estilo común puede arrastrarlos: no meter objetos de una escena en el `style`); (4) sin texto, cables, troncos u otros artefactos de IA; (5) lo importante en la mitad superior. Si algo falla, borrar ese PNG, corregir el prompt (con negaciones) y regenerar solo esa escena.
    - **Canal principal de revisión = la carpeta, no el chat:** tras la autorrevisión, guardar SIEMPRE los fotogramas en la carpeta de `fotogramas` (más una hoja de contacto `hoja.jpg`) y decir la ruta al usuario, para que pueda revisarlos con independencia de la interfaz de la IA. El envío por chat es solo un extra.
-   - **b) Puerta 2: aprobación del usuario de los fotogramas.** Copiar los PNG que pasaron la autorrevisión a `P:\Canciones\audio\wav\love\assets\fotogramas\<slug>\` (respaldo y lugar donde el usuario los ve; nombres `<id>.png`), mostrarlos (p. ej. con `SendUserFile`) y esperar su visto bueno. Solo entonces ejecutar `animate_scenes.py`. Renderizar antes cuesta ≈ 2,5 min por cada error que el usuario detecte después.
+   - **b) Puerta 2: aprobación del usuario de los fotogramas.** Copiar los PNG que pasaron la autorrevisión a `P:\Canciones\video\<slug>\fotogramas\` (respaldo y lugar donde el usuario los ve; nombres `<id>.png`), mostrarlos (p. ej. con `SendUserFile`) y esperar su visto bueno. Solo entonces ejecutar `animate_scenes.py`. Renderizar antes cuesta ≈ 2,5 min por cada error que el usuario detecte después.
 6. Cada imagen: lo importante en la mitad superior. Los planos cerrados (rostro, manos, labios) funcionan bien con ilustración pintada; los labios salen más fotográficos, el bloom y el velo cálido unifican el conjunto.
 7. **Verificar el bucle** comparando la diferencia en la costura con la de las demás disolvencias (deben ser del mismo orden; en el ejemplo, 4,2 vs 4–5). La diferencia mediana entre frames es mayor que en un plano único (1,6 vs 0,6) porque las disolvencias cambian toda la imagen.
 8. **Métricas:** registrar un `epoch,etapa` por hito (`gen_scenes.py` lo hace para las imágenes) y resumirlo en `canvas/metrics/`. Referencia: 11,3 min (postes v2, con una corrección) y 8,9 min (Canto de sirena, 5 imágenes de ≈ 65 s + 170 s de render). Cada regeneración de una imagen más su re-render cuesta ≈ 4 min.
@@ -136,7 +136,7 @@ Lección de fidelidad: la palabra **"postes"** de esta letra son "los pilares de
 - [ ] 9:16, 1080×1920; 3–7,96 s (nunca 8,000 exactos); H.264 `yuv420p`; sin audio; ≤ 15 MB
 - [ ] Sin texto, logos ni promoción; lo importante arriba/centro
 - [ ] Bucle sin salto (diferencia del seam similar a la de frames consecutivos)
-- [ ] Concepto visual aprobado por el usuario antes de generar (puerta 1); fotogramas respaldados en `P:\...ssetsotogramas\<slug>\`
+- [ ] Concepto visual aprobado por el usuario antes de generar (puerta 1); fotogramas respaldados en `P:\Canciones\video\<slug>\fotogramas\`
 - [ ] Imágenes autorrevisadas por el agente (lista del paso 5b) **y aprobadas por el usuario antes de renderizar**
 - [ ] Revisado visualmente por el agente y aprobado por el usuario antes de sobrescribir nada
 

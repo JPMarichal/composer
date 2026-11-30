@@ -23,6 +23,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 
+import repositorio  # noqa: E402
 import tomas  # noqa: E402
 from montar import duracion, leer_srt  # noqa: E402
 from respaldar import DESTINO, es_fuente, huella  # noqa: E402
@@ -378,8 +379,11 @@ def nuevo(slug, titulo, audio):
     r = YOUTUBE / slug
     if r.exists():
         raise SystemExit(f"ya existe {r}")
-    for d in ("guion", "letra", "media", "portada", "pruebas", "entrega", "_trabajo"):
+    if not repositorio.DESTINO.is_dir():
+        raise SystemExit(f"no esta montada {repositorio.DESTINO}")
+    for d in ("guion", "letra"):
         (r / d).mkdir(parents=True)
+    repositorio.crear(r, ("media", "portada", "pruebas", "entrega", "_trabajo"))
     nombre = slug.replace("-", "_")
     (r / "guion" / "montaje.json").write_text(json.dumps(
         {"nombre": nombre, "titulo": titulo, "audio": audio, "fin": 0, "tarjeta_desde": 0, "fundido": 0.8,

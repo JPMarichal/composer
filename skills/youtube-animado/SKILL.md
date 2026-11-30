@@ -103,13 +103,24 @@ just video-montar <cancion>
 ## Al publicar
 Seguir `skills/youtube-publicar/SKILL.md`.
 
-## Respaldo y limpieza
+## Repositorio único en `P:`, respaldo y limpieza
+Los archivos pesados (imágenes, clips, audio y video) **viven en `P:\Canciones\video\`**. En el repositorio, `media/`,
+`portada/`, `pruebas/`, `entrega/` y `_trabajo/` son enlaces de carpeta a `P:`, así que las rutas no cambian y
+`just video-nuevo` las crea así. Sin `P:` montada no se puede trabajar el video. No dejar pesados sueltos en la raíz
+de la carpeta del video. Borrar algo por el enlace lo borra en `P:`.
+
+```powershell
+just video-repositorio estado
+```
+Si aparece una carpeta local con pesados: `just video-repositorio copiar` y luego `just video-repositorio enlazar`
+(verifica por SHA-256 antes de retirar el original). En otro equipo o clon, los enlaces hay que volver a crearlos.
+
 ```powershell
 just video-respaldar <cancion>
 ```
-Copia fuentes y video final a `P:\Canciones\video\<cancion>\` y verifica cada
-archivo por SHA-256 (anota todo en `respaldo.json`). No borra nada. La comprobación es contra la unidad local de
-pCloud: la subida a la nube la termina pCloud en segundo plano.
+Copia también los textos (guion, letra, proyecto) a `P:\Canciones\video\<cancion>\` y verifica cada archivo por
+SHA-256 (anota todo en `respaldo.json`). La comprobación es contra la unidad local de pCloud: la subida a la nube la
+termina pCloud en segundo plano.
 
 ```powershell
 just video-auditar youtube

@@ -2,7 +2,7 @@
 
 Decisión: se **interrumpe** la generación de Canvas por un cambio de estrategia externo. Este archivo documenta lo hecho, lo pendiente y cómo retomarlo. El método reutilizable está en `skills/spotify-canvas/SKILL.md` (léelo primero).
 
-## Videos entregados (en `P:\Canciones\audio\wav\love\assets\canvas\`)
+## Videos entregados (en `P:\Canciones\video\_canvas\publicados\`)
 | Canción | Archivo | Estilo | Transiciones |
 |---|---|---|---|
 | Los postes de la calle central | `Los postes de la calle central.mp4` (antes "2"; el usuario borró la v1) | gouache onírico, 5 planos | disolvencia |
@@ -19,7 +19,7 @@ Todos: 1080×1920, H.264 yuv420p, 191 frames a 24 fps (7,958 s), sin audio, 4–
 - Los videos anteriores a la función de transiciones usan solo disolvencia; no se rehicieron (decisión del usuario).
 
 ## Cómo retomar
-1. Leer `skills/spotify-canvas/SKILL.md`: puertas de aprobación (1: concepto; 2: fotogramas guardados en `P:\Canciones\audio\wav\love\assets\fotogramas\<slug>\` y aprobados antes de renderizar), transiciones (apartado 2b), ubicaciones fijas (paso 0) y lecciones.
+1. Leer `skills/spotify-canvas/SKILL.md`: puertas de aprobación (1: concepto; 2: fotogramas guardados en `P:\Canciones\video\<slug>\fotogramas\` y aprobados antes de renderizar), transiciones (apartado 2b), ubicaciones fijas (paso 0) y lecciones.
 2. Letras: `C:\Users\jpmar\OneDrive\Documents\Obsidian Vault\Canciones\<Título>.md` (sin buscar en el disco).
 3. ComfyUI: `D:\ComfyUI` (`.venv\Scripts\python.exe main.py --listen 127.0.0.1 --port 8188 --lowvram`). Comprobar antes que el puerto 8188 esté libre.
 4. Generar con `skills/spotify-canvas/scripts/gen_scenes.py <scenes.json> <carpeta> [metrics.csv]`, revisar, renderizar con `animate_scenes.py <render.json> <salida.mp4>`.

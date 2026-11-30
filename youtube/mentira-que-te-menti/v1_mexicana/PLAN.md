@@ -33,7 +33,7 @@ Reglas aplicadas: sin repetir el mismo movimiento en planos consecutivos; zoom m
 - **Motivo que vuelve:** un clavel rojo (la verdad que él ofrece). Personajes sin rostro nítido: ella de trenzas largas con listones turquesa y vestido coral; él de camisa mostaza y pantalón oscuro; de espaldas, en silueta o recortados.
 
 ## Portada y miniatura
-`cover/portada_1920x1080.png` y `cover/miniatura_1280x720.png` (de `13b_coro_final`); copia en `P:\Canciones\audio\wav\love\assets\youtube\mentira-que-te-menti\`. La alterna `cover_alterna/` usa `14_cierre`. En las dos, el título centrado tapa parte del sujeto (en la elegida, el torso de la pareja; en la alterna, el tallo del clavel y el florero) y el nombre del autor cae sobre elementos de la imagen: si no convence, elegir una escena con el centro más calmado o componer a mano.
+`cover/portada_1920x1080.png` y `cover/miniatura_1280x720.png` (de `13b_coro_final`); copia en `P:\Canciones\video\mentira-que-te-menti\publicado\`. La alterna `cover_alterna/` usa `14_cierre`. En las dos, el título centrado tapa parte del sujeto (en la elegida, el torso de la pareja; en la alterna, el tallo del clavel y el florero) y el nombre del autor cae sobre elementos de la imagen: si no convence, elegir una escena con el centro más calmado o componer a mano.
 
 ## Borrador de metadatos (sin publicar; el autor debe aportar la historia de la canción)
 Título: `Mentira que te mentí – JPMarichal`
@@ -63,5 +63,5 @@ Este video usa contenido generado o alterado con IA.
 - El reflejo del espejo (05) conserva una cara muy esquemática, sin ojos definidos; se aceptó como «sin rostro nítido».
 
 ## Pendientes para el autor
-- Revisar los fotogramas y `letra.srt` en `P:\Canciones\audio\wav\love\assets\fotogramas\mentira-que-te-menti\` (puerta 2 diferida: estuvo ausente).
+- Revisar los fotogramas y `letra.srt` en `P:\Canciones\video\mentira-que-te-menti\fotogramas\` (puerta 2 diferida: estuvo ausente).
 - Decidir portada (elegida o alterna) y aportar la historia de la canción.

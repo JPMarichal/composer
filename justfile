@@ -366,6 +366,10 @@ video-montar slug:
 video-respaldar slug:
     {{video}} respaldar "{{slug}}"
 
+# Repositorio unico de videos en P: (accion: estado, copiar, enlazar)
+video-repositorio accion="estado":
+    python skills/youtube-animado/scripts/repositorio.py {{accion}}
+
 # Informe de duplicados y sobrantes (solo lectura)
 video-auditar dir="youtube":
     python skills/youtube-animado/scripts/auditar.py "{{dir}}"

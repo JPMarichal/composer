@@ -1,5 +1,5 @@
 {
-  "image": "ya-no-te-dejare-base.png", "frames": 191, "fps": 24,
+  "image": "sueltos/ya-no-te-dejare-base.png", "frames": 191, "fps": 24,
   "groups": {
     "ground": [[10, 710, 640, 1250], [30, 690, 670, 1150], [50, 660, 700, 1050]]
   },

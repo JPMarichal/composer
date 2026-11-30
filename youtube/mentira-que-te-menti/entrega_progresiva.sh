@@ -1,7 +1,7 @@
 #!/bin/bash
 # Copia a la carpeta de fotogramas cada imagen nueva y avisa por lotes de 3.
 D=/d/myapps/composer/youtube/mentira-que-te-menti/imgs
-P='P:/Canciones/audio/wav/love/assets/fotogramas/mentira-que-te-menti'
+P='P:/Canciones/video/mentira-que-te-menti/fotogramas'
 mkdir -p "$P"
 pend=()
 while true; do

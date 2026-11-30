@@ -1,5 +1,7 @@
 # Directorios: sobrantes, duplicados y orden propuesto (2026-11-27)
 
+**Estado (2026-11-29):** hay un solo repositorio de videos, `P:\Canciones\video\`: una carpeta por canción, `_canvas` y `_canal`. En el repositorio, las carpetas pesadas de `youtube/` y `canvas/` son enlaces a él (`just video-repositorio estado`). Los videos y fotogramas de `audio\wav\love\assets` y de `Canciones\canvas` se movieron ahí. Lo que sigue es el registro anterior.
+
 **Estado (2026-11-27):** el paso 1 se borró con el sí del autor (708 MB). También se depuraron las imágenes de «Mentira que te mentí» (171, 270 MB). El 2026-11-27 se creó `P:\Canciones\video\` (respaldos nuevos y `_repositorio`); el commit está en `COMMIT_PROPUESTO.md`. Falta mover `assets\`. Lo demás es propuesta.
 Informe completo, de solo lectura: `python skills/youtube-animado/scripts/auditar.py youtube canvas canciones skills scripts docs`.
 

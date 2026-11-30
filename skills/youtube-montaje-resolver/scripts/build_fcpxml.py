@@ -3,7 +3,7 @@ import re, wave, urllib.parse, pathlib, shutil
 
 FPS = 24
 AUDIO = pathlib.Path(r"P:\Canciones\audio\wav\love\Mentira que te mentí.wav")
-IMGS = pathlib.Path(r"P:\Canciones\audio\wav\love\assets\fotogramas\mentira-que-te-menti\montaje_imgs")
+IMGS = pathlib.Path(r"P:\Canciones\video\mentira-que-te-menti\fotogramas\montaje_imgs")
 W, H = 1920, 1080
 
 def secs(t):

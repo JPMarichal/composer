@@ -69,5 +69,5 @@ Este video usa contenido generado o alterado con IA.
 - Revisión: 3 hojas de contacto de 12 imágenes + 1 de las regeneradas.
 
 ## Pendientes para el autor
-- Revisar las imágenes en `P:\Canciones\audio\wav\love\assets\fotogramas\mentira-que-te-menti\` (la versión mexicana descartada está en `v1-descartada\`).
+- Revisar las imágenes en `P:\Canciones\video\mentira-que-te-menti\fotogramas\` (la versión mexicana descartada está en `v1-descartada\`).
 - Aportar la historia de la canción para la descripción.

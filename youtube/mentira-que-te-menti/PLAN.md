@@ -47,7 +47,7 @@ Reglas: no repetir movimiento en planos consecutivos; zoom máximo ≈ 105 % (la
 - **Descartadas (archivadas):** versión mexicana serigrafiada (`v1_mexicana/`), versión nocturna con glitch (`v2_nocturna/`) y las pruebas fotográficas (`prueba/`, `prueba2/`, `prueba3/`).
 
 ## Portada y miniatura
-`cover/portada_1920x1080.png` y `cover/miniatura_1280x720.png` (de `21_luna_frente`); alterna en `cover_25_arco_nubes/`. Copia en `P:\Canciones\audio\wav\love\assets\youtube\mentira-que-te-menti\`.
+`cover/portada_1920x1080.png` y `cover/miniatura_1280x720.png` (de `21_luna_frente`); alterna en `cover_25_arco_nubes/`. Copia en `P:\Canciones\video\mentira-que-te-menti\publicado\`.
 
 ## Borrador de metadatos (sin publicar; el autor debe aportar la historia de la canción)
 Título: `Mentira que te mentí – JPMarichal`
@@ -73,6 +73,6 @@ Este video usa contenido generado o alterado con IA.
 - Causas de rechazo: persona de más o duplicada (≈ 10), pose que se lee como caída o suspensión (≈ 6), imagen negra por NaN en la generación a este tamaño (4), concepto no logrado (≈ 4).
 
 ## Pendientes para el autor
-- Revisar las imágenes en `P:\Canciones\audio\wav\love\assets\fotogramas\mentira-que-te-menti\` (las versiones descartadas están en las subcarpetas `v1-descartada`, `v2-descartada`, `v3-reemplazadas` y `v4-reemplazadas`).
+- Revisar las imágenes en `P:\Canciones\video\mentira-que-te-menti\fotogramas\` (las versiones descartadas están en las subcarpetas `v1-descartada`, `v2-descartada`, `v3-reemplazadas` y `v4-reemplazadas`).
 - Imágenes que aceptó mi revisión pero que pueden discutirse: 19 (una mujer corre delante del espejo que muestra a la pareja), 22 (él cuelga de la trenza), 24, 25 y 27 (una figura vuela en diagonal).
 - Aportar la historia de la canción para la descripción.
