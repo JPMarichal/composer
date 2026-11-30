@@ -142,6 +142,7 @@ Reemplazaron en Studio a los subtítulos manuales anteriores; el automático en 
 - Palabras clave tomadas de las sugerencias de búsqueda de YouTube para US y BR (p. ej. «siren song», «spanish songs with english subtitles», «canto de sereia», «música em espanhol»).
 - Etiquetas del video: 22 (las 8 en español más inglés y portugués; lista en `ficha_idiomas.py`).
 - «Idioma del título y la descripción»: Español (México) (estaba sin definir).
+- Miniaturas por idioma publicadas: `miniatura_opciones/2_kraken/{en,pt-BR}/miniatura_1280x720.jpg`, hechas con `cover.py` sobre la misma `base.png` («Siren Song» / «A Spanish Song by Juan Pablo Marichal»; «Canto de Sereia» / «Música em espanhol de Juan Pablo Marichal»).
 - Las traducciones anteriores (no creadas en este proyecto) decían «truck stop» y «posto de gasolina» por «parada de un camión».
 
 ## Configuración en YouTube Studio
