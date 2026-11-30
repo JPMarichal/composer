@@ -1,0 +1,44 @@
+{
+ "es": [
+  "miniatura_estilo.py",
+  "miniaturas/sueltos/actual_marie.jpg",
+  "{salida}",
+  "MI DULCE MARIE",
+  "215",
+  "56",
+  "1241",
+  "633",
+  "--warm",
+  "1.04",
+  "--author",
+  "canción por JPMarichal"
+ ],
+ "en": [
+  "miniatura_estilo.py",
+  "miniaturas/sueltos/actual_marie.jpg",
+  "{salida}",
+  "MY SWEET MARIE",
+  "215",
+  "56",
+  "1241",
+  "633",
+  "--warm",
+  "1.04",
+  "--author",
+  "A Spanish Song by Juan Pablo Marichal"
+ ],
+ "pt-BR": [
+  "miniatura_estilo.py",
+  "miniaturas/sueltos/actual_marie.jpg",
+  "{salida}",
+  "MINHA DOCE MARIE",
+  "215",
+  "56",
+  "1241",
+  "633",
+  "--warm",
+  "1.04",
+  "--author",
+  "Música em espanhol de Juan Pablo Marichal"
+ ]
+}

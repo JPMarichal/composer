@@ -36,6 +36,7 @@ canvas/**/*.log
 canvas/**/*.err
 canciones/thumbs/
 _trabajo/
+youtube/*/idiomas/studio/
 _segmentos/
 __pycache__/
 *.whl

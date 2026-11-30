@@ -370,6 +370,21 @@ video-respaldar slug:
 video-repositorio accion="estado":
     python skills/youtube-animado/scripts/repositorio.py {{accion}}
 
+# Tiempos de los subtitulos desde el montaje (fcpxml o srt)
+video-idiomas-tiempos slug origen:
+    python skills/youtube-publicar/scripts/idiomas.py tiempos "{{slug}}" "{{origen}}"
+
+# Genera subtitulos es/en/pt, fichas y etiquetas
+video-idiomas slug:
+    python skills/youtube-publicar/scripts/idiomas.py generar "{{slug}}"
+
+# Miniaturas en cada idioma segun idiomas/miniaturas.json
+video-idiomas-miniaturas slug:
+    python skills/youtube-publicar/scripts/idiomas.py miniaturas "{{slug}}"
+
+video-idiomas-estado:
+    python skills/youtube-publicar/scripts/idiomas.py estado
+
 # Informe de duplicados y sobrantes (solo lectura)
 video-auditar dir="youtube":
     python skills/youtube-animado/scripts/auditar.py "{{dir}}"

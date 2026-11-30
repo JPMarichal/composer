@@ -130,17 +130,21 @@ Este video usa contenido generado o alterado con IA.
 | Miniatura | `miniatura_opciones/2_kraken/miniatura_1280x720.png` |
 | Subtítulos | `canto_de_sirena.{es,en,pt-BR}.srt`, publicados el 2026-11-30 (español de México, inglés de EE. UU., portugués de Brasil) |
 
+## Idiomas: estructura común (2026-11-30)
+Los archivos vigentes están en `idiomas/` (guía `skills/youtube-publicar/IDIOMAS.md`). El video, su ficha y sus
+subtítulos quedaron en Español (Latinoamérica); el subtítulo es-MX se reemplazó por el es-419.
+
 ## Subtítulos (2026-11-30)
 
-Se generan con `python subtitulos_idiomas.py` desde la tabla de tiempos de la letra en pantalla (`subtitulos.py`).
+Se generan con `just video-idiomas canto-de-sirena` desde la tabla de tiempos de la letra en pantalla (`subtitulos.py`).
 Inglés y portugués son versiones **cantables**: conservan sentido, métrica y rima en lo posible; no son literales.
 Reemplazaron en Studio a los subtítulos manuales anteriores; el automático en español se conserva.
 
 ## Buscabilidad en inglés y portugués (2026-11-30)
 
-- Títulos, descripciones, letra cantable y hashtags de en-US y pt-BR: `python ficha_idiomas.py`. Publicados en Studio.
+- Títulos, descripciones, letra cantable y hashtags de en-US y pt-BR: `just video-idiomas canto-de-sirena`. Publicados en Studio.
 - Palabras clave tomadas de las sugerencias de búsqueda de YouTube para US y BR (p. ej. «siren song», «spanish songs with english subtitles», «canto de sereia», «música em espanhol»).
-- Etiquetas del video: 22 (las 8 en español más inglés y portugués; lista en `ficha_idiomas.py`).
+- Etiquetas del video: 22 (las 8 en español más inglés y portugués; lista en `idiomas/ficha.json`).
 - «Idioma del título y la descripción»: Español (México) (estaba sin definir).
 - Miniaturas por idioma publicadas: `miniatura_opciones/2_kraken/{en,pt-BR}/miniatura_1280x720.jpg`, hechas con `cover.py` sobre la misma `base.png` («Siren Song» / «A Spanish Song by Juan Pablo Marichal»; «Canto de Sereia» / «Música em espanhol de Juan Pablo Marichal»).
 - Las traducciones anteriores (no creadas en este proyecto) decían «truck stop» y «posto de gasolina» por «parada de un camión».

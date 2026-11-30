@@ -1,0 +1,26 @@
+{
+ "es": [
+  "cover.py",
+  "canto-de-sirena/miniatura_opciones/2_kraken/base.png",
+  "Canto de sirena",
+  "{carpeta}",
+  "--author",
+  "Canción por Juan Pablo Marichal"
+ ],
+ "en": [
+  "cover.py",
+  "canto-de-sirena/miniatura_opciones/2_kraken/base.png",
+  "Siren Song",
+  "{carpeta}",
+  "--author",
+  "A Spanish Song by Juan Pablo Marichal"
+ ],
+ "pt-BR": [
+  "cover.py",
+  "canto-de-sirena/miniatura_opciones/2_kraken/base.png",
+  "Canto de Sereia",
+  "{carpeta}",
+  "--author",
+  "Música em espanhol de Juan Pablo Marichal"
+ ]
+}

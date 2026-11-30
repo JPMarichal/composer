@@ -79,6 +79,7 @@
    {"id": "ficha", "texto": "PUBLICACION.md sin datos por confirmar (origen, créditos)", "auto": "ficha"},
    {"id": "respaldo", "texto": "Respaldo en P: verificado y al día", "auto": "respaldo"},
    {"id": "textos", "texto": "Textos públicos sin nombres de herramientas, en español de México"},
+   {"id": "idiomas", "texto": "Español (Latinoamérica), inglés y portugués: subtítulos del montaje, ficha, etiquetas y miniaturas (youtube-publicar/IDIOMAS.md)"},
    {"id": "sintetico", "texto": "«Contenido alterado o sintético» marcado si las imágenes son realistas"},
    {"id": "pantalla", "texto": "Pantalla final: suscripción y video recomendado sin tapar título ni autoría"},
    {"id": "estreno", "texto": "Configurado como Estreno, con miniatura, categoría Música y no dirigido a niños"},

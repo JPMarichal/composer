@@ -1,0 +1,38 @@
+{
+ "es": [
+  "cover.py",
+  "mentira-que-te-menti/v_narrativa/imgs/11_escepticismo.png",
+  "Mentira que te mentí",
+  "{carpeta}",
+  "--author",
+  "Canción por Juan Pablo Marichal",
+  "--cx",
+  "0.35",
+  "--wmax",
+  "0.55"
+ ],
+ "en": [
+  "cover.py",
+  "mentira-que-te-menti/v_narrativa/imgs/11_escepticismo.png",
+  "It's a Lie I Lied to You",
+  "{carpeta}",
+  "--author",
+  "A Spanish Song by Juan Pablo Marichal",
+  "--cx",
+  "0.35",
+  "--wmax",
+  "0.57"
+ ],
+ "pt-BR": [
+  "cover.py",
+  "mentira-que-te-menti/v_narrativa/imgs/11_escepticismo.png",
+  "Mentira que Eu te Menti",
+  "{carpeta}",
+  "--author",
+  "Música em espanhol de Juan Pablo Marichal",
+  "--cx",
+  "0.37",
+  "--wmax",
+  "0.64"
+ ]
+}

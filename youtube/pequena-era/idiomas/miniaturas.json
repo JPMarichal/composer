@@ -1,0 +1,44 @@
+{
+ "es": [
+  "miniatura_estilo.py",
+  "miniaturas/sueltos/actual_pequena.jpg",
+  "{salida}",
+  "PEQUEÑA ERA",
+  "160",
+  "60",
+  "1120",
+  "600",
+  "--warm",
+  "1.03",
+  "--author",
+  "canción por JPMarichal"
+ ],
+ "en": [
+  "miniatura_estilo.py",
+  "miniaturas/sueltos/actual_pequena.jpg",
+  "{salida}",
+  "SHE WAS SMALL",
+  "160",
+  "60",
+  "1120",
+  "600",
+  "--warm",
+  "1.03",
+  "--author",
+  "A Spanish Song by Juan Pablo Marichal"
+ ],
+ "pt-BR": [
+  "miniatura_estilo.py",
+  "miniaturas/sueltos/actual_pequena.jpg",
+  "{salida}",
+  "ELA ERA PEQUENA",
+  "160",
+  "60",
+  "1120",
+  "600",
+  "--warm",
+  "1.03",
+  "--author",
+  "Música em espanhol de Juan Pablo Marichal"
+ ]
+}

@@ -86,6 +86,7 @@ Aplica a todo video nuevo del canal. **Repositorio único:** los archivos pesado
 5. Descripción de YouTube: tesis y **origen que cuenta el autor** (se le pregunta antes de escribirla), formato de 5 partes, letra completa, capítulos y créditos («Letra, tonada y voz inicial: JPMarichal…»); se guarda en `youtube/<cancion>/PUBLICACION.md`. Marcar «contenido alterado o sintético» si las imágenes son realistas.
 6. Publicar como **Estreno** (reloj regresivo), a la hora aprobada por el autor, y solo tras un sí explícito antes de pulsar «Programar».
 7. Una imagen **por frase**, con estilo propuesto y probado en 3 escenas antes de generar: `skills/youtube-imagenes/SKILL.md`.
+8. **Tres idiomas** (para Estados Unidos y Brasil): idioma en Studio **Español (Latinoamérica)**; subtítulos es/en/pt con los tiempos del montaje y traducciones cantables; título, descripción, etiquetas y miniatura en inglés y portugués; playlist y perfil del canal al día. Archivos en `youtube/<cancion>/idiomas/`; guía: `skills/youtube-publicar/IDIOMAS.md`.
 
 ## Comandos
 
@@ -115,6 +116,8 @@ just video-check c etapa     # Checklist de una etapa
 just video-montar c          # Montar, vista previa y checklist de entrega
 just video-respaldar c       # Respaldo verificado en P:
 just video-repositorio estado # Pesados locales y enlaces a P:
+just video-idiomas c         # Subtitulos es/en/pt, fichas y etiquetas
+just video-idiomas-estado    # Que videos tienen sus idiomas
 ```
 
 ## Flujo de publicación de canción

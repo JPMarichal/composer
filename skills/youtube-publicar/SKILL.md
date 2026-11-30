@@ -11,6 +11,9 @@ Parte de un video con la etapa `entrega` completa (`just video-estado <cancion>`
 Subir, programar, publicar, cambiar miniaturas, comentar y enviar textos requieren cada uno un **sí explícito** del
 autor. La aprobación del video no autoriza publicarlo. Nunca escribir contraseñas ni pasar verificaciones.
 
+## Varios idiomas (obligatorio)
+Cada video sale en español, inglés y portugués: seguir `skills/youtube-publicar/IDIOMAS.md` antes de programar.
+
 ## Pasos
 1. **Preguntar al autor** el origen de la canción y los créditos de tonada, voz y arreglo. No inventarlos.
 2. Completar `PUBLICACION.md`: título `<Canción> – JPMarichal (Video oficial)`; descripción de 5 partes (hook, tesis,
@@ -21,7 +24,7 @@ autor. La aprobación del video no autoriza publicarlo. Nunca escribir contrase�
    del 19 de diciembre al 6 de enero; preferir una fecha con sentido para la canción. La decide el autor.
 4. `just video-respaldar <cancion>`.
 5. **Studio** (el autor puede subir el archivo; abrirle el editor y continuar): miniatura igual al primer cuadro;
-   categoría Música; español (México); no dirigido a niños; contenido alterado o sintético **sí** si las imágenes
+   categoría Música; Español (Latinoamérica); no dirigido a niños; contenido alterado o sintético **sí** si las imágenes
    son realistas; visibilidad privada hasta programar.
 6. **Pantalla final:** botón de suscripción sobre el de la tarjeta y un video recomendado, sin tapar título ni autoría.
 7. `just video-check <cancion> publicacion`, enseñar el resumen al autor y, **solo con su sí**, programar el Estreno.

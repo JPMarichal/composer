@@ -1,0 +1,29 @@
+{
+ "es": [
+  "miniatura_split.py",
+  "trae-contigo-la-lluvia/imgs/03_campo_agrietado.png",
+  "trae-contigo-la-lluvia/imgs/14_brotes.png",
+  "{salida}",
+  "TRAE CONTIGO",
+  "LA LLUVIA",
+  "canción por JPMarichal"
+ ],
+ "en": [
+  "miniatura_split.py",
+  "trae-contigo-la-lluvia/imgs/03_campo_agrietado.png",
+  "trae-contigo-la-lluvia/imgs/14_brotes.png",
+  "{salida}",
+  "BRING THE RAIN",
+  "WITH YOU",
+  "A Spanish Song by Juan Pablo Marichal"
+ ],
+ "pt-BR": [
+  "miniatura_split.py",
+  "trae-contigo-la-lluvia/imgs/03_campo_agrietado.png",
+  "trae-contigo-la-lluvia/imgs/14_brotes.png",
+  "{salida}",
+  "TRAGA A CHUVA",
+  "COM VOCÊ",
+  "Música em espanhol de Juan Pablo Marichal"
+ ]
+}
