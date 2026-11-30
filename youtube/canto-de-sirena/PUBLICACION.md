@@ -136,6 +136,14 @@ Se generan con `python subtitulos_idiomas.py` desde la tabla de tiempos de la le
 Inglés y portugués son versiones **cantables**: conservan sentido, métrica y rima en lo posible; no son literales.
 Reemplazaron en Studio a los subtítulos manuales anteriores; el automático en español se conserva.
 
+## Buscabilidad en inglés y portugués (2026-11-30)
+
+- Títulos, descripciones, letra cantable y hashtags de en-US y pt-BR: `python ficha_idiomas.py`. Publicados en Studio.
+- Palabras clave tomadas de las sugerencias de búsqueda de YouTube para US y BR (p. ej. «siren song», «spanish songs with english subtitles», «canto de sereia», «música em espanhol»).
+- Etiquetas del video: 22 (las 8 en español más inglés y portugués; lista en `ficha_idiomas.py`).
+- «Idioma del título y la descripción»: Español (México) (estaba sin definir).
+- Las traducciones anteriores (no creadas en este proyecto) decían «truck stop» y «posto de gasolina» por «parada de un camión».
+
 ## Configuración en YouTube Studio
 
 - Categoría Música; español (México); no dirigido a niños.
