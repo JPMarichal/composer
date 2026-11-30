@@ -128,7 +128,13 @@ Este video usa contenido generado o alterado con IA.
 |---|---|
 | Video | `canto_de_sirena_final.mp4` (1920×1080, 4:05), **con la letra integrada** |
 | Miniatura | `miniatura_opciones/2_kraken/miniatura_1280x720.png` |
-| Letra suelta | `canto_de_sirena.es.srt` (opcional: la letra ya va en pantalla; subirla puede duplicar el texto) |
+| Subtítulos | `canto_de_sirena.{es,en,pt-BR}.srt`, publicados el 2026-11-30 (español de México, inglés de EE. UU., portugués de Brasil) |
+
+## Subtítulos (2026-11-30)
+
+Se generan con `python subtitulos_idiomas.py` desde la tabla de tiempos de la letra en pantalla (`subtitulos.py`).
+Inglés y portugués son versiones **cantables**: conservan sentido, métrica y rima en lo posible; no son literales.
+Reemplazaron en Studio a los subtítulos manuales anteriores; el automático en español se conserva.
 
 ## Configuración en YouTube Studio
 
