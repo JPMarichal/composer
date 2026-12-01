@@ -3,7 +3,7 @@
 Pestaña: https://www.youtube.com/channel/UCiQClVhxvToxdyk1tF0j2Sg/posts
 
 Imágenes cuadradas (1080×1080) generadas con `preparar.py`. Ninguna se publica ni se programa sin un sí del autor.
-Ritmo propuesto: una o dos por semana.
+Ritmo propuesto: una o dos por semana. Las fechas se llevan en `youtube/PLAN_EDITORIAL.md`.
 
 ## Calendario propuesto
 

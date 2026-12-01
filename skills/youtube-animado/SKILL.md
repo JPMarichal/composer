@@ -16,8 +16,8 @@ Lecciones de los tres primeros videos: `references/lecciones.md`.
 ## Reglas fijas
 - **Montaje directo** con `scripts/montar.py`. DaVinci Resolve solo si el autor quiere retocar a mano.
 - **La letra va integrada en el video.** El `.srt` es un subproducto, no la sustituye.
-- Portada como primer cuadro (≈ 3,5 s) y tarjeta final (≈ 14 s) con título, **«por Juan Pablo Marichal»** y botón
-  «Suscríbete al canal».
+- Portada como primer cuadro (≈ 3,5 s) y tarjeta final (≈ 14 s, sin movimiento) con título, **«por Juan Pablo
+  Marichal»** y los huecos «Suscríbete al canal» (aro) y «Sigue escuchando» (marco) para los elementos de YouTube.
 - **Estilo de portada, miniatura y tarjeta (el de los primeros videos, `youtube/miniaturas/ESTILO.md`):** título grande en
   mayúsculas y debajo **«Canción por Juan Pablo Marichal»**, para que se entienda de un vistazo que es una canción.
   `cover.py` y `endcard.py` ya lo aplican. Donde este documento dice «por Juan Pablo Marichal», va con «Canción».

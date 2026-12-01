@@ -23,7 +23,7 @@ Herramienta oficial de montaje del canal: **DaVinci Resolver gratuito** (no Stud
 
 ### Portada al inicio y tarjeta final (ESTÁNDAR OBLIGATORIO de cada video, decidido el 2026-11-13)
 - **Primer cuadro:** la portada con título y autoría (de `youtube/cover.py`, autor «por Juan Pablo Marichal») durante unos 3,5 s, como primera imagen de la tabla. Con portada, usar `--sin-titulo-inicial` para no repetir el título encima.
-- **Último plano:** tarjeta final de `youtube/endcard.py`: título, «por Juan Pablo Marichal» y un botón blanco con el texto «Suscríbete al canal» (icono rojo de play). Entra unos 4 s antes de acabar la última imagen y se queda tras el audio con `--cola 6`, hasta el fundido a negro final.
+- **Último plano:** tarjeta final de `youtube/endcard.py`: título, «por Juan Pablo Marichal» un aro dorado «Suscríbete al canal» y un marco «Sigue escuchando», huecos fijos para los elementos de la pantalla final (la imagen va sin movimiento). Entra unos 4 s antes de acabar la última imagen y se queda tras el audio con `--cola 6`, hasta el fundido a negro final.
 - `v_narrativa/armar_montaje.py` es el ejemplo: inserta la portada y la tarjeta en `tabla.json` y desplaza `transiciones.json`.
 - La portada se elige de una imagen con el centro tranquilo (título al 58 % del alto, autor al 68 %, margen libre arriba y abajo); la tarjeta usa una imagen calmada del final.
 

@@ -1,0 +1,5 @@
+{
+ "es": ["cover.py", "el-ultimo-eslabon/portada/base.jpg", "El último eslabón", "{carpeta}", "--author", "Canción por Juan Pablo Marichal"],
+ "en": ["cover.py", "el-ultimo-eslabon/portada/base.jpg", "The Last Link", "{carpeta}", "--author", "A Spanish Song by Juan Pablo Marichal"],
+ "pt-BR": ["cover.py", "el-ultimo-eslabon/portada/base.jpg", "O Último Elo", "{carpeta}", "--author", "Música em espanhol de Juan Pablo Marichal"]
+}

@@ -81,7 +81,7 @@
    {"id": "textos", "texto": "Textos públicos sin nombres de herramientas, en español de México"},
    {"id": "idiomas", "texto": "Español (Latinoamérica), inglés y portugués: subtítulos del montaje, ficha, etiquetas y miniaturas (youtube-publicar/IDIOMAS.md)"},
    {"id": "sintetico", "texto": "«Contenido alterado o sintético» marcado si las imágenes son realistas"},
-   {"id": "pantalla", "texto": "Pantalla final: suscripción y video recomendado sin tapar título ni autoría"},
+   {"id": "pantalla", "texto": "Pantalla final: Suscribirse en el aro y Video en el marco durante toda la tarjeta, sin tapar texto (youtube-publicar, paso 6)"},
    {"id": "estreno", "texto": "Configurado como Estreno, con miniatura, categoría Música y no dirigido a niños"},
    {"id": "si", "texto": "Sí explícito del autor, con fecha y hora, antes de pulsar «Programar»", "autor": true}
   ]

@@ -55,7 +55,7 @@ def draw_text(img, text, cx, cy, font, tracking):
         img = Image.alpha_composite(img, layer)
     return img
 
-def title_block(img, title, author, cx, ytitle, wmax, size):
+def title_block(img, title, author, cx, ytitle, wmax, size, gap=.145):
     """Titulo grande + autoria. Devuelve la imagen RGBA y la altura (px) donde queda la autoria."""
     W, H = img.size
     tracking = H * 4 / 720
@@ -64,7 +64,7 @@ def title_block(img, title, author, cx, ytitle, wmax, size):
     top = H * ytitle - (len(lines) - 1) * lh / 2
     for i, line in enumerate(lines):
         img = draw_text(img, line, W * cx, top + i * lh, f, tracking)
-    ya = top + (len(lines) - 1) * lh + max(H * .145, f.size * .95)
+    ya = top + (len(lines) - 1) * lh + max(H * gap, f.size * .95)
     fs = int(H * 50 / 720)
     fa = ImageFont.truetype(FONT, fs)
     while width(fa, author, tracking) > W * min(.90, wmax + .06):

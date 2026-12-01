@@ -1,0 +1,82 @@
+# Plan editorial del canal (diciembre 2026 – junio 2027)
+
+Actualizado: 2026-12-01. Documento vivo: es el único calendario del canal; el detalle de cada canción vive en su carpeta.
+Estados: ✅ aprobado y programado o publicado · 🟡 decidido, falta ejecutarlo · ⚪ propuesta, falta el sí del autor.
+
+## Reglas
+
+- **Estrenos:** sábados 7:00 (Ciudad de México), como Estreno, salvo mejor idea. Sin estrenos del 19 de diciembre al 6 de
+  enero.
+- **Nada se sube, programa ni publica sin un sí del autor** en cada ocasión.
+- **Cada video:** portada, tarjeta final (aro y marco), letra integrada, español (Latinoamérica), inglés y portugués,
+  sin doblaje automático, respaldo en P:. Guía: `skills/youtube-publicar/SKILL.md`.
+- **Textos:** el origen de cada canción lo cuenta el autor; sin nombres de herramientas.
+- **Publicaciones:** una o dos por semana.
+
+## Estado de los videos
+
+| Canción | Estado | Falta |
+|---|---|---|
+| Nada se pierde hoy | ✅ Estreno el 5 dic 2026 | Comentario fijado; sumarla a los textos del canal |
+| El último eslabón | 🟡 Subido en privado con tres idiomas (https://youtu.be/5PiIFUjv3sE); estreno el 6 feb 2027 | Programar |
+| Ya no te dejaré | ⚪ Imágenes y plan narrativo | Confirmar con el autor en qué quedó; no consta publicado |
+| Diciembre es una imagen | ⚪ Solo letra alineada | Producir el video; es de temporada |
+| También estuve a punto | ⚪ Solo fotogramas | Definir el video |
+| Canto de sirena, Mentira que te mentí, Yo siento amor infinito por ti, Trae contigo la lluvia, Mi dulce Marie, Pequeña era | ✅ Publicados | Rescatarlos con publicaciones |
+
+## Calendario
+
+| Fecha | Estreno | Publicaciones y tareas | Estado |
+|---|---|---|---|
+| mar 1 dic, 18:00 | | Encuesta con imágenes | ✅ |
+| jue 3 dic | | Adelanto de «Nada se pierde hoy» | ⚪ |
+| **sáb 5 dic** | **Nada se pierde hoy** | Chat, comentario fijado, WhatsApp | ✅ |
+| mar 8 dic | | Una frase de «Mentira que te mentí» | ⚪ |
+| sáb 12 dic | Hueco: «Ya no te dejaré» si está listo | | ⚪ |
+| mar 15 dic | | Encuesta: ¿letra, melodía, voz o imágenes? | ⚪ |
+| vie 18 dic | | 13.ª Enmienda (texto A) | 🟡 |
+| mar 22 dic | | Historia de «Pequeña era» (preguntar la historia) | ⚪ |
+| mar 29 dic | | Recuento del año y agradecimiento | ⚪ |
+| vie 1 ene | | Proclamación de Emancipación (texto B, opcional) | 🟡 |
+| sáb 9 ene | Hueco | **Programar** el Estreno de «El último eslabón» (su página queda pública) | 🟡 |
+| sáb 16 ene | | Anuncio de fecha (texto C) | 🟡 |
+| sáb 23 ene | | Short con el coro (texto D) | 🟡 |
+| sáb 30 – dom 31 ene | | 31 ene: texto E | 🟡 |
+| lun 1 feb | | Texto en inglés (F) | 🟡 |
+| vie 5 feb | | Víspera (G) | 🟡 |
+| **sáb 6 feb** | **El último eslabón** | Chat, comentario fijado, WhatsApp | 🟡 |
+| sáb 13 feb | | Rescate de una canción de amor del catálogo | ⚪ |
+| sáb 6 mar | Hueco: siguiente canción | | ⚪ |
+| jue 25 mar | | Recordatorio de «El último eslabón» (H) | 🟡 |
+| vie 9 abr | | Recordatorio (I) | 🟡 |
+| sáb 10 abr | Hueco: siguiente canción | | ⚪ |
+| jue 13 may | | Recordatorio en portugués (J) | 🟡 |
+| sáb 15 may | Hueco: siguiente canción | | ⚪ |
+| sáb 29 may | | Recordatorio (K) | 🟡 |
+| sáb 19 jun | | Juneteenth (L) | 🟡 |
+
+Textos A–L: `youtube/el-ultimo-eslabon/DIFUSION.md`. Otras publicaciones: `youtube/publicaciones/PUBLICACIONES.md`.
+Después de junio: 23 ago y 2 dic, recordatorios (H).
+
+## Rutina de cada estreno
+
+| Cuándo | Qué |
+|---|---|
+| 6 semanas antes | Historia de la canción contada por el autor; elegir estilo |
+| 4 semanas antes | Video aprobado, respaldado y subido en privado; ficha en tres idiomas |
+| 3 semanas antes | Programar el Estreno (con el sí del autor) y anunciarlo con su enlace |
+| 2 semanas antes | Short de adelanto |
+| Víspera | Publicación y WhatsApp |
+| Día del estreno | Chat, comentario fijado |
+| 1 semana después | Revisar en Studio retención a los 30 s, duración media, suscriptores y países; anotar abajo |
+
+## Resultados
+
+| Canción | Fecha de revisión | Retención 30 s | Duración media | Suscriptores ganados | Países |
+|---|---|---|---|---|---|
+
+## Por decidir
+
+1. En qué quedó «Ya no te dejaré» y si ocupa el 12 de diciembre o el 9 de enero.
+2. Qué canciones llenan marzo, abril y mayo (con 6 semanas de anticipación).
+3. Si «Diciembre es una imagen» se produce para diciembre de 2027.

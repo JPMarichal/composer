@@ -80,7 +80,7 @@ Reglas no negociables. Incumplir cualquiera = canción rechazada.
 
 Aplica a todo video nuevo del canal. **Repositorio único:** los archivos pesados de video viven en `P:\Canciones\video\` (en `youtube/` quedan enlaces de carpeta; `just video-repositorio estado`). **Checklists** por etapa en `skills/youtube-animado/checklists.json`: pasar la que corresponda (`just video-check <cancion> <etapa>`) antes de avanzar, también en videos hechos con los otros skills.
 1. **Primer cuadro:** la portada con título y «por Juan Pablo Marichal» (≈ 3,5 s). `youtube/cover.py`.
-2. **Último plano:** tarjeta final con título, «por Juan Pablo Marichal» y botón blanco «Suscríbete al canal». `youtube/endcard.py`.
+2. **Último plano:** tarjeta final con título, «por Juan Pablo Marichal», un aro dorado «Suscríbete al canal» y un marco «Sigue escuchando», huecos para los elementos reales de la pantalla final (sin botones dibujados). `youtube/endcard.py`.
 3. Una imagen por frase de la letra; estilo elegido por canción con el usuario; versiones previas se conservan aparte.
 4. Montaje, con la letra integrada: video animado directo con ffmpeg (`just video-montar`); video de imágenes en DaVinci Resolve (gratuito) vía FCPXML (`skills/youtube-montaje-resolver/SKILL.md`).
 5. Descripción de YouTube: tesis y **origen que cuenta el autor** (se le pregunta antes de escribirla), formato de 5 partes, letra completa, capítulos y créditos («Letra, tonada y voz inicial: JPMarichal…»); se guarda en `youtube/<cancion>/PUBLICACION.md`. Marcar «contenido alterado o sintético» si las imágenes son realistas.

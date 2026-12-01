@@ -9,6 +9,10 @@
 - Rehacer: `guion/guion.py` (prompts), `descargar_imagenes.py`, `elegir.py` (versión elegida por toma),
   `quitar_firmas.py`, `ordenar_clips.py`, `revisar_clips.py`, `proyecto_montaje.py` (tiempos, recortes) y
   `skills/youtube-animado/scripts/montar.py`.
+- Tarjeta final nueva (2026-11-30, aro y marco), sobre `media/t36.jpg`; la anterior quedó en
+  `portada/tarjeta_final_v1_boton.png` y el video previo en `entrega/anteriores/`. Para rehacerla, desde `youtube/`:
+  `python endcard.py el-ultimo-eslabon/media/t36.jpg "El último eslabón" el-ultimo-eslabon/portada/tarjeta_final.png --oscurecer .24 --ytitle .308 --tamano .10 --gap .097`
+  (`just video-portada --forzar` la pisaría con la imagen de portada).
 - Regla del autor: los prisioneros van encadenados entre sí; sin rostros repetidos.
 - Pendiente del autor: origen de la canción; créditos de tonada, voz y arreglo; fecha del Estreno.
 

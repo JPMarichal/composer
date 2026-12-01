@@ -1,6 +1,10 @@
 # «El último eslabón» — ficha de publicación
 
-**Estado (2026-11-29): video aprobado por el autor; pendiente de publicación.** Nada se sube ni se programa sin su sí.
+**Estado (2026-12-01): subido como Privado, sin programar:** https://youtu.be/5PiIFUjv3sE. Puestos en Studio: título,
+descripción con el origen y los créditos del autor, miniatura, playlist, etiquetas, Música, Español (Latinoamérica),
+no dirigido a niños, contenido con IA: sí, pantalla final (Suscribirse y Video, de 4:20 al final) y es-419, en y pt-BR
+(subtítulos; título, descripción y miniatura en inglés y portugués). Título y descripción aprobados por el autor (2026-12-01). Falta programar el
+Estreno. Nada se programa sin su sí.
 
 ## Sentido (contado por el autor, 2026-11-28)
 
@@ -12,16 +16,21 @@ descripción lo dice y el video lo revela. Los prisioneros van encadenados entre
 
 **Composición (según la nota de la canción):** partió de una idea original con dos versos y un coro que se fue
 refinando; la asistencia aportó datos históricos, revisión de ritmo y métrica y un par de ideas de rima.
-**Falta que el autor cuente cuándo y cómo nació**; con eso se puede reescribir el primer párrafo.
+
+**Origen e intención (contados por el autor, 2026-12-01):** se pensó como una canción de redención y esperanza, que
+convierte un sacrificio en redención para un conjunto de gente más grande, con una causa más grande que la vida misma:
+la causa de la libertad. Es una celebración de la libertad frente a la esclavitud en un periodo crítico de su historia.
+
+**Créditos (autor, 2026-12-01):** la canción, la tonada y la voz original son suyas; el arreglo se hizo con apoyo de IA.
 
 ## Título
 
 `El último eslabón – JPMarichal (Video oficial)`
 
-## Descripción (borrador)
+## Descripción (aprobada el 2026-12-01)
 
 ```
-«El que cierra la cadena de eslabones». Así empieza la historia de un hombre negro, esclavo en Misurí, enrolado en la Guerra de Secesión sin haberlo elegido. Dejó unas cadenas para pelear y, capturado, volvió a ellas: es el último de una fila de prisioneros. Mientras espera ser fusilado, su conciencia despierta. Sabe que la Unión va a triunfar, tarde para él, y quiere que su sacrificio sea el último, para que le sirva a Isabel, la mujer que ama.
+«El que cierra la cadena de eslabones». «El último eslabón» es una canción de redención y esperanza, una celebración de la libertad frente a la esclavitud en un periodo crítico de su historia: la Guerra de Secesión estadounidense. Un hombre negro, esclavo en Misurí y enrolado sin haberlo elegido, deja unas cadenas para pelear y, capturado, vuelve a ellas: es el último de una fila de prisioneros. Mientras espera ser fusilado, su conciencia despierta. Sabe que la Unión va a triunfar, tarde para él, y quiere que su sacrificio sea el último: que redima a muchos, empezando por Isabel, la mujer que ama, en nombre de una causa más grande que la vida misma, la causa de la libertad.
 
 La cadena es a la vez la fila de cautivos y la historia de la que quiere ser el final; las aves, la libertad que ya solo puede desear para otros. Si alguna vez has entendido demasiado tarde lo que de verdad estaba en juego, y aun así quisiste que sirviera para alguien más, esta canción es para ti. Cuéntame en los comentarios qué cadena te gustaría ver rota. Suscríbete al canal.
 
@@ -88,8 +97,8 @@ Y quiero ser el último eslabón
 Antes del triunfo de la Unión
 
 CRÉDITOS
-Letra: Juan Pablo Marichal
-[Confirmar: tonada, voz y arreglo]
+Letra, tonada y voz inicial: Juan Pablo Marichal (JPMarichal)
+Arreglo: realizado con apoyo de IA
 Video: imágenes y animación generadas con herramientas de IA y edición digital
 
 Este video usa contenido generado o alterado con IA.
@@ -103,13 +112,11 @@ Este video usa contenido generado o alterado con IA.
 ¿Qué cadena te gustaría ver rota? Te leo. Si la canción te acompañó, suscríbete al canal.
 ```
 
-## Fecha propuesta
+## Fecha del Estreno
 
-- Recomendada: **lunes 11 de enero de 2027, 18:00 (Ciudad de México)**, aniversario de la abolición de la esclavitud
-  en Misurí (11 de enero de 1865).
-- Alternativa: miércoles 16 de diciembre de 2026, 18:00.
-- Antes, «Nada se pierde hoy»: miércoles 9 de diciembre de 2026, 18:00.
-- Evitar del 19 de diciembre al 6 de enero.
+**Sábado 6 de febrero de 2027, 7:00 (Ciudad de México)**, elegida por el autor el 2026-11-30 (Mes de la Historia
+Afroamericana; el autor descartó atarla a una efeméride de Misurí). Con publicidad anticipada y recordatorios en otras
+fechas: `DIFUSION.md`. Subido en privado; sin programar.
 
 ## Archivos
 
@@ -122,16 +129,16 @@ Este video usa contenido generado o alterado con IA.
 
 ## Configuración en YouTube Studio
 
-- Categoría Música; español (México); no dirigido a niños.
+- Categoría Música; Español (Latinoamérica); no dirigido a niños; sin doblaje automático.
 - **Contenido alterado o sintético: sí** (las imágenes muestran personas de apariencia realista).
-- Pantalla final: la tarjeta entra en 4:18 y dura unos 15 s; colocar **Suscribirse** sobre el botón y un video
-  recomendado sin tapar título ni autoría.
+- Pantalla final: tarjeta nueva (2026-11-30), entra en 4:18 y dura unos 15 s. **Suscribirse** en el aro y **Video** en
+  el marco, desde 4:20 hasta el final (posiciones: `skills/youtube-publicar/SKILL.md`, paso 6).
 - Publicar como **Estreno**, a la hora que apruebe el autor, y solo tras su sí antes de «Programar».
 - El tema (guerra, esclavitud, fusilamiento anunciado, sin violencia explícita) puede recibir revisión de anuncios.
 
 ## Pendiente del autor
 
 - [x] Ver el video (aprobado el 2026-11-29).
-- [ ] Origen de la canción y créditos (tonada, voz, arreglo).
-- [ ] Título, descripción y capítulos.
-- [ ] Fecha y hora del Estreno.
+- [x] Origen de la canción y créditos (tonada, voz, arreglo) (2026-12-01).
+- [x] Título, descripción y capítulos (aprobados el 2026-12-01).
+- [x] Fecha y hora del Estreno: 6 de febrero de 2027, 7:00.

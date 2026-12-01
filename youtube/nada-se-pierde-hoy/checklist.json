@@ -3,6 +3,36 @@
   "aprobado": {
    "fecha": "2026-11-29",
    "autor": "Corte y queda."
+  },
+  "autoria": {
+   "fecha": "2026-11-30"
+  },
+  "cuadros": {
+   "fecha": "2026-11-30"
+  },
+  "informe": {
+   "fecha": "2026-11-30"
+  }
+ },
+ "publicacion": {
+  "textos": {
+   "fecha": "2026-11-30"
+  },
+  "si": {
+   "fecha": "2026-11-30",
+   "autor": "Para el sábado 5 de diciembre a las 7:00 am. (en respuesta a: ¿Lo subo y programo el Estreno?)"
+  },
+  "idiomas": {
+   "fecha": "2026-11-30"
+  },
+  "sintetico": {
+   "fecha": "2026-11-30"
+  },
+  "pantalla": {
+   "fecha": "2026-11-30"
+  },
+  "estreno": {
+   "fecha": "2026-11-30"
   }
  }
 }

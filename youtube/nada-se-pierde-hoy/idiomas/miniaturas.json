@@ -1,0 +1,5 @@
+{
+ "es": ["cover.py", "nada-se-pierde-hoy/portada/base.jpg", "Nada se pierde hoy", "{carpeta}", "--author", "Canción por Juan Pablo Marichal"],
+ "en": ["cover.py", "nada-se-pierde-hoy/portada/base.jpg", "Nothing Is Lost Today", "{carpeta}", "--author", "A Spanish Song by Juan Pablo Marichal"],
+ "pt-BR": ["cover.py", "nada-se-pierde-hoy/portada/base.jpg", "Nada se Perde Hoje", "{carpeta}", "--author", "Música em espanhol de Juan Pablo Marichal"]
+}
