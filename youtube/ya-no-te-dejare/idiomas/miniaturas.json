@@ -1,0 +1,26 @@
+{
+ "es": [
+  "cover.py",
+  "ya-no-te-dejare/imgs_cc/19_ella_ventana_tarde.jpg",
+  "Ya no te dejaré",
+  "{carpeta}",
+  "--author",
+  "Canción por Juan Pablo Marichal"
+ ],
+ "en": [
+  "cover.py",
+  "ya-no-te-dejare/imgs_cc/19_ella_ventana_tarde.jpg",
+  "I Won't Leave You Again",
+  "{carpeta}",
+  "--author",
+  "A Spanish Song by Juan Pablo Marichal"
+ ],
+ "pt-BR": [
+  "cover.py",
+  "ya-no-te-dejare/imgs_cc/19_ella_ventana_tarde.jpg",
+  "Não Vou Te Deixar Mais",
+  "{carpeta}",
+  "--author",
+  "Música em espanhol de Juan Pablo Marichal"
+ ]
+}
