@@ -13,6 +13,12 @@ Además de este documento rigen el estándar de producción de `AGENTS.md` y las
 
 Lecciones de los tres primeros videos: `references/lecciones.md`.
 
+## Método preferido (decidido 2026-12-02)
+Artistly (imágenes) + VideoExpress (clips) es la combinación preferida: más rápida, flexible, fácil de corregir y libera la máquina local. ffmpeg/Resolve solo para el montaje.
+- **Respaldo obligatorio en `P:\Canciones\video\<cancion>\`** de imágenes, clips, prompts (`clips_prompts.tsv`, prompts de imágenes) y scripts, para poder rehacer con otra herramienta si hace falta.
+- Los términos de ambas herramientas permiten la automatización; la licencia es amplia y comercial. Verificación en dos pasos ya habilitada en ambas cuentas; la única dependencia es el inicio de sesión.
+- Descargar pronto: los archivos de VideoExpress caducan a los 50 días.
+
 ## Reglas fijas
 - **Montaje directo** con `scripts/montar.py`. DaVinci Resolve solo si el autor quiere retocar a mano.
 - **La letra va integrada en el video.** El `.srt` es un subproducto, no la sustituye.

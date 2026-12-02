@@ -78,6 +78,27 @@ Los dos últimos tomaron del orden de 5 a 6 horas cada uno, del encargo o la pro
 - Borrar, mover, subir, publicar, programar y hacer commit requieren un sí propio, aunque haya autonomía para producir.
 - Antes de un commit, comprobar que las imágenes y videos queden fuera de git.
 
+## «Ya no te dejaré» (2026-12-02)
+
+### Imágenes (Artistly, personajes consistentes)
+- La herramienta de dos personajes deriva a rasgos asiáticos. Describir a la mujer en el prompt (latina, piel oliva, rostro oval suave, ojos grandes café oscuro, «not East Asian») y pedir «exactamente la misma cara que en su referencia». Generar 2 opciones y elegir.
+- Si el autor dice «más alargado», usar «oval face» en el prompt. Revisar rostros escena por escena.
+- Pide MFA al usuario; parar y esperar el código.
+- Descarga: Personal Designs → Bulk Download → ZIP (orden cronológico).
+
+### Animación (VideoExpress, cuenta Basic)
+- Un clip a la vez, 2,5–5 min cada uno. Lotes cortos de acciones: los largos pierden la conexión y a veces duplican envíos.
+- «Use Consistent Character» pide Elite; no hace falta si las imágenes ya fijan las caras.
+- Prompt de movimiento mínimo («cámara estática, empuje lento, boca cerrada, todo lo demás quieto») da clips estables. Abrazos y caras que se acercan se funden al final (49, 20): usar solo el tramo inicial o la versión sin beso.
+- `.library-item` incluye carpetas: filtrar por texto antes de hacer clic.
+- Emparejar clips con escenas por similitud del primer fotograma contra las imágenes.
+
+### Montaje (ffmpeg)
+- Este ffmpeg no tiene `-filter_complex_script`; usar `-/filter_complex archivo`.
+- Disolvencias xfade de 0,5 s, escenas estiradas a su tiempo, audio con apad y fundido de salida.
+- SendUserFile admite 30 MiB: para mostrar el video, copia 720p.
+- Sin subtítulos grabados (decisión provisional del autor); entregar `.srt` es/en/pt-BR con los mismos tiempos. En la traducción cantable, las concesiones de sentido se avisan al autor.
+
 ## Incorporado al procedimiento (2026-11-29)
 Estas lecciones son ahora puntos de `../checklists.json`, que se muestran con las órdenes `just video-*`.
 

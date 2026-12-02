@@ -19,7 +19,7 @@ Estados: ✅ aprobado y programado o publicado · 🟡 decidido, falta ejecutarl
 |---|---|---|
 | Nada se pierde hoy | ✅ Estreno el 5 dic 2026 | Comentario fijado; sumarla a los textos del canal |
 | El último eslabón | 🟡 Subido en privado con tres idiomas (https://youtu.be/5PiIFUjv3sE); estreno el 6 feb 2027 | Programar |
-| Ya no te dejaré | ⚪ Imágenes y plan narrativo | Confirmar con el autor en qué quedó; no consta publicado |
+| Ya no te dejaré | 🟡 Video aprobado por el autor el 2026-12-02 (1080p sin subtítulos grabados; SRT es/en/pt-BR en `ya-no-te-dejare/entrega/`) | Ficha y descripción (el autor cuenta el origen), miniatura en/pt, subir y programar Estreno con sí explícito |
 | Diciembre es una imagen | ⚪ Solo letra alineada | Producir el video; es de temporada |
 | También estuve a punto | ⚪ Solo fotogramas | Definir el video |
 | Canto de sirena, Mentira que te mentí, Yo siento amor infinito por ti, Trae contigo la lluvia, Mi dulce Marie, Pequeña era | ✅ Publicados | Rescatarlos con publicaciones |
@@ -77,6 +77,6 @@ Después de junio: 23 ago y 2 dic, recordatorios (H).
 
 ## Por decidir
 
-1. En qué quedó «Ya no te dejaré» y si ocupa el 12 de diciembre o el 9 de enero.
+1. Si «Ya no te dejaré» ocupa el 12 de diciembre o el 9 de enero (el plan v4 aún no se aprueba; 12 de diciembre es muy justo).
 2. Qué canciones llenan marzo, abril y mayo (con 6 semanas de anticipación).
 3. Si «Diciembre es una imagen» se produce para diciembre de 2027.
