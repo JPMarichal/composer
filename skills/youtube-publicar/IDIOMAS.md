@@ -63,6 +63,10 @@ Canal y playlist: textos en `youtube/textos_canal.py` (actualizar la lista de ca
 - Comprobar en la página pública (subtítulos, y título y descripción con `hl=en` y `hl=pt`) contra los archivos.
 - Reddit no es consultable desde la búsqueda ni el navegador.
 
+## Traducción cantable: pentatlón de Peter Low
+Lista de verificación para cada verso traducido (orden de prioridad): **cantabilidad** (mismo número de sílabas por frase musical, vocales abiertas en notas largas), **sentido**, **naturalidad**, **ritmo** (acentos sobre los tiempos fuertes) y **rima**. Si hay que ceder, ceder al final de la lista y avisar al autor de la concesión. Fuente: Low, *Translating Song* (Routledge, 2017).
+Subtítulos: líneas cortas, unos 10–15 caracteres por segundo; probar cada SRT en un reproductor antes de subirlo.
+
 ## Medir (2–4 semanas)
 Vistas por país, idioma de subtítulos, términos de búsqueda, clics sobre impresiones y retención. Los textos hacen
 el video entendible y encontrable; el alcance depende sobre todo de cómo responde la gente. Palancas siguientes:

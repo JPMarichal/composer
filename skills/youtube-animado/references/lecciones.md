@@ -99,6 +99,13 @@ Los dos últimos tomaron del orden de 5 a 6 horas cada uno, del encargo o la pro
 - SendUserFile admite 30 MiB: para mostrar el video, copia 720p.
 - Sin subtítulos grabados (decisión provisional del autor); entregar `.srt` es/en/pt-BR con los mismos tiempos. En la traducción cantable, las concesiones de sentido se avisan al autor.
 
+### Consejos de la búsqueda (2026-12-02; fuentes sobre todo de fabricantes y foros, no pruebas controladas)
+- Un movimiento principal y, como mucho, uno secundario sutil por clip; una sola acción de cámara. Si se quiere dolly + paneo, probar por separado.
+- Probar al final del prompt una frase de continuidad («el último cuadro se parece al primero; mantén identidad facial, ropa y encuadre») en tomas de rostros que se acercan (49, 20).
+- La consistencia de personajes se decide en la imagen fija; en las reseñas de VideoExpress el rostro a veces cambia al moverse y hacen falta varias generaciones.
+- ffmpeg: xfade offset = duración acumulada − duración de la disolvencia; las cadenas largas gastan memoria; la deriva de audio aparece al encadenar acrossfade (con pista maestra única no ocurre).
+- Escalar a 4K solo si el canal lo adopta: Video2X (gratis, GPU) o Topaz (de pago). Pendiente: tasas de bits oficiales de YouTube.
+
 ## Incorporado al procedimiento (2026-11-29)
 Estas lecciones son ahora puntos de `../checklists.json`, que se muestran con las órdenes `just video-*`.
 
