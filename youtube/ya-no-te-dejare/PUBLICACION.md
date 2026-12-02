@@ -1,8 +1,13 @@
 # «Ya no te dejaré» — ficha de publicación
 
-**Estado (2026-12-02): video aprobado por el autor; sin subir y sin programar.** Título, descripción y textos en
-inglés y portugués redactados; pendiente de la aprobación del autor y de su sí para subir y programar. Nada se
-programa sin su sí.
+**Estado (2026-12-02): subido como Privado, sin programar:** https://youtu.be/3vlFdVAls-c. Puestos en Studio: título,
+descripción aprobada por el autor, miniatura, playlist «Canciones en español originales de JPMarichal…» (nombre
+cambiado antes por `textos_canal.py`, commit ff2b26ef), etiquetas (372/500), Música, Español (Latinoamérica), no
+dirigido a niños, contenido con IA: sí, sin promoción pagada, subtítulos es-419, en y pt-BR (título, descripción y
+miniatura en inglés y portugués) y pantalla final de 3:25 a 3:39 (Suscribirse dentro del aro y Video «la mejor opción
+para el usuario» en el marco). Falta: programar el Estreno (sáb 12 dic 2026, 7:00 CDMX) con sí explícito del autor;
+la pantalla final no se ve en videos privados, revisarla al publicar. Remixes de audio y video: permitidos (valor
+por defecto de Studio).
 
 ## Sentido (contado por el autor, 2026-12-02)
 

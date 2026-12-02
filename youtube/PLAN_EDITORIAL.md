@@ -19,7 +19,7 @@ Estados: ✅ aprobado y programado o publicado · 🟡 decidido, falta ejecutarl
 |---|---|---|
 | Nada se pierde hoy | ✅ Estreno el 5 dic 2026 | Comentario fijado; sumarla a los textos del canal |
 | El último eslabón | 🟡 Subido en privado con tres idiomas (https://youtu.be/5PiIFUjv3sE); estreno el 6 feb 2027 | Programar |
-| Ya no te dejaré | 🟡 **Estreno sáb 12 dic 7:00 CDMX.** Video aprobado por el autor el 2026-12-02 (1080p sin subtítulos grabados; SRT es/en/pt-BR en `ya-no-te-dejare/entrega/`) | Ficha, textos en/pt, SRT y miniaturas es/en/pt listos (2026-12-02) y respaldados en P:. Falta: aprobación de la descripción, subir en privado, pantalla final y programar el Estreno (hacia el 5–7 dic) con sí explícito |
+| Ya no te dejaré | 🟡 **Estreno sáb 12 dic 7:00 CDMX.** Video aprobado por el autor el 2026-12-02 (1080p sin subtítulos grabados; SRT es/en/pt-BR en `ya-no-te-dejare/entrega/`) | Ficha, textos en/pt, SRT y miniaturas es/en/pt listos (2026-12-02) y respaldados en P:. Subido en privado con idiomas y pantalla final (https://youtu.be/3vlFdVAls-c). Falta: programar el Estreno (hacia el 5–7 dic) con sí explícito |
 | Diciembre es una imagen | ⚪ Solo letra alineada | **Estreno sáb 19 dic 7:00 CDMX** (Content ID de OffStep ya liberado). Producir el video (plan, imágenes, clips, montaje), ficha e idiomas |
 | También estuve a punto | ⚪ Solo fotogramas | Definir el video |
 | Canto de sirena, Mentira que te mentí, Yo siento amor infinito por ti, Trae contigo la lluvia, Mi dulce Marie, Pequeña era | ✅ Publicados | Rescatarlos con publicaciones |
