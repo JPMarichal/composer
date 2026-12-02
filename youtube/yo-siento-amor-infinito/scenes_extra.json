@@ -1,0 +1,92 @@
+{
+ "style": "Wide cinematic layered paper-cut diorama illustration, handcrafted cut-paper layers with soft shadows between them, warm backlight glowing through the paper, subtle paper texture, tender luminous romantic and serene mood, no text. ",
+ "width": 1280,
+ "height": 720,
+ "scenes": [
+  {
+   "id": "01b_rocio",
+   "seed": 8101,
+   "prompt": "Palette of fresh green and pale gold. Extreme close view of paper grass blades and a small white blossom covered in glistening cut-paper dewdrops at first light, golden sun glowing softly in a blurred paper background, the subject in the upper two thirds, the lower third is calm with very little detail"
+  },
+  {
+   "id": "01c_arroyo",
+   "seed": 8102,
+   "prompt": "Palette of fresh green, turquoise and gold. A winding paper stream between layered green hills with wildflowers on its banks, a few butterflies over the water, morning mist in cut-paper layers, a small blossoming almond tree far on the hill, the horizon about 40 percent down from the top, the lower third is calm with very little detail"
+  },
+  {
+   "id": "04b_petalos_vuelo",
+   "seed": 8103,
+   "prompt": "Palette of gold, blush pink and white. Close view of a blossoming almond branch in the foreground with white and pink petals blowing across the frame, a golden sunrise glowing behind layered paper hills, the branch in the upper left, the lower third is soft blurred meadow with very little detail"
+  },
+  {
+   "id": "06b_luz_almohada",
+   "seed": 8104,
+   "prompt": "Palette of peach, pale gold and cream. A sunbeam falling through paper curtains onto rumpled cream bed linen with a single pink petal resting on the pillow, an open window with a blossoming branch outside, soft glowing light, the sunbeam in the upper two thirds, the lower third is calm with very little detail"
+  },
+  {
+   "id": "07b_charco",
+   "seed": 8105,
+   "prompt": "Palette of fresh green and silver-blue. A paper puddle on a meadow path with concentric ripples from raindrops, pink almond petals floating on the water, soft green blurred hills behind, gentle rain made of thin paper strands, the puddle in the middle ground, the lower third is calm with very little detail"
+  },
+  {
+   "id": "07c_arcoiris",
+   "seed": 8106,
+   "prompt": "Palette of silver, fresh green, with soft rainbow colors. A soft paper rainbow arching over rolling green hills after the rain, light clouds parting, one small blossoming almond tree on a hill, cut-paper layers, the horizon about 45 percent down from the top, the lower third is calm with very little detail"
+  },
+  {
+   "id": "07d_hojas_lluvia",
+   "seed": 8107,
+   "prompt": "Palette of deep green and silver. Close view of large layered paper leaves holding shining raindrops, a small bright blue bird sheltering under a leaf, soft backlight through the leaves, blurred green background, the subject in the upper two thirds, the lower third is calm with very little detail"
+  },
+  {
+   "id": "11b_aves_juntas",
+   "seed": 8108,
+   "prompt": "Palette of rose, lavender and gold. Two small birds flying side by side over a sea of layered paper clouds toward a low glowing sun, a long calm horizon, the birds small in the upper-middle, the lower third is calm with very little detail"
+  },
+  {
+   "id": "12b_lago_petalos",
+   "seed": 8209,
+   "prompt": "Palette of rose, coral and lavender. A calm paper lake at dusk reflecting a rose and lavender sky, many small white petals floating on the water, layered paper hills, on the far shore a single almond tree with a dark trunk and small white blossoms, tiny delicate flowers not roses, the horizon about 45 percent down from the top, the lower third is calm with very little detail"
+  },
+  {
+   "id": "12c_camino_arbol",
+   "seed": 8110,
+   "prompt": "Palette of rose, coral and lavender. A winding paper path across layered pink and lavender hills leading toward one single flowering almond tree with small white and pale pink blossoms (not roses) on the far hill at dusk, glowing sunset sky of paper clouds, the tree small in the upper-middle, the lower third is calm with very little detail"
+  },
+  {
+   "id": "12d_luciernagas",
+   "seed": 8111,
+   "prompt": "Palette of dusky lavender, rose and gold. Dusk beneath the branches of a flowering almond tree seen from low in the grass, the first fireflies glowing like small golden paper dots among small white blossoms, a lavender sky with the first stars, warm soft glow, the lower third is calm dark grass with very little detail"
+  },
+  {
+   "id": "12e_luna_creciente",
+   "seed": 8112,
+   "prompt": "Palette of lavender, rose and deep blue. The single flowering almond tree on its paper hill under a twilight sky with a thin crescent moon and the first golden paper stars, layered violet clouds, a few petals floating, the tree in the upper two thirds, the lower third is calm with very little detail"
+  },
+  {
+   "id": "13b_luna_llena",
+   "seed": 8113,
+   "prompt": "Palette of deep indigo, silver and gold. A large full paper moon glowing over rolling indigo paper hills, soft silver light, golden paper stars scattered in the sky, one tiny almond tree silhouette on a far hill, the moon in the upper two thirds, the lower third is calm with very little detail"
+  },
+  {
+   "id": "13c_luciernagas_noche",
+   "seed": 8114,
+   "prompt": "Palette of deep indigo and gold. Close view of night-blue paper grass with many golden fireflies glowing like warm lights and a few white blossom petals drifting, soft glow, the subject in the upper two thirds, the lower third is calm dark grass with very little detail"
+  },
+  {
+   "id": "13d_estrella_fugaz",
+   "seed": 8115,
+   "prompt": "Palette of deep indigo, violet and gold. The single flowering almond tree on its paper hill under a night sky, a golden shooting star with a long glittering paper-strip trail crossing the sky above it, golden paper stars, the tree in the lower middle, the lower third is calm dark ground with very little detail"
+  },
+  {
+   "id": "13e_flor_luminosa",
+   "seed": 8116,
+   "prompt": "Palette of deep indigo and gold. A single large almond blossom made of layered paper glowing from within with warm golden light, in a night sky of golden paper stars, soft sparkles drifting up, centered in the upper two thirds, the lower third is calm with very little detail"
+  },
+  {
+   "id": "14b_petalos_estrellas",
+   "seed": 8117,
+   "prompt": "Palette of deep indigo and gold. Soft white and golden petals rising slowly from a far hill into an endless sky of golden paper stars, a calm quiet horizon, very restful, the petals in the upper-middle, the lower third is calm with very little detail"
+  }
+ ]
+}

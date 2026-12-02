@@ -1,0 +1,10 @@
+{
+ "style": "Wide dreamy hand-painted oil painting, soft focus, rich painterly texture, glowing golden light, warm amber and deep emerald palette, serene hopeful mood. ",
+ "width": 1920,
+ "height": 1080,
+ "scenes": [
+  {"id": "banner_a", "seed": 7101, "prompt": "A broad river winding in a long serpentine curve through a wide green valley at golden hour, rounded emerald hills fading into amber haze, a warm glowing sun low on the horizon reflected as a shimmering golden ribbon on the water, the horizon at 58 percent down from the top, a calm open sky with soft clouds, the center of the image calm with little detail, the lower fifth is quiet soft water"},
+  {"id": "banner_b", "seed": 7202, "prompt": "A wide quiet landscape at dusk: a river curving through gently rolling hills covered in green trees, a luminous golden light on the horizon spreading a glow across the whole sky, a few soft clouds lit amber, the horizon at 58 percent down from the top, symmetrical calm composition, the middle band of the image has little detail, the lower fifth is calm dark water"},
+  {"id": "banner_c", "seed": 7303, "prompt": "A panoramic view of a shining river that turns slowly through a valley of tall grass and small trees, the sun just setting behind low hills, golden and orange light with deep green shadows, a faint warm mist over the water, horizon at 58 percent down, wide open sky, the center band calm with little detail, the lower fifth is smooth water"}
+ ]
+}

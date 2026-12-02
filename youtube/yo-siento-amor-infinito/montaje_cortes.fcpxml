@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.9">
+  <resources>
+    <format id="r1" name="FFVideoFormat1080p24" frameDuration="100/2400s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+    <format id="r2" name="FFVideoFormatRateUndefined" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+    <asset id="a1" name="00_miniatura" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_miniatura.png"/></asset>
+    <asset id="a2" name="01_prado_manana" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_prado_manana.png"/></asset>
+    <asset id="a3" name="01b_rocio" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_rocio.png"/></asset>
+    <asset id="a4" name="01c_arroyo" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_arroyo.png"/></asset>
+    <asset id="a5" name="02_brisa" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_brisa.png"/></asset>
+    <asset id="a6" name="03_flor_lluvia" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_flor_lluvia.png"/></asset>
+    <asset id="a7" name="04_arbol_amanecer" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_arbol_amanecer.png"/></asset>
+    <asset id="a8" name="04b_petalos_vuelo" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_petalos_vuelo.png"/></asset>
+    <asset id="a9" name="05_sueno" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_sueno.png"/></asset>
+    <asset id="a10" name="06_despertar" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_despertar.png"/></asset>
+    <asset id="a11" name="06b_luz_almohada" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_luz_almohada.png"/></asset>
+    <asset id="a12" name="07_arbol_lluvia" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_arbol_lluvia.png"/></asset>
+    <asset id="a13" name="07b_charco" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_charco.png"/></asset>
+    <asset id="a14" name="07c_arcoiris" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_arcoiris.png"/></asset>
+    <asset id="a15" name="07d_hojas_lluvia" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_hojas_lluvia.png"/></asset>
+    <asset id="a16" name="08_desierto" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_desierto.png"/></asset>
+    <asset id="a17" name="09_brote_flor" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_brote_flor.png"/></asset>
+    <asset id="a18" name="10_ave_atardecer" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_ave_atardecer.png"/></asset>
+    <asset id="a19" name="11_ave_horizonte" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_ave_horizonte.png"/></asset>
+    <asset id="a20" name="11b_aves_juntas" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_aves_juntas.png"/></asset>
+    <asset id="a21" name="12_arbol_atardecer" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_arbol_atardecer.png"/></asset>
+    <asset id="a22" name="12b_lago_petalos" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_lago_petalos.png"/></asset>
+    <asset id="a23" name="12c_camino_arbol" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_camino_arbol.png"/></asset>
+    <asset id="a24" name="12d_luciernagas" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_luciernagas.png"/></asset>
+    <asset id="a25" name="12e_luna_creciente" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_luna_creciente.png"/></asset>
+    <asset id="a26" name="13b_luna_llena" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_luna_llena.png"/></asset>
+    <asset id="a27" name="13c_luciernagas_noche" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_luciernagas_noche.png"/></asset>
+    <asset id="a28" name="13d_estrella_fugaz" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_estrella_fugaz.png"/></asset>
+    <asset id="a29" name="13e_flor_luminosa" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_flor_luminosa.png"/></asset>
+    <asset id="a30" name="13_arbol_noche" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_arbol_noche.png"/></asset>
+    <asset id="a31" name="14b_petalos_estrellas" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_petalos_estrellas.png"/></asset>
+    <asset id="a32" name="14_cierre" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_cierre.png"/></asset>
+    <asset id="a33" name="14c_cierre_titulo" start="0s" duration="0s" hasVideo="1" format="r2"><media-rep kind="original-media" src="file:///P:/Canciones/video/yo-siento-amor-infinito/fotogramas/montaje_imgs/foto_cierre_titulo.png"/></asset>
+    <effect id="fxd" name="Cross Dissolve" uid="FxPlug:4731E73A-8DAC-4113-9A30-AE85B1761265"/>
+    <effect id="fx" name="Basic Title" uid=".../Titles.localized/Bumper:Opener.localized/Basic Title.localized/Basic Title.moti"/>
+    <asset id="aud" name="Yo siento amor infinito por ti" start="0s" duration="583700/2400s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///P:/Canciones/audio/wav/love/Yo%20siento%20amor%20infinito%20por%20ti.wav"/></asset>
+  </resources>
+  <library>
+    <event name="Yo siento amor infinito por ti">
+      <project name="Yo siento amor infinito por ti - video">
+        <sequence format="r1" duration="583700/2400s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+        <asset-clip ref="a1" name="00_miniatura" offset="0/2400s" start="0s" duration="9800/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.0 1.0" interp="ease"/><keyframe time="9800/2400s" value="1.06 1.06" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="9800/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <asset-clip ref="aud" lane="-1" name="Yo siento amor infinito por ti" offset="0s" start="0s" duration="583700/2400s" audioRole="dialogue"/>
+
+        </asset-clip>
+        <asset-clip ref="a2" name="01_prado_manana" offset="9800/2400s" start="0s" duration="16600/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.0 1.0" interp="ease"/><keyframe time="16600/2400s" value="1.09 1.09" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="16600/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+
+        </asset-clip>
+        <asset-clip ref="a3" name="01b_rocio" offset="26400/2400s" start="0s" duration="16300/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="16300/2400s" value="1.12 1.12" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="4.5 0" interp="ease"/><keyframe time="16300/2400s" value="-4.5 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+
+        </asset-clip>
+        <asset-clip ref="a4" name="01c_arroyo" offset="42700/2400s" start="0s" duration="21100/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="21100/2400s" value="1.0 1.0" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="21100/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Más de una vez con toda franqueza" offset="3200/2400s" start="0s" duration="7100/2400s">
+            <text><text-style ref="ts1">Más de una vez con toda franqueza</text-style></text>
+            <text-style-def id="ts1"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+          <title ref="fx" lane="1" name="Te encontré entre la naturaleza" offset="11000/2400s" start="0s" duration="9900/2400s">
+            <text><text-style ref="ts2">Te encontré entre la naturaleza</text-style></text>
+            <text-style-def id="ts2"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a5" name="02_brisa" offset="63800/2400s" start="0s" duration="11100/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="11100/2400s" value="1.12 1.12" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="-4.5 0" interp="ease"/><keyframe time="11100/2400s" value="4.5 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="En cada cosa bella, en la brisa suave" offset="600/2400s" start="0s" duration="8900/2400s">
+            <text><text-style ref="ts3">En cada cosa bella, en la brisa suave</text-style></text>
+            <text-style-def id="ts3"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+          <title ref="fx" lane="1" name="En cada flor, en cada lluvia, en cada ave" offset="10700/2400s" start="0s" duration="10000/2400s">
+            <text><text-style ref="ts4">En cada flor, en cada lluvia, en cada ave</text-style></text>
+            <text-style-def id="ts4"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a6" name="03_flor_lluvia" offset="74900/2400s" start="0s" duration="14900/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="14900/2400s" value="1.0 1.0" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="14900/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Yo siento amor infinito por ti" offset="14400/2400s" start="0s" duration="15800/2400s">
+            <text><text-style ref="ts5">Yo siento amor infinito por ti</text-style></text>
+            <text-style-def id="ts5"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a7" name="04_arbol_amanecer" offset="89800/2400s" start="0s" duration="18700/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.0 1.0" interp="ease"/><keyframe time="18700/2400s" value="1.09 1.09" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="18700/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+
+        </asset-clip>
+        <asset-clip ref="a8" name="04b_petalos_vuelo" offset="108500/2400s" start="0s" duration="18500/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="18500/2400s" value="1.12 1.12" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="-4.5 0" interp="ease"/><keyframe time="18500/2400s" value="4.5 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Yo siento amor infinito por ti" offset="200/2400s" start="0s" duration="13300/2400s">
+            <text><text-style ref="ts6">Yo siento amor infinito por ti</text-style></text>
+            <text-style-def id="ts6"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a9" name="05_sueno" offset="127000/2400s" start="0s" duration="11000/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="11000/2400s" value="1.12 1.12" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="4.5 0" interp="ease"/><keyframe time="11000/2400s" value="-4.5 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Más de una vez te he visto al soñar" offset="0/2400s" start="0s" duration="11500/2400s">
+            <text><text-style ref="ts7">Más de una vez te he visto al soñar</text-style></text>
+            <text-style-def id="ts7"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a10" name="06_despertar" offset="138000/2400s" start="0s" duration="15600/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="15600/2400s" value="1.0 1.0" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="15600/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Y te he rencontrado al despertar" offset="500/2400s" start="0s" duration="9300/2400s">
+            <text><text-style ref="ts8">Y te he rencontrado al despertar</text-style></text>
+            <text-style-def id="ts8"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+          <title ref="fx" lane="1" name="Porque en cada sueño que sueño despierto" offset="10500/2400s" start="0s" duration="9200/2400s">
+            <text><text-style ref="ts9">Porque en cada sueño que sueño despierto</text-style></text>
+            <text-style-def id="ts9"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a11" name="06b_luz_almohada" offset="153600/2400s" start="0s" duration="15400/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.0 1.0" interp="ease"/><keyframe time="15400/2400s" value="1.09 1.09" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="15400/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="También te encuentras tú al descubierto" offset="5900/2400s" start="0s" duration="9400/2400s">
+            <text><text-style ref="ts10">También te encuentras tú al descubierto</text-style></text>
+            <text-style-def id="ts10"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a12" name="07_arbol_lluvia" offset="169000/2400s" start="0s" duration="20600/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.0 1.0" interp="ease"/><keyframe time="20600/2400s" value="1.06 1.06" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="20600/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Yo siento amor infinito por ti" offset="4400/2400s" start="0s" duration="15500/2400s">
+            <text><text-style ref="ts11">Yo siento amor infinito por ti</text-style></text>
+            <text-style-def id="ts11"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a13" name="07b_charco" offset="189600/2400s" start="0s" duration="20600/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="20600/2400s" value="1.12 1.12" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="4.5 0" interp="ease"/><keyframe time="20600/2400s" value="-4.5 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Yo siento amor infinito por ti" offset="2400/2400s" start="0s" duration="21300/2400s">
+            <text><text-style ref="ts12">Yo siento amor infinito por ti</text-style></text>
+            <text-style-def id="ts12"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a14" name="07c_arcoiris" offset="210200/2400s" start="0s" duration="20700/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="20700/2400s" value="1.0 1.0" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="20700/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+
+        </asset-clip>
+        <asset-clip ref="a15" name="07d_hojas_lluvia" offset="230900/2400s" start="0s" duration="20600/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.0 1.0" interp="ease"/><keyframe time="20600/2400s" value="1.12 1.12" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="20600/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+
+        </asset-clip>
+        <asset-clip ref="a16" name="08_desierto" offset="251500/2400s" start="0s" duration="19900/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="19900/2400s" value="1.12 1.12" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="-4.5 0" interp="ease"/><keyframe time="19900/2400s" value="4.5 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Y más de una vez se agolpa el secreto" offset="400/2400s" start="0s" duration="9900/2400s">
+            <text><text-style ref="ts13">Y más de una vez se agolpa el secreto</text-style></text>
+            <text-style-def id="ts13"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+          <title ref="fx" lane="1" name="El que grita a voces en cada desierto" offset="10300/2400s" start="0s" duration="9500/2400s">
+            <text><text-style ref="ts14">El que grita a voces en cada desierto</text-style></text>
+            <text-style-def id="ts14"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a17" name="09_brote_flor" offset="271400/2400s" start="0s" duration="20900/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.0 1.0" interp="ease"/><keyframe time="20900/2400s" value="1.09 1.09" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="20900/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Del brote oculto de cada certeza" offset="700/2400s" start="0s" duration="8900/2400s">
+            <text><text-style ref="ts15">Del brote oculto de cada certeza</text-style></text>
+            <text-style-def id="ts15"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+          <title ref="fx" lane="1" name="Que asoma en cada pieza de mi naturaleza" offset="10100/2400s" start="0s" duration="10000/2400s">
+            <text><text-style ref="ts16">Que asoma en cada pieza de mi naturaleza</text-style></text>
+            <text-style-def id="ts16"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+          <title ref="fx" lane="1" name="Por eso en cada tarde escucha al ave" offset="20700/2400s" start="0s" duration="8400/2400s">
+            <text><text-style ref="ts17">Por eso en cada tarde escucha al ave</text-style></text>
+            <text-style-def id="ts17"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a18" name="10_ave_atardecer" offset="292300/2400s" start="0s" duration="17500/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="17500/2400s" value="1.12 1.12" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="4.5 0" interp="ease"/><keyframe time="17500/2400s" value="-4.5 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Que revela mis sueños en lo que cabe" offset="9400/2400s" start="0s" duration="8700/2400s">
+            <text><text-style ref="ts18">Que revela mis sueños en lo que cabe</text-style></text>
+            <text-style-def id="ts18"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a19" name="11_ave_horizonte" offset="309800/2400s" start="0s" duration="13000/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="13000/2400s" value="1.0 1.0" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="13000/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="La que justo al oído mi amor te susurra" offset="1800/2400s" start="0s" duration="9200/2400s">
+            <text><text-style ref="ts19">La que justo al oído mi amor te susurra</text-style></text>
+            <text-style-def id="ts19"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+          <title ref="fx" lane="1" name="Un amor que trasciende más allá de la tumba" offset="11700/2400s" start="0s" duration="13900/2400s">
+            <text><text-style ref="ts20">Un amor que trasciende más allá de la tumba</text-style></text>
+            <text-style-def id="ts20"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a20" name="11b_aves_juntas" offset="322800/2400s" start="0s" duration="13000/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="13000/2400s" value="1.12 1.12" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="-4.5 0" interp="ease"/><keyframe time="13000/2400s" value="4.5 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+
+        </asset-clip>
+        <asset-clip ref="a21" name="12_arbol_atardecer" offset="335800/2400s" start="0s" duration="21600/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.0 1.0" interp="ease"/><keyframe time="21600/2400s" value="1.12 1.12" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="21600/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Yo siento amor infinito por ti" offset="700/2400s" start="0s" duration="13500/2400s">
+            <text><text-style ref="ts21">Yo siento amor infinito por ti</text-style></text>
+            <text-style-def id="ts21"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+          <title ref="fx" lane="1" name="Yo siento amor infinito por ti" offset="16800/2400s" start="0s" duration="77800/2400s">
+            <text><text-style ref="ts22">Yo siento amor infinito por ti</text-style></text>
+            <text-style-def id="ts22"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a22" name="12b_lago_petalos" offset="357400/2400s" start="0s" duration="21300/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="21300/2400s" value="1.12 1.12" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="4.5 0" interp="ease"/><keyframe time="21300/2400s" value="-4.5 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+
+        </asset-clip>
+        <asset-clip ref="a23" name="12c_camino_arbol" offset="378700/2400s" start="0s" duration="21600/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.0 1.0" interp="ease"/><keyframe time="21600/2400s" value="1.09 1.09" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="21600/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+
+        </asset-clip>
+        <asset-clip ref="a24" name="12d_luciernagas" offset="400300/2400s" start="0s" duration="21400/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="21400/2400s" value="1.0 1.0" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="21400/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+
+        </asset-clip>
+        <asset-clip ref="a25" name="12e_luna_creciente" offset="421700/2400s" start="0s" duration="21600/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.0 1.0" interp="ease"/><keyframe time="21600/2400s" value="1.09 1.09" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="21600/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Yo siento amor infinito por ti" offset="8700/2400s" start="0s" duration="20800/2400s">
+            <text><text-style ref="ts23">Yo siento amor infinito por ti</text-style></text>
+            <text-style-def id="ts23"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a26" name="13b_luna_llena" offset="443300/2400s" start="0s" duration="19900/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="19900/2400s" value="1.0 1.0" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="19900/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Yo siento amor infinito por ti" offset="7900/2400s" start="0s" duration="21500/2400s">
+            <text><text-style ref="ts24">Yo siento amor infinito por ti</text-style></text>
+            <text-style-def id="ts24"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a27" name="13c_luciernagas_noche" offset="463200/2400s" start="0s" duration="19900/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="19900/2400s" value="1.12 1.12" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="-4.5 0" interp="ease"/><keyframe time="19900/2400s" value="4.5 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Yo siento amor infinito por ti" offset="11500/2400s" start="0s" duration="16700/2400s">
+            <text><text-style ref="ts25">Yo siento amor infinito por ti</text-style></text>
+            <text-style-def id="ts25"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a28" name="13d_estrella_fugaz" offset="483100/2400s" start="0s" duration="19900/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.0 1.0" interp="ease"/><keyframe time="19900/2400s" value="1.12 1.12" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="19900/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Yo siento amor infinito por ti" offset="11900/2400s" start="0s" duration="56800/2400s">
+            <text><text-style ref="ts26">Yo siento amor infinito por ti</text-style></text>
+            <text-style-def id="ts26"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a29" name="13e_flor_luminosa" offset="503000/2400s" start="0s" duration="20000/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="20000/2400s" value="1.0 1.0" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="20000/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+
+        </asset-clip>
+        <asset-clip ref="a30" name="13_arbol_noche" offset="523000/2400s" start="0s" duration="19900/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.0 1.0" interp="ease"/><keyframe time="19900/2400s" value="1.09 1.09" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="19900/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+
+        </asset-clip>
+        <asset-clip ref="a31" name="14b_petalos_estrellas" offset="542900/2400s" start="0s" duration="20400/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.12 1.12" interp="ease"/><keyframe time="20400/2400s" value="1.12 1.12" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 3.0" interp="ease"/><keyframe time="20400/2400s" value="0 -3.0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+          <title ref="fx" lane="1" name="Yo siento amor infinito por ti" offset="8900/2400s" start="0s" duration="15500/2400s">
+            <text><text-style ref="ts27">Yo siento amor infinito por ti</text-style></text>
+            <text-style-def id="ts27"><text-style font="Helvetica" fontSize="60" fontFace="Bold" fontColor="1 1 1 1" shadowColor="0 0 0 0.8" shadowOffset="4 315" alignment="center"/></text-style-def>
+            <adjust-transform position="0 -38"/>
+          </title>
+        </asset-clip>
+        <asset-clip ref="a32" name="14_cierre" offset="563300/2400s" start="0s" duration="8400/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.07 1.07" interp="ease"/><keyframe time="8400/2400s" value="1.0 1.0" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="8400/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+
+        </asset-clip>
+        <asset-clip ref="a33" name="14c_cierre_titulo" offset="571700/2400s" start="0s" duration="12000/2400s" format="r2" tcFormat="NDF">
+          <adjust-transform>
+            <param name="scale"><keyframeAnimation><keyframe time="0s" value="1.0 1.0" interp="ease"/><keyframe time="12000/2400s" value="1.06 1.06" interp="ease"/></keyframeAnimation></param>
+            <param name="position"><keyframeAnimation><keyframe time="0s" value="0 0" interp="ease"/><keyframe time="12000/2400s" value="0 0" interp="ease"/></keyframeAnimation></param>
+          </adjust-transform>
+
+        </asset-clip>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>
