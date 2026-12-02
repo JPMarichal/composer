@@ -1,0 +1,17 @@
+{
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "scenes": [
+  {
+   "id": "08_sueno_puerta",
+   "seed": 87104,
+   "prompt": "Delicate watercolor painting on textured paper, dreamlike memory of the future, loose gentle brush strokes, translucent warm golden washes, soft pigment bleeding at the edges, readable tender faces, no coffee, no text, no letters, no numbers. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry seen from behind in a modest hallway as the front door opens in front of her flooding the room with golden light, her hands raised to her chest, the silhouette of a young man in the doorway"
+  },
+  {
+   "id": "15_sueno_frentes",
+   "seed": 87195,
+   "prompt": "Delicate watercolor painting on textured paper, dreamlike memory of the future, loose gentle brush strokes, translucent warm golden washes, soft pigment bleeding at the edges, readable tender faces, no coffee, no text, no letters, no numbers. Close shot of a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry and a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry with foreheads touching and eyes closed, soft peaceful smiles"
+  }
+ ]
+}

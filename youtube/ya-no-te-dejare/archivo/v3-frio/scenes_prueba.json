@@ -1,0 +1,13 @@
+{
+ "style": "Surreal cinematic photograph in the spirit of Magritte and dreamlike editorial photography, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, one large impossible dreamlike phenomenon dominates the frame, only the people explicitly mentioned appear and nobody else, long modest winter clothing, no text, no letters. ",
+ "width": 1920,
+ "height": 1080,
+ "scenes": [
+  {"id": "P1_se_abre_el_cielo", "seed": 84001,
+   "prompt": "Palette of pale gray-blue and lavender with one thread of gold. A young woman in a long mustard wool coat and a cream scarf with long dark loose hair stands seen from behind at the wooden gate of a small light-wood house in a frozen winter field, looking up at a heavy gray sky that is splitting open along one long seam like a zipper, a blade of golden light pouring through the gap, her breath visible in the cold air, wide cinematic shot"},
+  {"id": "P2_emprendiendo_el_vuelo", "seed": 84002,
+   "prompt": "Palette of dawn blue-green warming to gold. A young man in a long charcoal coat and a short-brim hat carrying a small leather suitcase walks away from the camera along a dirt road toward the horizon, his breath rises in front of him and turns into a flock of small pale birds flying ahead along the road, cold morning mist on the fields, wide cinematic shot"},
+  {"id": "P3_ya_no_te_dejare", "seed": 84003,
+   "prompt": "Palette of warm amber lamplight against deep night blue with a strip of dawn on the horizon. The small light-wood house at night with its big front window glowing amber, behind the glass the silhouettes of two people sitting side by side, a single green sprout pushing up through the snow beside the front door, wooden fence and gate, a calendar page of January lying on the doorstep, wide cinematic shot"}
+ ]
+}

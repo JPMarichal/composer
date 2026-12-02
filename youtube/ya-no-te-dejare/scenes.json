@@ -1,0 +1,262 @@
+{
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "scenes": [
+  {
+   "id": "01_pueblo_manana",
+   "seed": 87013,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. A wide view of a small modest town street at early morning, simple low whitewashed houses, a bicycle leaning on a wall, laundry hanging in a yard, soft golden sunlight, nobody in the street"
+  },
+  {
+   "id": "02_ella_ventana_te",
+   "seed": 87026,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry stands at the window of her modest home holding a clay cup of tea, face visible in profile, a quiet longing thoughtful expression, soft morning light on her face"
+  },
+  {
+   "id": "03_el_fin_turno",
+   "seed": 87039,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry sits on an upturned crate at a construction site at dawn after a night shift, work gloves in his hands, tired but gentle expression, first warm light, dust in the air"
+  },
+  {
+   "id": "04_litera_foto",
+   "seed": 87052,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of warm amber lamplight and deep blue evening. A simple bunk bed in a small shared workers' room, a small printed photograph of a young woman pinned to the wall above the pillow, a worn canvas bag on the floor, warm lamp light"
+  },
+  {
+   "id": "05_el_mira_foto",
+   "seed": 87065,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm amber lamplight and deep blue evening. a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry sitting on the edge of a bunk holding a small printed photograph in both hands, looking at it with tenderness and longing, warm lamp light, close shot"
+  },
+  {
+   "id": "06_camino_despejado",
+   "seed": 87078,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. A wide dirt road winding through green sunlit fields toward the horizon under a clear sky, warm morning light, no people, no vehicles"
+  },
+  {
+   "id": "07_nubes_se_abren",
+   "seed": 87091,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. Clouds parting over the rooftops of a small town to reveal blue sky and warm golden rays of sunlight, hopeful mood"
+  },
+  {
+   "id": "08_sueno_puerta",
+   "seed": 87104,
+   "prompt": "Delicate watercolor painting on textured paper, dreamlike memory of the future, loose gentle brush strokes, translucent warm golden washes, soft pigment bleeding at the edges, readable tender faces, no coffee, no text, no letters, no numbers. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry seen from behind in a modest hallway as the front door opens in front of her flooding the room with golden light, her hands raised to her chest, the silhouette of a young man in the doorway"
+  },
+  {
+   "id": "09_calendario",
+   "seed": 87117,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. A paper wall calendar hanging on a plain wall with many days crossed out with simple pencil marks, a pencil hanging on a string, warm window light, no readable numbers"
+  },
+  {
+   "id": "10_ella_tacha_dia",
+   "seed": 87130,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry crossing out a day on a wall calendar with a pencil, a small hopeful smile, warm morning light from the window"
+  },
+  {
+   "id": "11_aves_cruzan",
+   "seed": 87143,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. A flock of small birds flying across a wide clear warm sky at sunrise above rooftops"
+  },
+  {
+   "id": "12_sueno_corre",
+   "seed": 87156,
+   "prompt": "Delicate watercolor painting on textured paper, dreamlike memory of the future, loose gentle brush strokes, translucent warm golden washes, soft pigment bleeding at the edges, readable tender faces, no coffee, no text, no letters, no numbers. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry runs smiling toward a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry along a sunlit dirt road with his canvas bag on his shoulder, he opens his arms, pure joy on both faces"
+  },
+  {
+   "id": "13_el_trabaja",
+   "seed": 87169,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry carrying a sack of cement at a construction site at sunrise, determined calm expression with a trace of a smile, golden light"
+  },
+  {
+   "id": "14_ella_foto_mesa",
+   "seed": 87182,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry sitting at a modest kitchen table holding a small printed photograph, gazing at it with a tender longing smile, warm window light"
+  },
+  {
+   "id": "15_sueno_frentes",
+   "seed": 87195,
+   "prompt": "Delicate watercolor painting on textured paper, dreamlike memory of the future, loose gentle brush strokes, translucent warm golden washes, soft pigment bleeding at the edges, readable tender faces, no coffee, no text, no letters, no numbers. Close shot of a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry and a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry with foreheads touching and eyes closed, soft peaceful smiles"
+  },
+  {
+   "id": "16_foto_bolsillo",
+   "seed": 87208,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm amber lamplight and deep blue evening. Close shot of a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry tucking a small folded photograph into the chest pocket of his work shirt, a resolute and tender expression"
+  },
+  {
+   "id": "17_camisa_tendida",
+   "seed": 87221,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. A worn blue cotton work shirt hanging on a clothesline in a small yard, swaying in the warm sun"
+  },
+  {
+   "id": "18_autobus_noche",
+   "seed": 87234,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of warm amber lamplight and deep blue evening. An old passenger bus driving at night on a country road, its lit windows glowing warm yellow, a dark blue sky with a thin warm strip at the horizon, no readable text"
+  },
+  {
+   "id": "19_ella_ventana_tarde",
+   "seed": 87247,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm amber lamplight and deep blue evening. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry leaning on the window frame looking out at the street at dusk, waiting, a thoughtful longing expression, a warm lamp behind her"
+  },
+  {
+   "id": "20_sueno_cara_a_cara",
+   "seed": 87260,
+   "prompt": "Delicate watercolor painting on textured paper, dreamlike memory of the future, loose gentle brush strokes, translucent warm golden washes, soft pigment bleeding at the edges, readable tender faces, no coffee, no text, no letters, no numbers. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry and a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry standing very close in a sunlit doorway, looking into each other's eyes, quiet and serene"
+  },
+  {
+   "id": "21_el_cuenta_billetes",
+   "seed": 87273,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm amber lamplight and deep blue evening. a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry counting a few worn banknotes at a small table in a shared room under a lamp, a hopeful look"
+  },
+  {
+   "id": "22_mesa_para_uno",
+   "seed": 87286,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. A simple wooden table set for one: one plate, one clay cup, one chair, a second chair empty and pushed in, warm window light"
+  },
+  {
+   "id": "23_sueno_mesa_dos",
+   "seed": 87299,
+   "prompt": "Delicate watercolor painting on textured paper, dreamlike memory of the future, loose gentle brush strokes, translucent warm golden washes, soft pigment bleeding at the edges, readable tender faces, no coffee, no text, no letters, no numbers. The same simple wooden table set for two with two plates and two clay cups, two chairs and a small jar of wildflowers, warm morning light, no people at all, empty chairs"
+  },
+  {
+   "id": "24_ella_marco_puerta",
+   "seed": 87312,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm amber lamplight and deep blue evening. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry standing in the doorway of her modest home with one hand on the frame, looking outward with longing, warm evening light, a single person alone in the frame, nobody else, no second woman, no reflection"
+  },
+  {
+   "id": "25_calendario_mas",
+   "seed": 87325,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. A paper wall calendar with many more days crossed out and only a few left, warm window light, no readable numbers"
+  },
+  {
+   "id": "26_colinas_cambian",
+   "seed": 87338,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. A wide countryside of gentle hills turning from green to gold, warm soft sunlight, no people"
+  },
+  {
+   "id": "27_brote_tronco",
+   "seed": 87351,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. A small bright green sprout growing from the side of an old wooden tree stump, soft golden light, shallow depth of field"
+  },
+  {
+   "id": "28_ella_mercado",
+   "seed": 87364,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry at a small town market buying vegetables and bread for two, a gentle smile, a vendor's hands handing her the bread, warm daylight"
+  },
+  {
+   "id": "29_el_regalo",
+   "seed": 87377,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry in a small shop choosing a modest gift, a simple red ribbon and a single small flower in his hand, a shy happy smile, alone in the shop, only him in the frame, no other person, no shopkeeper"
+  },
+  {
+   "id": "30_cama_sabanas",
+   "seed": 87390,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. A simply made bed with fresh clean white sheets and a folded blanket in a modest bedroom, warm window light"
+  },
+  {
+   "id": "31_el_hace_maleta",
+   "seed": 87403,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry packing a worn canvas bag on a bunk, folding a shirt, smiling to himself"
+  },
+  {
+   "id": "32_ella_espejo_falda",
+   "seed": 87416,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. A single person only: a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry, seen from the side in a modest bedroom, smoothing the front of her modest, pretty, simple dusty-rose skirt with both hands and glancing down at it, a doubtful and hopeful expression, a small round mirror hanging on the wall far behind her, warm light"
+  },
+  {
+   "id": "33_brote_hojas",
+   "seed": 87429,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. The small green sprout now with several fresh leaves, warm golden light falling on it, shallow depth of field"
+  },
+  {
+   "id": "34_el_sale_puerta",
+   "seed": 87442,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry stepping out of a door at dawn with a worn canvas bag over his shoulder, closing it behind him, smiling"
+  },
+  {
+   "id": "35_anden_reloj",
+   "seed": 87455,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. An empty small train platform at dawn with a station clock, warm light, no people, no readable numbers"
+  },
+  {
+   "id": "36_ella_no_come",
+   "seed": 87468,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm amber lamplight and deep blue evening. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry at the kitchen table with an untouched plate of food, hands on her cheeks, a restless nervous expression, warm lamp"
+  },
+  {
+   "id": "37_el_frente_vidrio",
+   "seed": 87481,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry on a train seat with his forehead against the window glass, bright eyes, anxious and eager, morning light on his face"
+  },
+  {
+   "id": "38_sueno_el_vela",
+   "seed": 87494,
+   "prompt": "Delicate watercolor painting on textured paper, dreamlike memory of the future, loose gentle brush strokes, translucent warm golden washes, soft pigment bleeding at the edges, readable tender faces, no coffee, no text, no letters, no numbers. a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry sitting beside a bed watching a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry sleep peacefully, a tender expression, soft lamp glow"
+  },
+  {
+   "id": "39_ella_en_vela",
+   "seed": 87507,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm amber lamplight and deep blue evening. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry lying in bed awake in the dark with open eyes and a faint smile, soft light from the window"
+  },
+  {
+   "id": "40_tren_paisaje",
+   "seed": 87520,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. A passenger train crossing green countryside at sunrise seen from a distance, golden light on the fields"
+  },
+  {
+   "id": "41_luces_pueblo",
+   "seed": 87533,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. The warm lights of a small town at dawn seen through a train window, low rooftops"
+  },
+  {
+   "id": "42_calle_vacia",
+   "seed": 87546,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. An empty quiet street of a small town at first light, a cat sitting on a low wall, warm light"
+  },
+  {
+   "id": "43_el_camina_rapido",
+   "seed": 87559,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry walking quickly along a town street with his canvas bag, breathing fast, an eager smile, early golden light"
+  },
+  {
+   "id": "44_ella_oye_pasos",
+   "seed": 87572,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm amber lamplight and deep blue evening. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry frozen mid-step in a dim hallway, listening, her head turned toward the front door, wide eyes"
+  },
+  {
+   "id": "45_mano_picaporte",
+   "seed": 87585,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm amber lamplight and deep blue evening. Close-up of a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry hand resting on a plain door handle from inside, not yet opening it, warm light from a window beside the door"
+  },
+  {
+   "id": "46_mano_a_tocar",
+   "seed": 87598,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. Close-up of a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry raised hand about to knock on a modest wooden door, his canvas bag at his feet, warm morning light"
+  },
+  {
+   "id": "47_umbral_se_miran",
+   "seed": 87611,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. The door is open: a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry and a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry stand face to face in the doorway, looking at each other, disbelief and joy on their faces, happy tears, golden morning light"
+  },
+  {
+   "id": "48_abrazo",
+   "seed": 87624,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry and a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry embracing tightly in the doorway, her face against his shoulder, laughing and crying, golden light"
+  },
+  {
+   "id": "49_cena_de_dos",
+   "seed": 87637,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm amber lamplight and deep blue evening. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry and a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry laughing together at a modest table with two plates of simple food, relaxed and joyful, the canvas bag on the floor, warm lamp"
+  },
+  {
+   "id": "50_el_vela_de_verdad",
+   "seed": 87650,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm amber lamplight and deep blue evening. Night: a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry sitting beside a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry who sleeps on a sofa under a blanket, he watches her tenderly, warm lamp"
+  },
+  {
+   "id": "51_manana_dos_tazas",
+   "seed": 87663,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. Morning: a simple wooden table by the window with two clay cups of tea steaming and a small plant with open leaves on the windowsill, warm golden light"
+  }
+ ]
+}

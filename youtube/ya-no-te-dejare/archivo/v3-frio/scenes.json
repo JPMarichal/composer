@@ -1,0 +1,262 @@
+{
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "scenes": [
+  {
+   "id": "01_campo_vacio",
+   "seed": 86013,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of soft warm gray, pale gold and light blue at a gentle dawn. A wide damp field at gentle golden dawn, the last small patches of melting snow among wet brown grass, a small light-wood house far away with one glowing window, soft warm light"
+  },
+  {
+   "id": "02_rio_corriendo",
+   "seed": 86026,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of soft warm gray, pale gold and light blue at a gentle dawn. A clear river flowing calmly through a damp meadow at dawn, a few last pieces of ice melting at its banks, warm golden light on the water"
+  },
+  {
+   "id": "03_ventana_vaho",
+   "seed": 86039,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of soft warm gray, pale gold and light blue at a gentle dawn. a young woman in a long mustard wool coat and a cream scarf with long dark loose hair seen from behind at the large front window of the small house, her warm breath fogging the glass, one fingertip drawing a small circle in the fog, warm interior light"
+  },
+  {
+   "id": "04_gota_vidrio",
+   "seed": 86052,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of soft warm gray, pale gold and light blue at a gentle dawn. Extreme close view of a single water drop sliding down a clean window pane in the morning light, a blurred green-brown field and a golden sky outside"
+  },
+  {
+   "id": "05_sol_pequeno",
+   "seed": 86065,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of soft warm gray, pale gold and light blue at a gentle dawn. January sunrise, the sun a pale golden disk rising over a damp field, long soft shadows, a small house in the distance with a lit window"
+  },
+  {
+   "id": "06_ultimo_hielo",
+   "seed": 86078,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of soft warm gray, pale gold and light blue at a gentle dawn. A stream running clear and fast through a damp meadow, around its last small floating piece of ice melting away in the golden light, patches of green grass on both banks"
+  },
+  {
+   "id": "07_cielo_se_abre",
+   "seed": 86091,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. a young woman in a long mustard wool coat and a cream scarf with long dark loose hair seen from behind at the wooden gate of a small light-wood house in a green-brown field after the rain, looking up as gray clouds break apart and broad golden sunbeams fall through the gap onto the field, wide shot"
+  },
+  {
+   "id": "08_te_vere",
+   "seed": 86104,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. Seen from the gate of the small house, a long wet dirt road shining with puddles to the horizon where a cheerful young man with short tousled hair and no hat, wearing an olive-green casual jacket over a gray sweater and jeans walks toward the house carrying a worn canvas travel bag, tiny in the distance, the sky glowing gold behind him, a lit lantern on the gatepost in the foreground"
+  },
+  {
+   "id": "09_anden",
+   "seed": 86117,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. a cheerful young man with short tousled hair and no hat, wearing an olive-green casual jacket over a gray sweater and jeans stands alone on an empty railway platform at dawn with a worn canvas travel bag over his shoulder and a relaxed smile, a train with a golden headlight far down the long straight track, nobody else in the picture"
+  },
+  {
+   "id": "10_fuegos_lejanos",
+   "seed": 86130,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. Distant golden fireworks bursting above a village on the horizon at night, reflected in the puddles of a wet field in the foreground, the small house with one lit window"
+  },
+  {
+   "id": "11_emprendiendo_vuelo",
+   "seed": 86143,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. a cheerful young man with short tousled hair and no hat, wearing an olive-green casual jacket over a gray sweater and jeans walks away from the camera along a dirt road through green fields at dawn carrying a worn canvas travel bag, a flock of pale birds flying ahead along the road, wide shot"
+  },
+  {
+   "id": "12_mira_atras",
+   "seed": 86156,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. a cheerful young man with short tousled hair and no hat, wearing an olive-green casual jacket over a gray sweater and jeans stops on the dirt road and looks back over his shoulder with a gentle smile toward the small house with its lit window far behind, a worn canvas travel bag in his hand, the road curving back to the house, soft morning light"
+  },
+  {
+   "id": "13_huellas_campo",
+   "seed": 86169,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. Fresh footprints of a single traveler crossing a vast plowed field of dark wet soil in a long gentle curve toward a small house on a rise, puddles reflecting a low golden sun and long soft shadows"
+  },
+  {
+   "id": "14_ventana_camino",
+   "seed": 86182,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. a young woman in a long mustard wool coat and a cream scarf with long dark loose hair seen from inside the dim room standing at the window, outside a cheerful young man with short tousled hair and no hat, wearing an olive-green casual jacket over a gray sweater and jeans walks across a wet green-brown field toward the house, seen through the glass"
+  },
+  {
+   "id": "15_se_miran_prado",
+   "seed": 86195,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. a young woman in a long mustard wool coat and a cream scarf with long dark loose hair and a cheerful young man with short tousled hair and no hat, wearing an olive-green casual jacket over a gray sweater and jeans stand a few steps apart in a green meadow in soft morning light facing each other in profile, both smiling, wide shot"
+  },
+  {
+   "id": "16_manos_porton",
+   "seed": 86208,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. Close shot of two hands clasped over the wooden gate of the small house, one in a mustard coat sleeve and one in an olive-green jacket sleeve, soft warm light, only hands and sleeves visible"
+  },
+  {
+   "id": "17_gotas_porche",
+   "seed": 86221,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. The wooden porch of the small house with a window glowing amber, water dripping from the roof edge and catching the warm light, wet boards"
+  },
+  {
+   "id": "18_cerca_luz",
+   "seed": 86234,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. A row of wet wooden fence posts at blue dusk leading to the gate of the small house whose window glows amber, puddles on the path"
+  },
+  {
+   "id": "19_gotas_pasto",
+   "seed": 86247,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. Water droplets sparkling in the low golden sun on blades of grass and spiderwebs in a wet meadow, shallow depth of field"
+  },
+  {
+   "id": "20_banca_porche",
+   "seed": 86260,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. a cheerful young man with short tousled hair and no hat, wearing an olive-green casual jacket over a gray sweater and jeans sits relaxed on the wooden bench on the porch of the small house, smiling toward the horizon, the amber window glowing behind him, a single green sprout near his foot"
+  },
+  {
+   "id": "21_porton_abierto",
+   "seed": 86273,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. The wooden gate wide open onto a muddy road, a ribbon of green grass showing along its edges, soft morning light"
+  },
+  {
+   "id": "22_gotas_brotes",
+   "seed": 86286,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. Water dripping from the porch roof edge in golden drops that land on the ground where a tiny green sprout is growing"
+  },
+  {
+   "id": "23_corazon_vaho",
+   "seed": 86299,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. The front window of the small house seen from outside, its warm glass fogged with a small heart drawn by a fingertip, amber light"
+  },
+  {
+   "id": "24_botas_firmes",
+   "seed": 86312,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of light sky blue, warm gold sunlight and fresh greens. A pair of worn leather boots planted firmly on wet earth before the closed front door of the small house, a worn canvas travel bag set down beside them, warm lamplight under the door"
+  },
+  {
+   "id": "25_rio_crecido",
+   "seed": 86325,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of tender greens, soft ocher and morning light. A swollen river flowing fast and clear through bare trees, reflecting golden light, spring thaw"
+  },
+  {
+   "id": "26_brote_rama",
+   "seed": 86338,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of tender greens, soft ocher and morning light. Extreme close view of a bare tree branch beaded with water drops and a first green bud opening at its tip, the wet field softly blurred behind"
+  },
+  {
+   "id": "27_camino_reflejo",
+   "seed": 86351,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of tender greens, soft ocher and morning light. A wet road reflecting a pale green morning sky like a mirror, wide empty landscape"
+  },
+  {
+   "id": "28_verde_entre_tierra",
+   "seed": 86364,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of tender greens, soft ocher and morning light. Morning light over a wet brown field that has begun to show patches of tender green grass, the small house with smoke rising from its chimney"
+  },
+  {
+   "id": "29_sombras_cerca",
+   "seed": 86377,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of tender greens, soft ocher and morning light. The long shadows of the fence posts stretching across the wet earth at sunrise toward the gate of the small house"
+  },
+  {
+   "id": "30_abre_porton",
+   "seed": 86390,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of tender greens, soft ocher and morning light. a cheerful young man with short tousled hair and no hat, wearing an olive-green casual jacket over a gray sweater and jeans opens the wooden gate of the small house with one hand, a worn canvas travel bag over his shoulder, golden morning light, seen from behind"
+  },
+  {
+   "id": "31_puerta_luz",
+   "seed": 86403,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of tender greens, soft ocher and morning light. The front door of the small house opening, a young woman in a long mustard wool coat and a cream scarf with long dark loose hair silhouetted in the warm light from inside, looking out with a smile, in profile"
+  },
+  {
+   "id": "32_guantes_baranda",
+   "seed": 86416,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of tender greens, soft ocher and morning light. A pair of woolen gloves resting on the porch rail in soft ocher morning light, water dripping from the roof"
+  },
+  {
+   "id": "33_brote_muro",
+   "seed": 86429,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of tender greens, soft ocher and morning light. A small bright green shoot pushing out of the wet soil beside the light-wood wall of the small house, close view, soft morning light"
+  },
+  {
+   "id": "34_pasto_nuevo",
+   "seed": 86442,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of tender greens, soft ocher and morning light. A wide field where fresh green grass is spreading over the dark wet earth in the morning light, the small house in the distance"
+  },
+  {
+   "id": "35_camino_verde",
+   "seed": 86455,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of tender greens, soft ocher and morning light. a cheerful young man with short tousled hair and no hat, wearing an olive-green casual jacket over a gray sweater and jeans walks along the road toward the small house, the road now bordered by tender green grass, morning sun, birds above, wide shot, relaxed and happy"
+  },
+  {
+   "id": "36_lampara_noche",
+   "seed": 86468,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of warm amber lamplight against night blue with a strip of dawn. Interior of the small house at night, a warm lamp on a wooden table beside a window, through the window a strip of dawn on the horizon"
+  },
+  {
+   "id": "37_duerme_sofa",
+   "seed": 86481,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of warm amber lamplight against night blue with a strip of dawn. a young woman in a long mustard wool coat and a cream scarf with long dark loose hair asleep wrapped in her mustard coat on a wooden sofa in lamplight, the first dawn light touching her face through the window"
+  },
+  {
+   "id": "38_vela_sueno",
+   "seed": 86494,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of warm amber lamplight against night blue with a strip of dawn. a cheerful young man with short tousled hair and no hat, wearing an olive-green casual jacket over a gray sweater and jeans sits in a wooden chair beside the sofa where a young woman in a long mustard wool coat and a cream scarf with long dark loose hair sleeps under a blanket, he keeps watch holding a small lamp, calm and tender"
+  },
+  {
+   "id": "39_abrigos_juntos",
+   "seed": 86507,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of warm amber lamplight against night blue with a strip of dawn. An olive-green jacket hanging on a wooden peg beside a mustard coat and a cream scarf, together in warm lamplight"
+  },
+  {
+   "id": "40_amanecer_inunda",
+   "seed": 86520,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of warm gold and spring green. Golden sunrise flooding a field, the small house with every window lit, the wet earth turning green"
+  },
+  {
+   "id": "41_linea_flores",
+   "seed": 86533,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of warm gold and spring green. A line of golden light running across a meadow where patches of bare earth burst into small wildflowers"
+  },
+  {
+   "id": "42_cerca_enredadera",
+   "seed": 86546,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of warm gold and spring green. The wooden fence now draped with green vines and tiny white flowers, morning dew"
+  },
+  {
+   "id": "43_banca_amanecer",
+   "seed": 86559,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of warm gold and spring green. a young woman in a long mustard wool coat and a cream scarf with long dark loose hair and a cheerful young man with short tousled hair and no hat, wearing an olive-green casual jacket over a gray sweater and jeans sit side by side on the porch bench seen from behind, watching a golden sunrise over the meadow"
+  },
+  {
+   "id": "44_aves_amanecer",
+   "seed": 86572,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of warm gold and spring green. A flock of pale birds crossing a golden sunrise over the green meadow"
+  },
+  {
+   "id": "45_niebla_dorada",
+   "seed": 86585,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of warm gold and spring green. Soft golden fog over the green meadow with long rays of sunlight, the small house in the distance"
+  },
+  {
+   "id": "46_arbol_flor",
+   "seed": 86598,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of warm gold and spring green. A single tree in full pink and white blossom beside the small house, petals drifting"
+  },
+  {
+   "id": "47_umbral_juntos",
+   "seed": 86611,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, only the people explicitly mentioned appear and nobody else, long modest clothing, no text, no letters, no numbers. Palette of warm gold and spring green. a young woman in a long mustard wool coat and a cream scarf with long dark loose hair and a cheerful young man with short tousled hair and no hat, wearing an olive-green casual jacket over a gray sweater and jeans stand side by side in the open doorway of the small house seen from behind, warm light inside, the green meadow before them"
+  },
+  {
+   "id": "48_casa_pradera",
+   "seed": 86624,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of warm gold and spring green. The small light-wood house among a blooming meadow at golden hour, a thread of smoke from the chimney"
+  },
+  {
+   "id": "49_diagonal_primavera",
+   "seed": 86637,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of warm gold and spring green. A wide aerial view of the field turning from brown to green along one long diagonal line, a road winding to the small house"
+  },
+  {
+   "id": "50_brote_tablas",
+   "seed": 86650,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of warm gold and spring green. A small bright green sprout growing out of a crack between the wooden boards of the porch, soft golden morning light, a blurred green meadow and the lit window behind"
+  },
+  {
+   "id": "51_ventana_estrella",
+   "seed": 86663,
+   "prompt": "Cinematic natural photograph, realistic and quiet with a subtle poetic touch, serene and hopeful mood, soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, wide composition, no text, no letters, no numbers. Palette of warm amber lamplight against night blue with a strip of dawn. The small light-wood house at twilight with its big front window glowing amber, a single sprout beside the door, one bright star above the roof"
+  }
+ ]
+}

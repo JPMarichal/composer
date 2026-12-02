@@ -1,0 +1,22 @@
+{
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "scenes": [
+  {
+   "id": "02_ella_ventana_te",
+   "seed": 87026,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry stands at the window of her modest home holding a clay cup of tea, face visible in profile, a quiet longing thoughtful expression, soft morning light on her face"
+  },
+  {
+   "id": "32_ella_espejo_falda",
+   "seed": 87416,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of warm gold and soft sky blue. A single person only: a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry, seen from the side in a modest bedroom, smoothing the front of her modest, pretty, simple dusty-rose skirt with both hands and glancing down at it, a doubtful and hopeful expression, a small round mirror hanging on the wall far behind her, warm light"
+  },
+  {
+   "id": "47_umbral_se_miran",
+   "seed": 87611,
+   "prompt": "Cinematic natural photograph, realistic and intimate with a subtle poetic touch, warm soft natural light, rich harmonious color, shallow depth of field, perfectly clean and sharp image with no noise and no grain, natural unposed faces with clearly readable emotion, only the people explicitly mentioned appear and nobody else, modest everyday clothes, no coffee, no text, no letters, no numbers. Palette of fresh morning greens and warm gold. The door is open: a young woman in her twenties with long dark hair, wearing a modest, pretty, simple calf-length dusty-rose cotton skirt and a plain cream blouse, no hat, no jewelry and a young man in his late twenties with short dark hair and no hat, wearing a worn blue cotton work shirt with rolled sleeves, faded jeans and scuffed boots, no jewelry stand face to face in the doorway, looking at each other, disbelief and joy on their faces, happy tears, golden morning light"
+  }
+ ]
+}

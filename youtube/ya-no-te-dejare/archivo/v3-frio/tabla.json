@@ -1,0 +1,373 @@
+[
+ {
+  "id": "00_portada",
+  "t": 0.0,
+  "letra": "(portada)",
+  "kind": "C",
+  "ref": null
+ },
+ {
+  "id": "01_campo_vacio",
+  "t": 3.5,
+  "letra": "(intro)",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "02_rio_corriendo",
+  "t": 9.0,
+  "letra": "(intro)",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "03_ventana_vaho",
+  "t": 14.5,
+  "letra": "(intro)",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "04_gota_vidrio",
+  "t": 20.0,
+  "letra": "(intro)",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "05_sol_pequeno",
+  "t": 26.2,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "06_ultimo_hielo",
+  "t": 30.44,
+  "letra": "Cuando no haya hielo",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "07_cielo_se_abre",
+  "t": 34.14,
+  "letra": "Cuando se abra el cielo",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "08_te_vere",
+  "t": 37.36,
+  "letra": "¡Te veré!",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "09_anden",
+  "t": 40.2,
+  "letra": "En enero",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "10_fuegos_lejanos",
+  "t": 44.1,
+  "letra": "Para el año nuevo",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "11_emprendiendo_vuelo",
+  "t": 48.2,
+  "letra": "Emprendiendo el vuelo",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "12_mira_atras",
+  "t": 50.6,
+  "letra": "Yo regresaré",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "13_huellas_campo",
+  "t": 55.14,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "14_ventana_camino",
+  "t": 57.88,
+  "letra": "Me verás de nuevo",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "15_se_miran_prado",
+  "t": 61.58,
+  "letra": "Me uniré a tu aliento",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "16_manos_porton",
+  "t": 64.52,
+  "letra": "Ya no te dejaré",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "17_gotas_porche",
+  "t": 67.5,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "18_cerca_luz",
+  "t": 71.4,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "19_gotas_pasto",
+  "t": 75.16,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "20_banca_porche",
+  "t": 78.32,
+  "letra": "Aquí estaré",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "21_porton_abierto",
+  "t": 82.56,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "22_gotas_brotes",
+  "t": 85.9,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "23_corazon_vaho",
+  "t": 89.86,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "24_botas_firmes",
+  "t": 92.14,
+  "letra": "Y no me iré",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "25_rio_crecido",
+  "t": 95.0,
+  "letra": "(interludio)",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "26_brote_rama",
+  "t": 99.8,
+  "letra": "(interludio)",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "27_camino_reflejo",
+  "t": 104.6,
+  "letra": "(interludio)",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "28_verde_entre_tierra",
+  "t": 109.5,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "29_sombras_cerca",
+  "t": 112.72,
+  "letra": "Cuando sea el momento",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "30_abre_porton",
+  "t": 116.54,
+  "letra": "De cumplir mi anhelo",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "31_puerta_luz",
+  "t": 119.38,
+  "letra": "¡Te veré!",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "32_guantes_baranda",
+  "t": 122.94,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "33_brote_muro",
+  "t": 126.5,
+  "letra": "Como un renuevo",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "34_pasto_nuevo",
+  "t": 130.32,
+  "letra": "Que surge del suelo",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "35_camino_verde",
+  "t": 133.0,
+  "letra": "Yo regresaré",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "36_lampara_noche",
+  "t": 136.2,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "37_duerme_sofa",
+  "t": 140.08,
+  "letra": "Me verás de nuevo",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "38_vela_sueno",
+  "t": 144.16,
+  "letra": "Velaré tu sueño",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "39_abrigos_juntos",
+  "t": 146.76,
+  "letra": "Ya no te dejaré",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "40_amanecer_inunda",
+  "t": 149.8,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "41_linea_flores",
+  "t": 153.74,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "42_cerca_enredadera",
+  "t": 157.86,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "43_banca_amanecer",
+  "t": 160.0,
+  "letra": "Contigo estaré",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "44_aves_amanecer",
+  "t": 164.4,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "45_niebla_dorada",
+  "t": 167.94,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "46_arbol_flor",
+  "t": 171.56,
+  "letra": "En enero",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "47_umbral_juntos",
+  "t": 173.9,
+  "letra": "Yo ya no me iré",
+  "kind": "P",
+  "ref": null
+ },
+ {
+  "id": "48_casa_pradera",
+  "t": 177.0,
+  "letra": "(final)",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "49_diagonal_primavera",
+  "t": 184.0,
+  "letra": "(final)",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "50_brote_tablas",
+  "t": 191.0,
+  "letra": "(final)",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "51_ventana_estrella",
+  "t": 198.0,
+  "letra": "(final)",
+  "kind": "N",
+  "ref": null
+ },
+ {
+  "id": "52_cierre",
+  "t": 205.0,
+  "letra": "(tarjeta final)",
+  "kind": "C",
+  "ref": null
+ }
+]
