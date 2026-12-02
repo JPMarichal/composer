@@ -1,13 +1,12 @@
 # «Ya no te dejaré» — ficha de publicación
 
-**Estado (2026-12-02): subido como Privado, sin programar:** https://youtu.be/3vlFdVAls-c. Puestos en Studio: título,
-descripción aprobada por el autor, miniatura, playlist «Canciones en español originales de JPMarichal…» (nombre
-cambiado antes por `textos_canal.py`, commit ff2b26ef), etiquetas (372/500), Música, Español (Latinoamérica), no
-dirigido a niños, contenido con IA: sí, sin promoción pagada, subtítulos es-419, en y pt-BR (título, descripción y
-miniatura en inglés y portugués) y pantalla final de 3:25 a 3:39 (Suscribirse dentro del aro y Video «la mejor opción
-para el usuario» en el marco). Falta: programar el Estreno (sáb 12 dic 2026, 7:00 CDMX) con sí explícito del autor;
-la pantalla final no se ve en videos privados, revisarla al publicar. Remixes de audio y video: permitidos (valor
-por defecto de Studio).
+**Estado (2026-12-02): PROGRAMADO como Estreno el sábado 12 de diciembre de 2026, 7:00 (Ciudad de México, GMT-6)**, con
+sí explícito del autor («Sí, programa el Estreno para el 12 de diciembre a las 7:00»). Enlace: https://youtu.be/3vlFdVAls-c.
+Puestos en Studio: título, descripción aprobada, miniatura, playlist «Canciones en español originales de JPMarichal…»,
+etiquetas (372/500), Música, Español (Latinoamérica), no dirigido a niños, contenido con IA: sí, sin promoción pagada,
+subtítulos es-419, en y pt-BR (título, descripción y miniatura en inglés y portugués) y pantalla final de 3:25 a 3:39
+(Suscribirse dentro del aro y Video «la mejor opción para el usuario» en el marco). Remixes permitidos (valor por
+defecto). Pendiente: el día del Estreno, chat, comentario fijado y WhatsApp; revisar la pantalla final cuando sea pública.
 
 ## Sentido (contado por el autor, 2026-12-02)
 
