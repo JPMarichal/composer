@@ -105,6 +105,7 @@ Los dos últimos tomaron del orden de 5 a 6 horas cada uno, del encargo o la pro
 - La consistencia de personajes se decide en la imagen fija; en las reseñas de VideoExpress el rostro a veces cambia al moverse y hacen falta varias generaciones.
 - ffmpeg: xfade offset = duración acumulada − duración de la disolvencia; las cadenas largas gastan memoria; la deriva de audio aparece al encadenar acrossfade (con pista maestra única no ocurre).
 - Escalar a 4K solo si el canal lo adopta: Video2X (gratis, GPU) o Topaz (de pago). Pendiente: tasas de bits oficiales de YouTube.
+- Por probar (creadores en X, 2026-12-02; anecdótico): hoja de personaje con frente, perfil y espalda como referencia; en las referencias, cuerpo completo y rostro claro; nombrar el lado de los rasgos asimétricos; reutilizar el texto exacto del personaje (cambiar «woman» por «girl» ya desvía el rostro). Reddit y Stack Overflow no son consultables con la búsqueda web (bloqueados); X y threads.com sí.
 
 ## Incorporado al procedimiento (2026-11-29)
 Estas lecciones son ahora puntos de `../checklists.json`, que se muestran con las órdenes `just video-*`.
