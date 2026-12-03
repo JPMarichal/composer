@@ -114,3 +114,49 @@ Estas lecciones son ahora puntos de `../checklists.json`, que se muestran con la
 - Revisar con el autor los términos sobre automatización antes de seguir manejando los formularios por código.
 - La herramienta de video pide verificación en dos pasos; se pospuso.
 - Publicación de «Nada se pierde hoy» y «El último eslabón»: origen, créditos y fecha de Estreno.
+
+## «Mármol que respira» (2026-12-02): la cabeza fija
+- Con «Consistent Characters» de Artistly, la referencia fija también la cabeza (ángulo, mirada, sonrisa): el cuerpo gira y la cara no. Pasa igual con similitud «Low». Lo observó el autor; ya había ocurrido en «Ya no te dejaré».
+- Sin referencia la pose se obedece, pero sale otra persona.
+- Método aprobado por el autor: pose distinta = imagen sin referencia (describiendo el peinado del modelo) y después editor → Face Swapper → Single Face con la imagen del modelo (JPG, máx. 2 MB). El resultado aparece primero en el panel «Projects» del editor. Pose parecida al modelo: personaje consistente. Planos lejanos o de espaldas: descripción sola.
+- Face Swapper no cambia el peinado. Probado en una sola toma (mirada baja).
+- En «Consistent Characters», el texto debe teclearse (asignarlo por código no se registra) y hay que esperar a que termine «Generating design…» antes de salir de la página.
+
+### Edición con Gemini desde OpenClaw (probada el 2026-12-02)
+`openclaw infer image edit --model google/gemini-3.1-flash-image --file <modelo> --aspect-ratio 16:9 --prompt "..." --output <salida>`
+Entrada y salida en `C:\Users\R3-J7\Shared`. Prompt: bloque fijo de identidad y vestuario + solo el ángulo.
+Tres escorzos (sobre el hombro, contrapicado, picado): la cabeza sí gira y el rostro se reconoce, en un paso,
+unos 20 s por imagen (1376×768). Usa la clave de pago guardada en OpenClaw; costo sin medir.
+Con `google/gemini-3.1-flash-lite-image` (mismas instrucciones, 2026-12-03): también gira la cabeza y se reconoce el rostro; 14-17 s, 1376×768, a la mitad de tarifa publicada. Usarlo por defecto y el otro para tomas que fallen (sin probar manos ni series).
+Hoja de personaje (2026-12-03): 8 vistas en rejilla 4×2 con `gemini-3.1-flash-image --resolution 2K`, 27 s, 2752×1536, ocho ángulos distintos en un intento; los lados izquierda/derecha salieron invertidos respecto al prompt. Archivo: youtube/marmol-que-respira/pruebas/gemini/hoja_8_vistas.jpg. Sin probar aún como referencia.
+Hoja como referencia (toma 12, modelo ligero, 2026-12-03): salió una sola escena sin copiar la cuadrícula; indicar en el prompt 'Do NOT reproduce the grid or panels'.
+Artistly con la vista de perfil recortada como referencia (Female, 16:9, High; toma 12, 2026-12-03): respetó el perfil estricto y se parece; el chongo salió liso, el pelo más castaño y agregó un arete. Recorte: pruebas/gemini/vista_perfil.jpg. La hoja completa no se probó en Artistly.
+Artistly con la hoja COMPLETA y prompt que indica la vista (2026-12-03, un intento): no copió la cuadrícula, pero ignoró la vista pedida (perfil) y salió mirando arriba; tampoco puso estatuas. Con Artistly usar el recorte del ángulo.
+Serie 13-19 en Artistly con recortes (2026-12-03): 8 envíos sin cargo, ~1.5 min cada uno, dos pestañas alternadas. Falló la 14 (duplicó a la mujer; se corrigió con 'Only ONE living woman' y describiendo el busto de piedra con pedestal). A veces agrega arete o trenza suelta pese a pedir que no.
+Trenza suelta: la provocaba pedir 'braided bun' (toma 17). Usar 'all her black hair gathered in one neat smooth low bun at the nape' y no escribir 'braided'.
+
+### Método de las 16 vistas (aprendizaje de «Mármol que respira», 2026-12-03)
+1. Elegir el modelo (un retrato). 2. Dos hojas de 8 vistas en Gemini (4×2, 2K): ángulos básicos y escorzos.
+3. Recortar localmente con ffmpeg (sin costo). 4. El guion asigna una vista a cada toma. 5. En Artistly se sube solo
+ese recorte. Por qué: con un solo retrato la cabeza no cambia; con la hoja completa Artistly ignora el ángulo; Face
+Swapper agrega pasos; generar cada toma en Google cuesta por imagen. En la segunda hoja los contrapicados salieron
+moderados. `pruebas/` es enlace a P:: usar rutas completas desde la carpeta del video.
+
+### OpenRouter directo con `youtube/imagen_openrouter.py` (2026-12-03, mismos tres escorzos)
+| Modelo | USD/imagen (reportado) | Tiempo | Salida |
+|---|---|---|---|
+| `black-forest-labs/flux-3-image-klein` | 0.009 | 7–9 s | 1360×768 |
+| `bytedance-seed/seedream-5-0-flash` | 0.018 | 15–24 s | 2560×1440 |
+Ambos conservan bien el rostro y giran sobre el hombro; el contrapicado sale suave y **no obedecen el picado** (Google
+sí). Sin probar: usar el recorte de la vista (09, 11) como referencia, manos, cuerpo entero, grupos, series.
+Google por lotes (página oficial, leída por resumen): `gemini-3.1-flash-lite-image` 0.0168 USD vs 0.0336; hasta 24 h;
+no confirmado que acepte imagen de referencia. Para los otros dos modelos de imagen no aparece tarifa por lotes.
+- Juicio del autor (2026-12-03): ganó FLUX Klein (composición, precio, velocidad); en Seedream ella parece un busto o salir del piso. Saldo OpenRouter 13.04 → 12.96 USD, cuadra con lo reportado.
+Cinco pruebas duras en FLUX Klein con el recorte de la vista (2026-12-03; 6–7 s, 0.009 USD c/u): **con la vista como
+referencia sí obedece** desde arriba y desde abajo (pedir «Keep the same camera angle as the input»); manos con pincel
+bien; cuerpo entero y lunada con cuatro amigos distintos, bien en vista general. Cuidar letreros en calles.
+Lote completo con `guion/tomas_flux.py` (2026-12-03): 69 imágenes en ~2 min (4 en paralelo), 0.621 USD; 6
+repeticiones, 0.054. Fallas y arreglo: en grupos todos tomaban su rostro (decir «ONLY the woman in the center» y
+describir a cada amigo); «amplia línea curva» pintó un plato (pedir un solo trazo en S sobre lienzo en blanco);
+cenital requiere «top-down aerial view»; un cuadro de ella requiere pedir la pared completa con el marco.
+Hoja de 8 vistas en FLUX Klein 2K (2026-12-03; 14 s, 0.014 USD, 2736×1536): rejilla y ángulos limpios, pero el rostro se desvía (se ve mayor, piel más tostada) y la vista «sobre el hombro» no muestra la cara. Para hojas del modelo, mantener Google.
