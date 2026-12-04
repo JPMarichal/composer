@@ -23,7 +23,7 @@
 ### Producción musical
 
 - **BPM:**
-- **Compás:** 6/8
+- **Compás:** 4/4
 - **Tonalidad:**
 - **Progresión:**
 - **Estructura:** Verse — Verse — Hook — Chorus — Verse — Verse — Hook — Chorus — Bridge — Verse — Outro
@@ -42,7 +42,7 @@
 
 ## Descripción
 
-Chamber pop en 6/8 con marimba, arpa, celesta y trompa francesa. Para escuchar cuando estés dispuesto a rendirte ante algo bello sin entenderlo. Celebra la paradoja del deseo: la piel más tersa, la forma perfecta, los hombros tallados por Fidias —y sin embargo, respiran. «Mármol que respira» es la contradicción que la sostiene: lo perfecto también está vivo. Si alguna vez has visto a alguien tan hermoso que te pareció imposible, esta es la canción que no supiste decir. Hay bellezas que no se explican: se celebran.
+Chamber pop en 4/4 con marimba, arpa, celesta y trompa francesa. Para escuchar cuando estés dispuesto a rendirte ante algo bello sin entenderlo. Celebra la paradoja del deseo: la piel más tersa, la forma perfecta, los hombros tallados por Fidias —y sin embargo, respiran. «Mármol que respira» es la contradicción que la sostiene: lo perfecto también está vivo. Si alguna vez has visto a alguien tan hermoso que te pareció imposible, esta es la canción que no supiste decir. Hay bellezas que no se explican: se celebran.
 
 ## Style Prompt
 

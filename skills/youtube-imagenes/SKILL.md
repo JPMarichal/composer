@@ -8,9 +8,9 @@ description: Producir las imágenes (no video) para el video musical de una canc
 **Diferencia clave con el Canvas de Spotify:** aquí **no se genera ni se renderiza video**. El producto de este skill son **imágenes 16:9 aprobadas** (más portada y miniatura). El movimiento (zoom/pan, transiciones) y el montaje con el audio los hace después **Camtasia** (o ffmpeg), no código propio. Un video de 4 min con el renderizador del Canvas tardaría ≈ 75 min; con imágenes + Camtasia son ≈ 20 min de generación y el resto es montaje.
 
 Documentos hermanos (leer antes de trabajar):
-- `youtube/ESTRATEGIA.md`: investigación y decisiones.
-- `youtube/CAMTASIA.md`: receta de montaje.
-- `youtube/METADATOS-v2.md`: títulos, descripciones y créditos.
+- `youtube/archivo/ESTRATEGIA.md`: investigación y decisiones.
+- `youtube/archivo/CAMTASIA.md`: receta de montaje.
+- `youtube/archivo/METADATOS-v2.md`: títulos, descripciones y créditos.
 - `youtube/cover.py`: portada y miniatura.
 - `youtube/trae-contigo-la-lluvia/`: piloto con 17 imágenes, `scenes.json`, `hoja.jpg` y `metrics.csv`.
 - `skills/spotify-canvas/SKILL.md` y `canvas/ESTADO.md`: método y lecciones de generación de imágenes.
@@ -59,7 +59,7 @@ Documentos hermanos (leer antes de trabajar):
 ### 4. Portada y miniatura
 `python youtube/cover.py <imagen.png> "<Título>" <carpeta_salida> [--author "Canción por Juan Pablo Marichal"]` genera `portada_1920x1080.png` y `miniatura_1280x720.png`. **La miniatura es idéntica al primer cuadro del video** (la portada reducida, con título y «por Juan Pablo Marichal»); nunca sin autoría. El estilo es el de los primeros videos (`youtube/miniaturas/ESTILO.md`): título grande en mayúsculas y «Canción por Juan Pablo Marichal» debajo. Zonas seguras: 12 % superior y 22 % inferior libres, márgenes laterales ≥ 8 %, título centrado al 58 %. Elegir una escena **oscura o con el sujeto fuera del centro**: el título se dibuja centrado y tapa lo que haya ahí, y el nombre del autor no se lee sobre fondos claros (en "Yo siento amor infinito por ti" el amanecer fallaba y la escena nocturna funcionó). Revisar siempre portada y miniatura a la vista. Miniatura con ≤ 3–5 palabras. El usuario aprueba antes de publicar.
 
-### 5. Montaje (fuera de este skill; **DaVinci Resolve**, ver `skills/youtube-montaje-resolver/SKILL.md`; `youtube/CAMTASIA.md` queda solo como respaldo)
+### 5. Montaje (fuera de este skill; **DaVinci Resolve**, ver `skills/youtube-montaje-resolver/SKILL.md`; `youtube/archivo/CAMTASIA.md` queda solo como respaldo)
 - Proyecto 1920×1080 a 24 fps; importar el **WAV maestro**. Cada imagen a 1920×1080 con zoom máximo ≈ 110 %, alternando zoom-in, zoom-out y panorámica izquierda/derecha (no repetir el mismo movimiento en planos consecutivos).
 - 10–18 s por imagen, con los cambios en el inicio de cada sección y al pulso. **Primeros 15 s con movimiento visible** desde el cuadro 0 (nada de negro ni título largo).
 - Transiciones: disolvencia larga (≈ 1–1,5 s) por defecto y 2–3 variantes elegidas por el paso narrativo (cortina suave, empuje, zoom cruzado), como en `skills/spotify-canvas/SKILL.md` apartado 2b. Sin destellos ni cortes bruscos. Pantalla final de 15–20 s con un plano calmado y sin texto.
@@ -67,7 +67,7 @@ Documentos hermanos (leer antes de trabajar):
 - Exportar MP4 H.264 High, 4:2:0, `+faststart`, BT.709, ≥ 8 Mbps a 1080p (24–30 fps); audio AAC-LC 48 kHz a 384 kbps. Verificar con `ffprobe`. Los nombres de transiciones y ajustes de exportación de Camtasia hay que **confirmarlos en el propio programa**: la investigación no los verificó.
 
 ### 6. Metadatos y publicación
-Título "Canción – Artista"; descripción con párrafo inicial, letra completa, créditos (sin nombres de herramientas) y aviso de IA; plantillas en `youtube/METADATOS-v2.md`. La etiqueta de "contenido alterado o sintético" normalmente no se exige para ilustración y música original, pero verificar el texto oficial al subir. Medir en YouTube Studio la retención a los 30 s y la duración media de visualización: es la única forma de saber qué formato funciona.
+Título "Canción – Artista"; descripción con párrafo inicial, letra completa, créditos (sin nombres de herramientas) y aviso de IA; plantillas en `youtube/archivo/METADATOS-v2.md`. La etiqueta de "contenido alterado o sintético" normalmente no se exige para ilustración y música original, pero verificar el texto oficial al subir. Medir en YouTube Studio la retención a los 30 s y la duración media de visualización: es la única forma de saber qué formato funciona.
 
 ### 4b. Estándar de toda producción: portada al inicio y tarjeta final
 Cada video lleva **la portada como primer cuadro** (≈ 3,5 s, con título y «por Juan Pablo Marichal», con `youtube/cover.py`) y **una tarjeta final** (último plano, hasta tras acabar el audio) con el título, «por Juan Pablo Marichal» un aro dorado «Suscríbete al canal» y un marco «Sigue escuchando» con `youtube/endcard.py` (rediseño aprobado el 2026-11-30: sin botones dibujados; los huecos tienen posición fija porque ahí van los elementos de YouTube). Se eligen con el usuario entre varias opciones (guardarlas en `portada_opciones/`); en la portada, si el sujeto ocupa un lado, mover el texto con `--cx`/`--wmax`. Cómo se integran al montaje: `skills/youtube-montaje-resolver/SKILL.md`.

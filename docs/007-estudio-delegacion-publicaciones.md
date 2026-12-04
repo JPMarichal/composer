@@ -104,7 +104,7 @@ acceso que se queda abierto al terminar. Mitigar con rol mínimo, un solo respon
 
 1. El plan prohíbe estrenos **del 19 de diciembre** al 6 de enero, pero fija «Diciembre es una imagen» el 19 de diciembre.
 2. «Por decidir» todavía pregunta la fecha de «Ya no te dejaré», que ya está programado para el 12.
-3. `youtube/ESTRATEGIA.md` y la skill difieren en el criterio de «contenido alterado o sintético» (depende de si la
+3. `youtube/archivo/ESTRATEGIA.md` y la skill difieren en el criterio de «contenido alterado o sintético» (depende de si la
    imagen es realista; conviene dejar una sola regla).
 4. Quién cubre el chat y los comentarios si el autor no puede un sábado.
 5. Qué hacer ante un error publicado: quién puede corregir u ocultar sin esperar al autor (sugerencia: nadie borra;
