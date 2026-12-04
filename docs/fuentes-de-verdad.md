@@ -42,3 +42,43 @@ Hallazgo: `scripts/sync_canciones.py` lee `C:\Users\jpmar\OneDrive\Documents\Obs
 Decisiones pendientes del autor: si Notion sigue (si sigue, solo como copia de salida); si `composer` sigue público (lo ya publicado queda en su historial); commits del vault a mano, con un comando o con Obsidian Git.
 
 Riesgo: Obsidian Sync y git sobre la misma carpeta; usar git desde un solo equipo.
+
+## Acceso rápido
+`letras/` en la raíz del repo es una unión a `D:\myapps\ObsidianVault\Canciones` (excluida de git). Editar ahí es editar el vault.
+
+## Clave de canción y productos (acordado 2026-12-04)
+- Cada canción tiene un `id` propio en su nota (p. ej. `ya-no-te-dejare`), fijo aunque cambie el título e independiente del ISRC, que identifica grabaciones.
+- Programación en este repo; productos y archivos pesados en `P:`; letra y metadatos en el vault.
+- Pendiente de aplicar: campo `id`, carpetas de audio por `id`, `audio_maestro` e índice generado.
+
+## Plan de consolidación de directorios (2026-12-04; propuesto, sin ejecutar)
+
+Ya consolidado: video y canvas (en `P:\Canciones\video\`, con enlaces en el repo). `canciones/thumbs` no está en git.
+
+Reglas: primero ensayo; copiar y verificar huellas antes de quitar el origen; nada se borra sin el sí del autor (P: no tiene Papelera); un commit por paso.
+
+| Paso | Qué | Hecho cuando |
+|---|---|---|
+| 1. Claves | Revisar `id` y alias; escribir `id` en cada nota del vault | 190 notas con `id` único |
+| 2. Miniaturas | Unir `canciones/thumbs` (2,289) en `P:\Canciones\thumbs\` (154; 122 coinciden); mismo nombre con distinto contenido se conserva aparte; dejar enlace en el repo | huellas verificadas; `just suno-thumbs` escribe en P: |
+| 3. Pitches | Los 13 son idénticos: queda `P:\Canciones\pitches\`, el repo enlaza; ajustar `scripts/spotify-pitch-template.ps1` y `justfile` (decidir si salen de git) | el script genera en P: |
+| 4. Audio oficial | `P:\Canciones\audio\<id>\` con **copia** del audio elegido; `audio_maestro` en la nota; `bksuno`, `mp3` y `wav` no se mueven | cada elegido verificado y aprobado |
+| 5. Letras viejas | Retirar `P:\Canciones\letras\`, la carpeta de OneDrive y `sync_canciones.py`, tras comparar `P:\Canciones\letras` con el vault | comparación sin nada único y sí del autor |
+| 6. Índice | Script que recorre vault y carpetas, y reemplaza `youtube/INDICE.md` | avisa de faltantes y carpetas sin canción |
+
+Antes del paso 4: los montajes y proyectos guardan rutas de audio; no mover ningún audio que ya usen.
+
+## Plan: adjuntos del vault a P: (2026-12-04; propuesto, sin ejecutar)
+
+54 carpetas del vault contienen solo adjuntos (682 MB); una sola mezcla notas y adjuntos. Esas 54 pueden pasar a `P:\ObsidianAdjuntos\<misma ruta>` y quedar como uniones, sin tocar ninguna nota.
+
+| Paso | Qué | Hecho cuando |
+|---|---|---|
+| 1. Respaldo | Actualizar la copia completa del vault en `P:\Respaldos` | huellas iguales |
+| 2. Piloto | Una carpeta de pocas imágenes: copiar, verificar, unir | el autor ve las imágenes en Obsidian |
+| 3. Resto | Las demás, con el mismo método (copia verificada, unión, borrar origen) | sin uniones rotas |
+| 4. Git | `.gitignore` con las 54 rutas (git sigue las uniones) y quitarlas del índice | `git ls-files` sin adjuntos |
+| 5. Historial | Recrear el repositorio privado sin adjuntos (son pocos commits); reescritura irreversible, requiere sí aparte | repo de pocos MB |
+| 6. Sueltos | 16 sin referencia y 193 repetidos: lista para aprobar antes de borrar | lista aprobada |
+
+Consecuencias: en otros equipos o en el móvil (Obsidian Sync) las imágenes no se verán o podrían no sincronizarse; sin pCloud montado tampoco; los adjuntos dejan de tener historial en git (queda la papelera y las versiones de pCloud).

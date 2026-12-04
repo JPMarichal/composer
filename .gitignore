@@ -44,3 +44,7 @@ __pycache__/
 # Intermedios de versiones y referencias en webp: viven en P:
 _trabajo_*/
 youtube/**/*.webp
+
+# Enlace a las letras del vault (privadas): nunca versionar
+/letras
+/letras/
