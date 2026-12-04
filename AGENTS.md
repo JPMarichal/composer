@@ -38,7 +38,13 @@ Sistema RAG de composición musical con Ollama local. Node.js v22 + LangChain.js
 
 ## Fuentes de verdad
 
-Ver `docs/fuentes-de-verdad.md`. La letra se escribe en el vault de Obsidian (`D:\myapps\ObsidianVault\Canciones\`); `canciones/` y Notion son copias.
+Ver `docs/fuentes-de-verdad.md`.
+
+- Letra y metadatos: **solo** en el vault, `D:\myapps\ObsidianVault\Canciones\` (acceso desde el repo: `letras/`). Ahí se crean y editan las canciones.
+- `canciones/` es una copia antigua en retiro: no crear ni editar canciones ahí. Las herramientas aún la leen (pendiente de migrar).
+- Programación en este repo; productos y archivos pesados en `P:`.
+- Este repo es **público**: nunca versionar letras nuevas ni `letras/`.
+- Commits: agregar rutas concretas, nunca `git add -A`.
 
 ## Composición de canciones
 
@@ -101,7 +107,6 @@ just query-fast "pregunta"   # RAG rápido con tinyllama (streaming)
 just query-pro "pregunta"    # RAG profundo con gemma4
 just reset                   # Borrar índice (.chroma/)
 just template "T" "G"        # Generar esqueleto de canción
-just publish-song "ruta.md" "msg"  # Notion sync → ingest → commit → push (obligatorio al registrar)
 just notion-sync "ruta.md"   # Sincronizar archivo local → Notion
 just import-from-notion      # Importar canciones desde Notion
 just songcase "a" "c"        # Crear songcase desde template
@@ -124,11 +129,12 @@ just video-idiomas c         # Subtitulos es/en/pt, fichas y etiquetas
 just video-idiomas-estado    # Que videos tienen sus idiomas
 ```
 
-## Flujo de publicación de canción
+## Registro de una canción
 
-1. Crear archivo en `canciones/` siguiendo template.
-2. `just publish-song "canciones/<titulo>.md" "mensaje"` — sincroniza a Notion, indexa, commitea y pushea.
-3. Si hay múltiples canciones, ejecutar `publish-song` por cada una.
+1. Crear la nota en el vault (`D:\myapps\ObsidianVault\Canciones\`) con letra y metadatos.
+2. Commit y push del repositorio privado del vault, cuando el autor lo pida.
+
+`just publish-song` está desactivado. `just template`, `notion-sync` e `import-from-notion` siguen apuntando a `canciones/`: no usarlos hasta migrarlos.
 
 ## Archivos clave
 

@@ -73,9 +73,9 @@ git-push msg:
 sync:
     python scripts/sync_canciones.py
 
-# Sincroniza Obsidian → P:\Canciones\letras (copia nuevos/modificados, nunca borra)
+# DESACTIVADO (2026-12-04): leía una copia vieja del vault. Ver docs/fuentes-de-verdad.md
 sync-apply:
-    python scripts/sync_canciones.py --apply
+    @throw 'Desactivado: sync_canciones.py lee una copia vieja del vault. Ver docs/fuentes-de-verdad.md'
 
 # Simula la homologación del frontmatter en el vault de Obsidian
 fm-check:
@@ -83,10 +83,11 @@ fm-check:
 
 # Homologa el frontmatter (18 campos) en el vault; respalda originales primero
 fm-apply:
-    python scripts/normalize_fm.py --apply
+    @throw 'Desactivado: apunta a la copia vieja del vault en OneDrive. Ver docs/fuentes-de-verdad.md'
 
 # Homologa frontmatter y luego sincroniza a pCloud
-publish: fm-apply sync-apply
+publish:
+    @throw 'Desactivado: apunta a la copia vieja del vault en OneDrive. Ver docs/fuentes-de-verdad.md'
 
 # ─── bunny.net Storage (audio) ─────────────────────────────
 
@@ -116,9 +117,9 @@ import-from-notion:
 notion-sync path:
     {{node}} src/notion-sync.js "{{path}}"
 
-# Sincroniza a Notion, indexa y hace push: just publish-song "canciones/canción.md" "mensaje commit"
+# DESACTIVADO (2026-12-04): leía canciones/ y hacía git add -A en un repo público. Ver docs/fuentes-de-verdad.md
 publish-song path msg:
-    {{node}} src/notion-sync.js "{{path}}"; if ($?) { {{node}} src/index.js ingest }; if ($?) { git add -A }; if ($?) { git commit -m "{{msg}}" }; if ($?) { git push }
+    @throw 'Desactivado: la letra se escribe en el vault de Obsidian. Ver docs/fuentes-de-verdad.md'
 
 # ─── Suno Index ────────────────────────────────────────────
 

@@ -5,6 +5,8 @@ description: Registrar canciones existentes (ya compuestas) en el repositorio. A
 
 # Add Song — Registro de Canciones Existentes
 
+> **Vigente desde 2026-12-04:** la canción se registra en el vault (`D:\myapps\ObsidianVault\Canciones\`), no en `canciones/`. No usar `just publish-song` (desactivado) ni `notion-sync`. Ver `docs/fuentes-de-verdad.md`; esto prevalece sobre los pasos de abajo.
+
 ## Workflow
 
 ### 1. Recibir los datos del usuario
