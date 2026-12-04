@@ -47,7 +47,7 @@ Riesgo: Obsidian Sync y git sobre la misma carpeta; usar git desde un solo equip
 `letras/` en la raíz del repo es una unión a `D:\myapps\ObsidianVault\Canciones` (excluida de git). Editar ahí es editar el vault.
 
 ## Clave de canción y productos (acordado 2026-12-04)
-- Cada canción tiene un `id` propio en su nota (p. ej. `ya-no-te-dejare`), fijo aunque cambie el título e independiente del ISRC, que identifica grabaciones.
+- Cada canción tiene un `id` numérico propio en su nota (`id: "0042"`), sin relación con el título e independiente del ISRC, que identifica grabaciones. Asignados 0001–0190 (2026-12-04). Una canción nueva toma el siguiente; no se reutilizan. Último asignado: **0190**.
 - Programación en este repo; productos y archivos pesados en `P:`; letra y metadatos en el vault.
 - Pendiente de aplicar: campo `id`, carpetas de audio por `id`, `audio_maestro` e índice generado.
 

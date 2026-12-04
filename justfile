@@ -63,9 +63,9 @@ mcp-deactivate-local:
 mcp-status-local:
     {{pwsh}} scripts/project-mcp.ps1 status
 
-# Empuja cambios a git
-git-push msg:
-    git add -A; if ($?) { git status }; if ($?) { git commit -m "{{msg}}" }; if ($?) { git push }
+# Commit y push solo de las rutas indicadas: just git-push "mensaje" archivo1 archivo2
+git-push msg +paths:
+    $p = -split '{{paths}}'; if ($p | Where-Object { $_ -in '.', './', '*' -or $_.StartsWith('-') -or $_.StartsWith(':') }) { throw 'Indica rutas concretas (repo público).' }; git add -- $p; if ($?) { git commit -m "{{msg}}" -- $p }; if ($?) { git push }
 
 # ─── Obsidian ↔ pCloud ─────────────────────────────────────
 

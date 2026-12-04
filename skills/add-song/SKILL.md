@@ -68,7 +68,7 @@ Esto, en orden: sincroniza a Notion (crea/actualiza página + escribe NotionPage
 # Para canciones pendientes, ejecutar por cada una:
 just notion-sync "canciones/<otra-cancion>.md"
 # luego commit y push del NotionPageID:
-git add -A && git commit -m "sync NotionPageID" && git push
+git add canciones/<otra-cancion>.md && git commit -m "sync NotionPageID" && git push
 ```
 
 Al terminar, verificar:
