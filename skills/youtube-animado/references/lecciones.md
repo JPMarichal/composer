@@ -160,3 +160,10 @@ repeticiones, 0.054. Fallas y arreglo: en grupos todos tomaban su rostro (decir 
 describir a cada amigo); «amplia línea curva» pintó un plato (pedir un solo trazo en S sobre lienzo en blanco);
 cenital requiere «top-down aerial view»; un cuadro de ella requiere pedir la pared completa con el marco.
 Hoja de 8 vistas en FLUX Klein 2K (2026-12-03; 14 s, 0.014 USD, 2736×1536): rejilla y ángulos limpios, pero el rostro se desvía (se ve mayor, piel más tostada) y la vista «sobre el hombro» no muestra la cara. Para hojas del modelo, mantener Google.
+«Mármol que respira», clips y montaje (2026-12-03): 35 clips en VideoExpress, uno cada ~4.5 min; en la lista «Oldest»
+de la biblioteca las imágenes quedan accesibles sin carga perezosa. Fallas: pedir «cierra la cortina/levanta el
+pincel» hizo que girara o abriera las manos (2, 3, 4, 9); tocó la estatua pese a pedir que no (19); la naranja se
+deforma (31). Arreglo: usar solo el arranque (`util`) o cuadro fijo. Trazos áureos con `guion/trazos.py` sobre el
+render sin letra (menos de 4 px no se ve).
+Tomas del guion v3 (2026-12-03, FLUX con 2 referencias: rostro + vestido): imagen maestra y derivar de ella boceto, óleo y escenas. Fallas: «junto a su pintura» da espejo o fantasma (pedir el óleo como segunda referencia, ella de pie y «It is a painting, not a mirror»); «solo manos» con referencia de rostro mete la cara (usar otra referencia); el pelo sale castaño si la referencia de vestido lo es.
+Transición de fondo: generar el plano cercano y de esa imagen pedir «change ONLY the background»; el brazo coincide para fundir (2026-12-03).

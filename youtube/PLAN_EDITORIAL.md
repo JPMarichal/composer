@@ -21,6 +21,7 @@ Estados: ✅ aprobado y programado o publicado · 🟡 decidido, falta ejecutarl
 | El último eslabón | 🟡 Subido en privado con tres idiomas (https://youtu.be/5PiIFUjv3sE); estreno el 6 feb 2027 | Programar |
 | Ya no te dejaré | 🟡 **Estreno programado sáb 12 dic 7:00 CDMX.** Video aprobado por el autor el 2026-12-02 (1080p sin subtítulos grabados; SRT es/en/pt-BR en `ya-no-te-dejare/entrega/`) | Ficha, textos en/pt, SRT y miniaturas es/en/pt listos (2026-12-02) y respaldados en P:. Programado como Estreno (2026-12-02) con idiomas y pantalla final: https://youtu.be/3vlFdVAls-c. Falta: comentario fijado y difusión el día del Estreno |
 | Diciembre es una imagen | ⚪ Solo letra alineada | **Estreno sáb 19 dic 7:00 CDMX** (Content ID de OffStep ya liberado). Producir el video (plan, imágenes, clips, montaje), ficha e idiomas |
+| Mármol que respira | 🟡 Subido en privado con tres idiomas y pantalla final (https://youtu.be/7G3eFOE73SA), 2026-12-03 | Elegir fecha de estreno |
 | También estuve a punto | ⚪ Solo fotogramas | Definir el video |
 | Canto de sirena, Mentira que te mentí, Yo siento amor infinito por ti, Trae contigo la lluvia, Mi dulce Marie, Pequeña era | ✅ Publicados | Rescatarlos con publicaciones |
 

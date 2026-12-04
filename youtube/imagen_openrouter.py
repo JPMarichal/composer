@@ -1,6 +1,6 @@
 """Edita una imagen de referencia con un modelo de OpenRouter.
 
-Uso: python imagen_openrouter.py <modelo> <referencia.jpg> "<prompt>" <salida sin extensión> [1K|2K]
+Uso: python imagen_openrouter.py <modelo> <referencia.jpg[,otra.jpg]> "<prompt>" <salida sin extensión> [1K|2K]
 Lee OPENROUTER_API_KEY del .env de la raíz del proyecto; nunca la imprime.
 """
 import base64
@@ -23,12 +23,16 @@ def clave():
 def main():
     modelo, referencia, prompt, salida = sys.argv[1:5]
     resolucion = sys.argv[5] if len(sys.argv) > 5 else None
-    datos = base64.b64encode(Path(referencia).read_bytes()).decode()
+    refs = []
+    for ruta in referencia.split(","):
+        tipo = {".webp": "webp", ".png": "png"}.get(Path(ruta).suffix.lower(), "jpeg")
+        datos = base64.b64encode(Path(ruta).read_bytes()).decode()
+        refs.append({"type": "image_url", "image_url": {"url": f"data:image/{tipo};base64,{datos}"}})
     cuerpo = {
         "model": modelo,
         "prompt": prompt,
         "aspect_ratio": "16:9",
-        "input_references": [{"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + datos}}],
+        "input_references": refs,
     }
     if resolucion:
         cuerpo["resolution"] = resolucion

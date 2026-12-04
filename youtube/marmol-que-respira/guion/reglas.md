@@ -28,3 +28,11 @@
 - Hoja del modelo aprobada (autor, 2026-12-03): `pruebas/gemini/hoja_8_vistas.jpg`, referencia de rostro para las tomas.
 - Tomas en Artistly (autor, 2026-12-03): referencia = recorte del ángulo en `pruebas/vistas/` (8 archivos), para no gastar en Google.
 - 16 vistas en `pruebas/vistas/` (01–16); el guion v2 asigna una a cada toma (autor, 2026-12-03).
+
+## Montaje (recordatorio del autor, 2026-12-03)
+- Trazos de proporción áurea y geometría dibujados por código sobre estribillos y perfiles (tomas 18, 34, 45 y donde
+  encaje), alineados al rostro o la figura, finos y que se dibujen poco a poco; no tapan ojos ni boca.
+- Dibujo de líneas sobre manos y columnas en «geometría» (22) y «pilares» (10).
+- Cadencia: cortes en el inicio de cada frase y al pulso; la canción es alegre y algo bailable. Movimientos gráciles;
+  alternar acercar y alejar en cuadros fijos; disolvencias suaves.
+- Sin letra grabada (decisión provisional vigente); entregar subtítulos aparte.

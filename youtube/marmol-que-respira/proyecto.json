@@ -1,0 +1,262 @@
+{
+ "nombre": "marmol_que_respira_v3",
+ "titulo": "Mármol que respira",
+ "audio": "P:\\Canciones\\audio\\wav\\_anteriores\\Mármol que respira.wav",
+ "fps": 24,
+ "fin": 253.04,
+ "fundido_salida": 1.5,
+ "salida": "entrega_v3",
+ "trabajo": "_trabajo_v3",
+ "planos": [
+  {
+   "t": 0,
+   "fuente": "portada_v3/portada_1920x1080.png",
+   "fijo": true
+  },
+  {
+   "t": 3,
+   "fuente": "pruebas/tomas_v3/02_lienzo.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "fundido": 0.6
+  },
+  {
+   "t": 9.316,
+   "fuente": "media/v3/v03_sin_rostro.mp4"
+  },
+  {
+   "t": 14.69,
+   "fuente": "media/v3/v04.mp4"
+  },
+  {
+   "t": 18.272,
+   "fuente": "media/v3/v05.mp4",
+   "fundido": 1.2
+  },
+  {
+   "t": 25.436,
+   "fuente": "media/v3/v06.mp4"
+  },
+  {
+   "t": 32.6,
+   "fuente": "media/v3/v07.mp4",
+   "estirar": 3.0
+  },
+  {
+   "t": 36.182,
+   "fuente": "media/v3/v08.mp4"
+  },
+  {
+   "t": 39.764,
+   "fuente": "media/v3/brazo.mp4",
+   "fundido": 0.5
+  },
+  {
+   "t": 43.346,
+   "fuente": "media/t10.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": 46.928,
+   "fuente": "media/v3/v10.mp4"
+  },
+  {
+   "t": 50.51,
+   "fuente": "media/v3/v11.mp4"
+  },
+  {
+   "t": 54.093,
+   "fuente": "media/v3/v12.mp4"
+  },
+  {
+   "t": 57.675,
+   "fuente": "media/v3/v13.mp4"
+  },
+  {
+   "t": 61.257,
+   "fuente": "media/t14.jpg",
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "t": 64.839,
+   "fuente": "media/v3/v15.mp4"
+  },
+  {
+   "t": 72.003,
+   "fuente": "media/v3/v16.mp4",
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 79.167,
+   "fuente": "media/t17.mp4"
+  },
+  {
+   "t": 82.749,
+   "fuente": "media/t18.mp4"
+  },
+  {
+   "t": 86.331,
+   "fuente": "media/v3/v19.mp4",
+   "estirar": 2.6
+  },
+  {
+   "t": 88.122,
+   "fuente": "media/v3/v20.mp4"
+  },
+  {
+   "t": 93.496,
+   "fuente": "media/v3/v21.mp4"
+  },
+  {
+   "t": 98.869,
+   "fuente": "media/v3/v22_vaiven.mp4",
+   "estirar": 3.1
+  },
+  {
+   "t": 104.242,
+   "fuente": "media/v3/v23.mp4"
+  },
+  {
+   "t": 109.615,
+   "fuente": "media/t23.mp4"
+  },
+  {
+   "t": 113.197,
+   "fuente": "pruebas/tomas_v3/r24_manos.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": 116.779,
+   "fuente": "media/t25.mp4"
+  },
+  {
+   "t": 120.361,
+   "fuente": "media/t26.mp4"
+  },
+  {
+   "t": 122.152,
+   "fuente": "media/t27.mp4"
+  },
+  {
+   "t": 127.525,
+   "fuente": "media/t28.mp4"
+  },
+  {
+   "t": 132.899,
+   "fuente": "media/t32.mp4"
+  },
+  {
+   "t": 138.272,
+   "fuente": "media/t33.mp4"
+  },
+  {
+   "t": 143.645,
+   "fuente": "media/v3/mural_giro_lento.mp4"
+  },
+  {
+   "t": 149.018,
+   "fuente": "media/v3/mural_avanza.mp4"
+  },
+  {
+   "t": 154.391,
+   "fuente": "media/t34.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": 159.764,
+   "fuente": "media/v3/v33.mp4"
+  },
+  {
+   "t": 163.346,
+   "fuente": "media/t11.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": 170.51,
+   "fuente": "media/t47.mp4"
+  },
+  {
+   "t": 175.884,
+   "fuente": "media/v3/v35.mp4",
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 181.257,
+   "fuente": "media/v3/v36.mp4",
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 186.63,
+   "fuente": "media/v3/v37.mp4",
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 193.794,
+   "fuente": "media/t42.mp4"
+  },
+  {
+   "t": 197.376,
+   "fuente": "media/t43.mp4",
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 204.54,
+   "fuente": "media/v3/v40.mp4"
+  },
+  {
+   "t": 209.913,
+   "fuente": "pruebas/tomas_v3/oleo_1.jpg",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "fundido": 1.0
+  },
+  {
+   "t": 220.66,
+   "fuente": "media/v3/v42.mp4",
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 227.824,
+   "fuente": "media/v3/v43.mp4"
+  },
+  {
+   "t": 233.197,
+   "fuente": "media/v3/v43_fin.jpg",
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t": 238.57,
+   "fuente": "portada_v3b/tarjeta_final.png",
+   "fijo": true,
+   "fundido": 1.5
+  }
+ ]
+}

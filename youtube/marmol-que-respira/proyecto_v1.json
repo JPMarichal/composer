@@ -1,0 +1,364 @@
+{
+ "nombre": "marmol_que_respira",
+ "titulo": "Mármol que respira",
+ "audio": "P:\\Canciones\\audio\\wav\\_anteriores\\Mármol que respira.wav",
+ "fps": 24,
+ "fin": 253.04,
+ "transiciones": "pares",
+ "fundido_salida": 1.5,
+ "letra": "letra/marmol_que_respira.es.srt",
+ "salida": "entrega",
+ "trabajo": "_trabajo",
+ "planos": [
+  {
+   "t": 0,
+   "fuente": "portada/portada_1920x1080.png",
+   "fijo": true
+  },
+  {
+   "t": 3.5,
+   "fuente": "media/t02.mp4",
+   "fundido": 0.6,
+   "estirar": 1.8,
+   "suave": true
+  },
+  {
+   "t": 9,
+   "fuente": "media/t03.mp4",
+   "fundido": 0.6,
+   "estirar": 1.8,
+   "suave": true
+  },
+  {
+   "t": 14,
+   "fuente": "media/t04.mp4",
+   "fundido": 0.6,
+   "estirar": 1.8,
+   "suave": true
+  },
+  {
+   "t": 20,
+   "fuente": "media/t05.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 25,
+   "fuente": "media/t06.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 30.85,
+   "fuente": "media/t07.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 36.95,
+   "fuente": "media/t08.mp4",
+   "fundido": 0.6
+  },
+  {
+   "t": 40.79,
+   "fuente": "media/t09.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.0,
+    1.09
+   ]
+  },
+  {
+   "t": 44.71,
+   "fuente": "media/t10.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": 50.15,
+   "fuente": "media/t11.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "t": 56.05,
+   "fuente": "media/t12.mp4",
+   "fundido": 0.6
+  },
+  {
+   "t": 59.05,
+   "fuente": "media/t13.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": 61.85,
+   "fuente": "media/t14.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "t": 65.43,
+   "fuente": "media/t15.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 71.71,
+   "fuente": "media/t16.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 77.99,
+   "fuente": "media/t17.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 83.73,
+   "fuente": "media/t18.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 89.93,
+   "fuente": "media/t19.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.09,
+    1.0
+   ]
+  },
+  {
+   "t": 92.89,
+   "fuente": "media/t20.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 98.84,
+   "fuente": "media/t21.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 104.79,
+   "fuente": "media/t22.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": 109.63,
+   "fuente": "media/t23.mp4",
+   "fundido": 0.6
+  },
+  {
+   "t": 112.99,
+   "fuente": "media/t24.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "t": 116.81,
+   "fuente": "media/t25.mp4",
+   "fundido": 0.6
+  },
+  {
+   "t": 119.85,
+   "fuente": "media/t26.mp4",
+   "fundido": 0.6
+  },
+  {
+   "t": 121.79,
+   "fuente": "media/t27.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 127.23,
+   "fuente": "media/t28.mp4",
+   "fundido": 0.6
+  },
+  {
+   "t": 129.83,
+   "fuente": "media/t29.mp4",
+   "fundido": 0.6
+  },
+  {
+   "t": 132.15,
+   "fuente": "media/t30.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 137.87,
+   "fuente": "media/t31.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.0,
+    1.09
+   ]
+  },
+  {
+   "t": 142.29,
+   "fuente": "media/t32.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 147.73,
+   "fuente": "media/t33.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 154.51,
+   "fuente": "media/t34.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": 159,
+   "fuente": "media/t35.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 164,
+   "fuente": "media/t36.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "t": 170,
+   "fuente": "media/t37.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 174.97,
+   "fuente": "media/t38.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 180.79,
+   "fuente": "media/t39.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": 187.01,
+   "fuente": "media/t40.mp4",
+   "fundido": 0.6
+  },
+  {
+   "t": 190.87,
+   "fuente": "media/t41.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 197.05,
+   "fuente": "media/t42.mp4",
+   "fundido": 0.6
+  },
+  {
+   "t": 200.79,
+   "fuente": "media/t43.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 205.29,
+   "fuente": "media/t44.mp4",
+   "fundido": 0.6
+  },
+  {
+   "t": 208.65,
+   "fuente": "media/t45.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "t": 219.65,
+   "fuente": "media/t46.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": 226,
+   "fuente": "media/t47.mp4",
+   "fundido": 0.6,
+   "estirar": 5.0,
+   "suave": true
+  },
+  {
+   "t": 235.41,
+   "fuente": "media/t48.jpg",
+   "fundido": 0.6,
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "t": 239.0,
+   "fuente": "portada/tarjeta_final.png",
+   "fijo": true,
+   "fundido": 1.5
+  }
+ ]
+}

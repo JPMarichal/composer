@@ -1,0 +1,38 @@
+{
+ "es": [
+  "cover.py",
+  "marmol-que-respira/media/v3/miniatura_base.jpg",
+  "Mármol que respira",
+  "{carpeta}",
+  "--author",
+  "Canción por Juan Pablo Marichal",
+  "--ytitle",
+  ".73",
+  "--wmax",
+  ".86"
+ ],
+ "en": [
+  "cover.py",
+  "marmol-que-respira/media/v3/miniatura_base.jpg",
+  "Marble That Breathes",
+  "{carpeta}",
+  "--author",
+  "A Spanish Song by Juan Pablo Marichal",
+  "--ytitle",
+  ".67",
+  "--wmax",
+  ".86"
+ ],
+ "pt-BR": [
+  "cover.py",
+  "marmol-que-respira/media/v3/miniatura_base.jpg",
+  "Mármore que Respira",
+  "{carpeta}",
+  "--author",
+  "Música em espanhol de Juan Pablo Marichal",
+  "--ytitle",
+  ".67",
+  "--wmax",
+  ".86"
+ ]
+}

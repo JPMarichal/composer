@@ -4,5 +4,34 @@
    "fecha": "2026-12-03",
    "autor": "Sí, genera todas (guion v2)"
   }
+ },
+ "estilo": {
+  "clips": {
+   "fecha": "2026-12-03"
+  },
+  "aprobado": {
+   "fecha": "2026-12-03",
+   "autor": "Sí, apruebo el estilo, anima las 33 restantes, arma el video y me lo muestras."
+  }
+ },
+ "entrega": {
+  "aprobado": {
+   "fecha": "2026-12-03",
+   "autor": "Dejemos el video como está ahora. Corte y queda."
+  }
+ },
+ "publicacion": {
+  "textos": {
+   "fecha": "2026-12-03"
+  },
+  "idiomas": {
+   "fecha": "2026-12-03"
+  },
+  "sintetico": {
+   "fecha": "2026-12-03"
+  },
+  "pantalla": {
+   "fecha": "2026-12-03"
+  }
  }
 }
