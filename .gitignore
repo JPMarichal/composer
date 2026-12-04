@@ -40,3 +40,7 @@ youtube/*/idiomas/studio/
 _segmentos/
 __pycache__/
 *.whl
+
+# Intermedios de versiones y referencias en webp: viven en P:
+_trabajo_*/
+youtube/**/*.webp

@@ -122,6 +122,8 @@ Si aparece una carpeta local con pesados: `just video-repositorio copiar` y lueg
 (verifica por SHA-256 antes de retirar el original). En otro equipo o clon, los enlaces hay que volver a crearlos.
 
 ```powershell
+just video-limpiar <cancion>            # cierre: ensayo; revisar la lista con el autor
+just video-limpiar <cancion> --borrar   # solo duplicados y regenerables; mueve lo pesado a P:
 just video-respaldar <cancion>
 ```
 Copia también los textos (guion, letra, proyecto) a `P:\Canciones\video\<cancion>\` y verifica cada archivo por

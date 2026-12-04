@@ -167,3 +167,12 @@ deforma (31). Arreglo: usar solo el arranque (`util`) o cuadro fijo. Trazos áur
 render sin letra (menos de 4 px no se ve).
 Tomas del guion v3 (2026-12-03, FLUX con 2 referencias: rostro + vestido): imagen maestra y derivar de ella boceto, óleo y escenas. Fallas: «junto a su pintura» da espejo o fantasma (pedir el óleo como segunda referencia, ella de pie y «It is a painting, not a mirror»); «solo manos» con referencia de rostro mete la cara (usar otra referencia); el pelo sale castaño si la referencia de vestido lo es.
 Transición de fondo: generar el plano cercano y de esa imagen pedir «change ONLY the background»; el brazo coincide para fundir (2026-12-03).
+
+«Mármol que respira», cierre (2026-12-03):
+- Antes de generar, una página con el autor: qué significa el título, quién mira, qué es real y qué tan alegre o contemplativa es la música. Luego un borrador de montaje con imágenes fijas para juzgar el ritmo antes de animar.
+- El análisis de Moisés del autor (BPM, compás, compases por sección) resolvió lo que librosa no (136 y compás ambiguo; era 134, 4/4): cortes por compás, trazos al pulso, reparto de la intro y comprobación de la transcripción. Pedirlo al empezar.
+- Revisar cuadros ampliados: rostros en bailes rápidos y dedos de manos que giran (contar uno por uno); estatuas que no se muevan.
+- Trazos: líneas que ya están en la figura (ritmo que atraviesa, no contorno que bordea); probar en dos tomas antes de planearlos todos; a veces es mejor no trazar.
+- Fijar desde el inicio una sola imagen para portada y miniatura.
+- Subtítulos: si la alineación automática falla, usar los inicios de verso de la transcripción por palabra.
+- Al terminar, `just video-limpiar <cancion>` (ensayo), revisar la lista y repetir con `--borrar`; después `just video-respaldar`.

@@ -366,6 +366,10 @@ video-montar slug:
 video-respaldar slug:
     {{video}} respaldar "{{slug}}"
 
+# Limpieza de cierre de un video: ensayo por defecto; con "--borrar" ejecuta
+video-limpiar slug modo="":
+    python skills/youtube-animado/scripts/limpiar.py "{{slug}}" {{modo}}
+
 # Repositorio unico de videos en P: (accion: estado, copiar, enlazar)
 video-repositorio accion="estado":
     python skills/youtube-animado/scripts/repositorio.py {{accion}}
