@@ -36,6 +36,10 @@ Sistema RAG de composición musical con Ollama local. Node.js v22 + LangChain.js
 - **suno-browser** — Node `suno-mcp` apuntando a CDP `localhost:9100`
 - **mysql** — `node tools/mysql-mcp-wrapper.js`
 
+## Fuentes de verdad
+
+Ver `docs/fuentes-de-verdad.md`. La letra se escribe en el vault de Obsidian (`D:\myapps\ObsidianVault\Canciones\`); `canciones/` y Notion son copias.
+
 ## Composición de canciones
 
 Reglas no negociables. Incumplir cualquiera = canción rechazada.
