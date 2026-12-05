@@ -75,20 +75,28 @@ function keywordSearch(question, data, k = 5) {
     const pattern = terms
       .map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
       .join("|");
-    const out = execSync(`rg -c -i -g "*.md" -g "*.txt" "${pattern}" .`, {
-      encoding: "utf-8",
-      timeout: 5000,
-      cwd: config.dirs.root,
-    });
-    for (const line of out.trim().split("\n").filter(Boolean)) {
-      const m = line.match(/^(.+?\.(?:md|txt)):(\d+)$/m);
-      if (!m) continue;
-      const rp = m[1].replace(/\\/g, "/").replace(/^\.\//, "");
-      for (let i = 0; i < data.docs.length; i++) {
-        if (
-          `${data.docs[i].metadata.dir}/${data.docs[i].metadata.source}` === rp
-        ) {
-          scores[i] += Math.log(1 + parseInt(m[2], 10));
+    // Una pasada por carpeta: el vault queda fuera del repo
+    for (const [label, dir] of Object.entries(config.dirs)) {
+      if (label === "root") continue;
+      let out;
+      try {
+        out = execSync(`rg -c -i -g "*.md" -g "*.txt" "${pattern}" .`, {
+          encoding: "utf-8",
+          timeout: 5000,
+          cwd: dir,
+        });
+      } catch {
+        continue; // rg sale con error cuando no hay coincidencias
+      }
+      for (const line of out.trim().split("\n").filter(Boolean)) {
+        const m = line.trim().match(/^(.+?\.(?:md|txt)):(\d+)$/);
+        if (!m) continue;
+        const rp = m[1].split(path.sep).join("/").replace(/^\.\//, "");
+        for (let i = 0; i < data.docs.length; i++) {
+          const meta = data.docs[i].metadata;
+          if (meta.dir === label && meta.source.split(path.sep).join("/") === rp) {
+            scores[i] += Math.log(1 + parseInt(m[2], 10));
+          }
         }
       }
     }

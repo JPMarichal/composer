@@ -37,11 +37,12 @@ class LocalVectorStore {
     return this.docs.length - 1;
   }
 
-  removeBySource(sourceFile) {
+  removeBySource(sourceFile, label) {
     const remaining = { docs: [], vectors: [] };
     let removed = 0;
     for (let i = 0; i < this.docs.length; i++) {
-      if (this.docs[i].metadata.source !== sourceFile) {
+      const { source, dir } = this.docs[i].metadata;
+      if (source !== sourceFile || dir !== label) {
         remaining.docs.push(this.docs[i]);
         remaining.vectors.push(this.vectors[i]);
       } else {
@@ -102,7 +103,8 @@ async function loadDocuments(rootDir) {
   const docs = [];
   for (const file of files) {
     const stat = fs.statSync(file);
-    if (!stat.isFile()) continue;
+    // "_Esquema canciones.md" y similares no son contenido
+    if (!stat.isFile() || path.basename(file).startsWith("_")) continue;
     const content = fs.readFileSync(file, "utf-8");
     const relPath = path.relative(rootDir, file);
     docs.push({ file, relPath, content });
@@ -156,7 +158,7 @@ async function ingest() {
       }
 
       if (oldManifest[fileKey]) {
-        const removed = store.removeBySource(relPath);
+        const removed = store.removeBySource(relPath, label);
         totalRemoved += removed;
         console.log(
           `  [${label}] changed: ${relPath} (${removed} old chunks removed)`,
@@ -182,7 +184,7 @@ async function ingest() {
     for (const fileKey of Object.keys(oldManifest)) {
       if (fileKey.startsWith(`${label}/`) && !indexedFiles.has(fileKey)) {
         const relPath = fileKey.slice(label.length + 1);
-        const removed = store.removeBySource(relPath);
+        const removed = store.removeBySource(relPath, label);
         if (removed > 0) {
           totalRemoved += removed;
           console.log(

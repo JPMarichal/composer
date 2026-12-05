@@ -1,4 +1,5 @@
 const path = require("path");
+try { require("dotenv").config({ path: path.resolve(__dirname, "..", ".env"), quiet: true }); } catch {} // .env es opcional aquí
 
 module.exports = {
   ollama: {
@@ -16,7 +17,8 @@ module.exports = {
     docs: path.resolve(__dirname, "..", "docs"),
     specs: path.resolve(__dirname, "..", "specs"),
     corpus: path.resolve(__dirname, "..", "corpus"),
-    canciones: path.resolve(__dirname, "..", "canciones"),
+    // Letra y metadatos viven solo en el vault de Obsidian
+    canciones: process.env.VAULT_CANCIONES || "D:/myapps/ObsidianVault/Canciones",
     inspiration: path.resolve(__dirname, "..", "inspiration"),
     bio: path.resolve(__dirname, "..", "bio"),
   },

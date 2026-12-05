@@ -82,3 +82,19 @@ Antes del paso 4: los montajes y proyectos guardan rutas de audio; no mover ning
 | 6. Sueltos | 16 sin referencia y 193 repetidos: lista para aprobar antes de borrar | lista aprobada |
 
 Consecuencias: en otros equipos o en el móvil (Obsidian Sync) las imágenes no se verán o podrían no sincronizarse; sin pCloud montado tampoco; los adjuntos dejan de tener historial en git (queda la papelera y las versiones de pCloud).
+
+## Plan del paso 5: herramientas al vault y retiro de `canciones/` (2026-12-04; propuesto, sin ejecutar)
+
+Una sola ruta al vault (variable `VAULT_CANCIONES` en `.env`, con valor por defecto en `src/config.js`). Un commit por fase.
+
+| Fase | Qué | Hecho cuando |
+|---|---|---|
+| A. Lectura | `src/config.js` e ingest leen el vault (sin `_Esquema`); un solo lector de notas para JS y Python | `just ingest` indexa las 188 |
+| B. Escritura | `just template` crea la nota en el vault con el siguiente `id` y el esquema | nota de prueba válida |
+| C. Validador | `just validar-canciones`: campos, `id` único, letra presente, versión de producción acorde | informe sin errores inesperados |
+| D. Notion | `notion-sync` lee el formato nuevo, solo vault → Notion, partiendo textos de más de 2000 caracteres; se retira `import-from-notion` | prueba con 1 canción, con permiso |
+| E. Scripts | `suno-thumbs`, `download_all`, `verify_album`, pitches; retirar `sync_canciones.py`, `normalize_fm.py`, `fill-checklist.js`, `fill-rhyme-schemes.js`, `publish-song`; revisar las recetas que usan `cancionesudio` (ya no existe) | cada script probado o retirado |
+| F. Guías | `AGENTS.md`, skills, specs, `.opencode`, README | sin instrucciones que apunten a `canciones/` |
+| G. Retiro | Comparar las 6 letras distintas y las 2 sin nota; mover listas `playlist-*.txt`, `docs/` y los enlaces `canvas`, `pitches`, `thumbs`; quitar `canciones/` | el autor lo aprueba |
+
+Límite: retirar `canciones/` no la borra del historial público del repo. Los textos que `ingest` copia a `.chroma/` quedan fuera de git.
