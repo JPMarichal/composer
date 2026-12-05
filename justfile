@@ -8,8 +8,8 @@ llm_model := "gemma4"
 # Windows: usa PowerShell como shell por defecto
 set shell := ["powershell.exe", "-NoLogo", "-Command"]
 
-# Node.js wrapper: usa la v22 de nvm4w sin tocar el default del sistema
-node := "&'C:\\Users\\Juan.Pablo.Marichal\\AppData\\Local\\nvm\\v22.20.0\\node.exe'"
+# Node.js del PATH (requiere v22 o posterior)
+node := "node"
 
 # PowerShell runner reutilizable para scripts del repo
 pwsh := "pwsh -NoLogo -NoProfile -ExecutionPolicy Bypass -File"

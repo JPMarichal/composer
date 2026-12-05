@@ -5,7 +5,7 @@ Sistema RAG de composición musical con Ollama local. Node.js v22 + LangChain.js
 ## Entorno
 
 - Windows + PowerShell. No bash.
-- Node: `C:\Users\Juan.Pablo.Marichal\AppData\Local\nvm\v22.20.0\node.exe`
+- Node v22 o posterior, tomado del PATH (`node`).
 - Ollama debe estar corriendo (`ollama serve`).
 - `just` es el task runner. `npm run` también funciona via `scripts/just.ps1`.
 - No hay tests en este repo.
