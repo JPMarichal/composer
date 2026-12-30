@@ -23,6 +23,7 @@ Estados: ✅ aprobado y programado o publicado · 🟡 decidido, falta ejecutarl
 | Diciembre es una imagen | ⚪ Solo letra alineada | **Estreno sáb 19 dic 7:00 CDMX** (Content ID de OffStep ya liberado). Producir el video (plan, imágenes, clips, montaje), ficha e idiomas |
 | Mármol que respira | 🟡 Subido en privado con tres idiomas y pantalla final (https://youtu.be/7G3eFOE73SA), 2026-12-03 | Elegir fecha de estreno |
 | También estuve a punto | ⚪ Solo fotogramas | Definir el video |
+| Un día de luz (instrumental, fuera de la colección) | ✅ Publicado el 30 dic 2026 (público, sin Estreno, por decisión del autor), en tres idiomas: https://youtu.be/KSeJba7nV-s | Difusión (volver a compartirlo hacia el 9 ene) |
 | Canto de sirena, Mentira que te mentí, Yo siento amor infinito por ti, Trae contigo la lluvia, Mi dulce Marie, Pequeña era | ✅ Publicados | Rescatarlos con publicaciones |
 
 ## Calendario
