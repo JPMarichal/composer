@@ -84,7 +84,8 @@ misma toma que el mp3. Datos de cada video: `references/proyecto.md`.
 - Las imágenes ya generadas se pueden reutilizar (el storyboard por audio sirve como base, no como resultado).
 
 ## Clips (VideoExpress)
-- Máximo 5 s (más requiere otro plan), **uno a la vez** (≈ 3 min), salida 1920×1080 a 24 fps.
+- Plan **Elite** desde el 2026-12-31: funciones nuevas, estado y pruebas pendientes en `references/videoexpress-elite.md`.
+- 5 s por defecto (Elite permite hasta 10; una prueba suave salió limpia), se pueden encolar varios, salida 1920×1080 a 24 fps.
 - Cada formulario nuevo vuelve a Vertical y con **«Share this in the public gallery» marcado**: elegir Landscape 16:9,
   **desmarcar la galería**, Advanced Mode, «Video Only (No Sound)», duración manual 5, «Photorealistic (Cinematic)»,
   sin mejorar el prompt.

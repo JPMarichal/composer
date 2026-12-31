@@ -88,7 +88,7 @@ Los dos últimos tomaron del orden de 5 a 6 horas cada uno, del encargo o la pro
 
 ### Animación (VideoExpress, cuenta Basic)
 - Un clip a la vez, 2,5–5 min cada uno. Lotes cortos de acciones: los largos pierden la conexión y a veces duplican envíos.
-- «Use Consistent Character» pide Elite; no hace falta si las imágenes ya fijan las caras.
+- «Use Consistent Character» pedía Elite (comprado el 2026-12-31, ver `videoexpress-elite.md`); no hace falta si las imágenes ya fijan las caras.
 - Prompt de movimiento mínimo («cámara estática, empuje lento, boca cerrada, todo lo demás quieto») da clips estables. Abrazos y caras que se acercan se funden al final (49, 20): usar solo el tramo inicial o la versión sin beso.
 - `.library-item` incluye carpetas: filtrar por texto antes de hacer clic.
 - Emparejar clips con escenas por similitud del primer fotograma contra las imágenes.
