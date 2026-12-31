@@ -1,0 +1,22 @@
+{
+  "style": "Cinematic digital art of a vast serene underground grotto, luminous and inviting, soft turquoise mist glowing from a deep passage at the back, grey basalt walls with clearly visible texture, a perfectly still water mirror, thin glowing neon mineral veins in the rock, subtle green and violet light in the shadows, peaceful mood of exploration and discovery, fine detail, clean smooth image, wide 16:9 composition, the lower fifth is calm water, uninhabited, no text, no letters. ",
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "id": "cerio",
+      "seed": 5802,
+      "prompt": "The chamber of flint sparks, walls washed in neon turquoise and warm orange light: on a low rock island a cluster of large opaque polished silver-grey metal nuggets and ingot-like blocks with brushed metallic surfaces, not glass, not crystal, two of them touching and throwing a few long graceful arcs of amber sparks that float like fireflies, warm reflections in the water."
+    },
+    {
+      "id": "galio",
+      "seed": 3101,
+      "prompt": "The chamber of melting metal, the whole cave walls washed in saturated neon magenta and cyan light, broad bright glowing mineral veins running along the rock walls only: mirror-bright liquid silver metal crystals hanging from the ceiling, slowly melting into large heavy droplets that reflect magenta and cyan, falling into the black water and making wide concentric ripples."
+    },
+    {
+      "id": "europio",
+      "seed": 6301,
+      "prompt": "The chamber of glowing stone: tall faceted mineral formations fluorescing intensely from within, half of them ruby red and half electric blue, their two colored lights crossing into violet on the cave walls and mirrored in the water."
+    }
+  ]
+}

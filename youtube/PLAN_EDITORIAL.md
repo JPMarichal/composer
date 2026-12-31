@@ -61,6 +61,8 @@ Estados: ✅ aprobado y programado o publicado · 🟡 decidido, falta ejecutarl
 Textos A–L: `youtube/el-ultimo-eslabon/DIFUSION.md`. Otras publicaciones: `youtube/publicaciones/PUBLICACIONES.md`.
 Después de junio: 23 ago y 2 dic, recordatorios (H).
 
+Hecho fuera del calendario: **31 dic 2026**, colección «Metales Raros» (25 piezas, álbum completo, lista y anuncio en Publicaciones). Guía: `skills/youtube-coleccion/SKILL.md`.
+
 ## Rutina de cada estreno
 
 | Cuándo | Qué |

@@ -79,6 +79,7 @@ Reglas no negociables. Incumplir cualquiera = canción rechazada.
 - `skills/youtube-imagenes/SKILL.md` — imágenes (no video) para el video musical de YouTube: concepto, ilustraciones 16:9 con ComfyUI, revisión, portada/miniatura y entrega para montar en DaVinci Resolver.
 - `skills/youtube-montaje-resolver/SKILL.md` — montaje del video en DaVinci Resolver (versión gratuita) vía FCPXML: cortes, audio, movimientos y títulos de la letra. Camtasia solo de respaldo.
 - `skills/youtube-animado/SKILL.md` — video animado (clips + cuadros fijos), por etapas con checklists y `just video-*`.
+- `skills/youtube-coleccion/SKILL.md` — colección de piezas instrumentales (muchos videos, álbum completo, playlist), de las imágenes a la publicación.
 - `skills/youtube-publicar/SKILL.md` — publicación en YouTube: ficha, Studio, Estreno, pantalla final y difusión.
 - `.claude/skills/playlist-promotion/SKILL.md` — crear playlists promocionales Spotify.
 - `.claude/skills/playlist-outreach/SKILL.md` — generar DMs de outreach.
