@@ -24,6 +24,7 @@ Estados: ✅ aprobado y programado o publicado · 🟡 decidido, falta ejecutarl
 | Mármol que respira | 🟡 Subido en privado con tres idiomas y pantalla final (https://youtu.be/7G3eFOE73SA), 2026-12-03 | Elegir fecha de estreno |
 | También estuve a punto | ⚪ Solo fotogramas | Definir el video |
 | Un día de luz (instrumental, fuera de la colección) | ✅ Publicado el 30 dic 2026 (público, sin Estreno, por decisión del autor), en tres idiomas: https://youtu.be/KSeJba7nV-s | Difusión (volver a compartirlo hacia el 9 ene) |
+| La serpiente que se muerde la cola | ✅ **Estreno programado vie 15 ene 2027, 18:00 CDMX** (https://youtu.be/u633RAoz2kA), tres idiomas y pantalla final, 2026-12-31 | Revisar la pantalla final al publicarse; comentario fijado y difusión (textos en su `DIFUSION.md`) |
 | Canto de sirena, Mentira que te mentí, Yo siento amor infinito por ti, Trae contigo la lluvia, Mi dulce Marie, Pequeña era | ✅ Publicados | Rescatarlos con publicaciones |
 
 ## Calendario
@@ -41,6 +42,10 @@ Estados: ✅ aprobado y programado o publicado · 🟡 decidido, falta ejecutarl
 | mar 22 dic | | Historia de «Pequeña era» (preguntar la historia) | ⚪ |
 | mar 29 dic | | Recuento del año y agradecimiento | ⚪ |
 | vie 1 ene | | Proclamación de Emancipación (texto B, opcional) | 🟡 |
+| lun 4 ene | | Anuncio de «La serpiente que se muerde la cola» (texto B) | 🟡 |
+| sáb 9 ene | | Short del coro de «La serpiente…» (texto C) | 🟡 |
+| jue 14 ene | | Víspera de «La serpiente…» (texto E) | 🟡 |
+| **vie 15 ene, 18:00** | **La serpiente que se muerde la cola** | Chat, comentario fijado (F), WhatsApp | ✅ programado |
 | sáb 9 ene | Hueco | **Programar** el Estreno de «El último eslabón» (su página queda pública) | 🟡 |
 | sáb 16 ene | | Anuncio de fecha (texto C) | 🟡 |
 | sáb 23 ene | | Short con el coro (texto D) | 🟡 |
