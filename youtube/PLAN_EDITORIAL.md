@@ -5,7 +5,7 @@ Estados: ✅ aprobado y programado o publicado · 🟡 decidido, falta ejecutarl
 
 ## Reglas
 
-- **Estrenos:** sábados 7:00 (Ciudad de México), como Estreno, salvo mejor idea. Sin estrenos del 19 de diciembre al 6 de
+- **Estrenos:** viernes 18:00 (Ciudad de México; antes sábados 7:00), como Estreno, salvo mejor idea. Sin estrenos del 19 de diciembre al 6 de
   enero.
 - **Nada se sube, programa ni publica sin un sí del autor** en cada ocasión.
 - **Cada video:** portada, tarjeta final (aro y marco), letra integrada, español (Latinoamérica), inglés y portugués,

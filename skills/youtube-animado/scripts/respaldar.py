@@ -1,6 +1,8 @@
 """Respalda las fuentes y el video final de un proyecto, verificando cada copia por SHA-256.
 
-Uso:  python respaldar.py <carpeta-del-video>/proyecto.json [--destino DIR] [--ensayo]
+Uso:  python respaldar.py <carpeta-del-video>/proyecto.json | <carpeta-del-video> [--destino DIR] [--ensayo]
+Sin proyecto.json (videos montados con script propio) se pasa la carpeta: se respaldan todos los mp4 salvo
+intermedios (_partes) y versiones ligeras, y no se anota audio ni se comprueban planos.
 
 Solo copia (nunca borra ni mueve). Quedan fuera los intermedios: _trabajo/, _segmentos/, vistas previas,
 videos sin letra, versiones ligeras y registros. El audio maestro no se duplica si ya vive en el mismo
@@ -14,7 +16,8 @@ import shutil
 from pathlib import Path
 
 DESTINO = Path(r"P:\Canciones\video")
-INTERMEDIOS = {"_trabajo", "_segmentos", "__pycache__"}
+INTERMEDIOS = {"_trabajo", "_segmentos", "_partes", "__pycache__"}
+SIN_PROYECTO = False  # carpeta sin proyecto.json: se respaldan todos los mp4 salvo intermedios y versiones ligeras
 
 
 def huella(ruta):
@@ -32,6 +35,8 @@ def es_fuente(rel):
     if nombre.startswith("vista_previa") or nombre.endswith((".log", ".tmp", ".tmp.mp4")):
         return False
     if nombre.endswith(".mp4"):
+        if SIN_PROYECTO:
+            return not nombre.endswith("_ligero.mp4")
         if rel.parts[0] == "media":
             return True
         return nombre.endswith("_final.mp4")
@@ -45,8 +50,14 @@ def main():
     ap.add_argument("--ensayo", action="store_true", help="solo lista lo que copiaria")
     args = ap.parse_args()
 
-    raiz = args.proyecto.resolve().parent
-    proyecto = json.loads(args.proyecto.read_text(encoding="utf-8"))
+    global SIN_PROYECTO
+    if args.proyecto.is_dir():
+        SIN_PROYECTO = True
+        raiz = args.proyecto.resolve()
+        proyecto = {"planos": []}
+    else:
+        raiz = args.proyecto.resolve().parent
+        proyecto = json.loads(args.proyecto.read_text(encoding="utf-8"))
     destino = args.destino / raiz.name
     archivos = sorted(p for p in raiz.rglob("*") if p.is_file() and es_fuente(p.relative_to(raiz)))
     faltan = [p["fuente"] for p in proyecto["planos"]
@@ -71,10 +82,13 @@ def main():
             assert huella(copia) == original, f"la copia no coincide: {rel}"
         registro.append({"archivo": rel.as_posix(), "bytes": p.stat().st_size, "sha256": original})
 
-    audio = Path(proyecto["audio"])
-    audio = audio if audio.is_absolute() else raiz / audio
-    info_audio = {"ruta": str(audio), "sha256": huella(audio)}
-    if audio.drive.lower() != destino.drive.lower():
+    info_audio = {}
+    audio = None
+    if "audio" in proyecto:
+        audio = Path(proyecto["audio"])
+        audio = audio if audio.is_absolute() else raiz / audio
+        info_audio = {"ruta": str(audio), "sha256": huella(audio)}
+    if audio and audio.drive.lower() != destino.drive.lower():
         copia = destino / "audio" / audio.name
         copia.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(audio, copia)

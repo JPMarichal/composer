@@ -20,8 +20,9 @@ Cada video sale en español, inglés y portugués: seguir `skills/youtube-public
    simbolismo, «Si alguna vez has…», cierre), máximo 2 párrafos; capítulos desde 0:00; letra completa tal como se
    canta; créditos; aviso de contenido generado con IA; comentario fijado. Español de México, sin nombres de
    herramientas.
-3. **Fecha:** salvo mejor idea, **sábados a las 7:00 (Ciudad de México)** (decisión del autor, 2026-11-30). Mirar en
-   Studio (solo lectura) lo ya programado y proponer el siguiente sábado libre; evitar del 19 de diciembre al 6 de
+3. **Fecha:** salvo mejor idea, **viernes a las 18:00 (Ciudad de México)** (decisión del autor, 2026-12-31; antes sábados 7:00: en Studio el
+   viernes es el día más fuerte, muestra pequeña, es una señal). Mirar en
+   Studio (solo lectura) lo ya programado y proponer el siguiente viernes libre; evitar del 19 de diciembre al 6 de
    enero. La decide el autor.
 4. `just video-respaldar <cancion>`.
 5. **Studio** (el autor puede subir el archivo; abrirle el editor y continuar): miniatura igual al primer cuadro;
