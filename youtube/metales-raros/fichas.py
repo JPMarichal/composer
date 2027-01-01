@@ -80,6 +80,6 @@ for l, t in (("es", "Lista: Metales Raros · Música para estudiar y relajarse")
     md += [f"## {t}", "", ALBUM[l], ""]
 md += ["## Notas", "", "- Título: número de dos dígitos, pieza, colección y propósito (es, en, pt).",
        "- Gadolinium es la pieza 25 (no figura en el álbum distribuido).",
-       "- Pendiente: confirmar que el audio es el mismo de «Rare metals - Acoustic» (SoundOn) antes de usar ISRC."]
+       "- Lista y videos con título, descripción y miniatura en inglés y portugués."]
 (AQUI / "PUBLICACION.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 print(len(filas), "fichas")

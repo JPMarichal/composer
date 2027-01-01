@@ -57,3 +57,14 @@ JSON.stringify({n:rs.length,
 ```js
 [...document.querySelectorAll('ytd-playlist-video-renderer #video-title')].map(e=>e.textContent.trim()).join('\n')
 ```
+
+## Miniaturas traducidas en serie
+
+1. Inyectar en Studio un `<input type=file multiple>` propio y cargarle las miniaturas con la
+   herramienta de subida (máximo 10 MB por llamada: una por idioma).
+2. Guardarlas en IndexedDB, para que sobrevivan a la navegación.
+3. En cada `/translations`: abrir el idioma, leer el archivo, asignarlo al input de imagen del diálogo
+   con `DataTransfer` y disparar `change`; esperar a que «Actualizar» se habilite y pulsarlo.
+4. Lanzar sin `await` y leer el resultado después (`window.__r`): una llamada de más de 45 s expira.
+   Comprobar antes si ya hay «Borrar», para poder repetir sin duplicar.
+5. Al terminar, borrar la base (`indexedDB.deleteDatabase`).

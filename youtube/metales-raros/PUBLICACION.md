@@ -28,4 +28,4 @@ Se alguma vez você precisou de silêncio para estudar, descansar ou olhar para 
 
 - Título: número de dos dígitos, pieza, colección y propósito (es, en, pt).
 - Gadolinium es la pieza 25 (no figura en el álbum distribuido).
-- Pendiente: confirmar que el audio es el mismo de «Rare metals - Acoustic» (SoundOn) antes de usar ISRC.
+- Lista y videos con título, descripción y miniatura en inglés y portugués.

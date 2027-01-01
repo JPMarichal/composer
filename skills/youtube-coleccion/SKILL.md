@@ -78,8 +78,11 @@ colección, propósito). Igual en inglés (`Rare Metals | Calm Music for Study a
 - Cambiar visibilidad en bloque pide marcar «Comprendo las consecuencias».
 - Usar solo la interfaz; no llamar a las API internas con la sesión.
 
-## Pendientes que dejó «Metales Raros»
+## Idiomas: miniaturas y playlist
 
-- Título y descripción de la playlist en inglés y portugués (textos en `PUBLICACION.md`).
-- Miniaturas en inglés y portugués.
-- Confirmar que el audio es el del álbum distribuido antes de usar sus ISRC; Gadolinium (25) no figura en él.
+- `miniaturas_idiomas.py` genera las 52 (25 piezas y álbum, en y pt) sobre los fondos de `clips/capas`.
+- **La miniatura principal va primero.** Si un video no la tiene, «Agregar» miniatura traducida sale
+  desactivado (pasó con Iridium, que la perdió al atorarse un guardado). Comprobar la lista completa.
+- Playlist: poner primero su idioma (Español Latinoamérica) en Detalles y luego «Agregar idioma» en la
+  pestaña Idiomas; la URL directa de esa pestaña da error, entrar desde el menú.
+- Para cargar muchas miniaturas, ver `studio.md`.
